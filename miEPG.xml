@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="miEPG 10/12/2026 01:50" generator-info-url="https://github.com/davidmuma/miEPG">
+<tv generator-info-name="miEPG 11/12/2026 04:35" generator-info-url="https://github.com/davidmuma/miEPG">
   <channel id="La 1 Super UHD 4k">
     <display-name>La 1 Super UHD 4k</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Nuevo_Logo_de_TVE_UHD_en_2022_%2B_2023_%2B_2024.png" />
@@ -21,22 +21,22 @@
     <display-name>Eleven Sports 2 Polonia</display-name>
     <icon src="http://epg.ovh/logo/Eleven+Sports+2.png" />
   </channel>
-	<programme start="20261209075000 +0100" stop="20261209103500 +0100" channel="La 1 Super UHD 4k">
-    <title>La hora de La 1: La hora de la actualidad T10 E243</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16 | *6.4/10
+	<programme start="20261210075000 +0100" stop="20261210103600 +0100" channel="La 1 Super UHD 4k">
+    <title>La hora de La 1: La hora de la actualidad T10 E244</title>
+    <desc>Información,Informativo | 2026 | +16 | *10.0/10
 · Magazine matinal en el que se reúne información de actualidad.
 · País: España
 · Dirección: Miguel Román.</desc>
 	</programme>
-	<programme start="20261209103500 +0100" stop="20261209145500 +0100" channel="La 1 Super UHD 4k">
-    <title>Mañaneros 360 T3 E78</title>
+	<programme start="20261210103600 +0100" stop="20261210145500 +0100" channel="La 1 Super UHD 4k">
+    <title>Mañaneros 360 T3 E79</title>
     <desc>Información,Informativo | 2026 | +16 | *10.0/10
 · Mañaneros es el magacine matinal de entretenimiento de TVE, que recoge la actualidad con rigor y en tiempo real., de una manera ágil, amable e interactiva.
 · País: España
 · Dirección: Alberto Fructuoso, Joseba Gast, Juan Lopez-Pastor.
 · Productora: Belén Cruz.</desc>
 	</programme>
-	<programme start="20261209145500 +0100" stop="20261209153100 +0100" channel="La 1 Super UHD 4k">
+	<programme start="20261210145500 +0100" stop="20261210153100 +0100" channel="La 1 Super UHD 4k">
     <title>Telediario 1</title>
     <desc>Información,Informativo | 2014 | *6.2/10
 · El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.
@@ -44,202 +44,57 @@
 · Presenta: Alejandra Herranz.
 · Productora: Televisión Española (TVE).</desc>
 	</programme>
-	<programme start="20261209153100 +0100" stop="20261209153600 +0100" channel="La 1 Super UHD 4k">
+	<programme start="20261210153100 +0100" stop="20261210153600 +0100" channel="La 1 Super UHD 4k">
     <title>Deportes 1</title>
     <desc>Deportes,Programa deportes | 2025 | TP | *6.0/10
 · Actualidad deportiva diaria nacional e internacional.
 · País: España
 · Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.</desc>
 	</programme>
-	<programme start="20261209153600 +0100" stop="20261209153900 +0100" channel="La 1 Super UHD 4k">
+	<programme start="20261210153600 +0100" stop="20261210153900 +0100" channel="La 1 Super UHD 4k">
     <title>El tiempo</title>
     <desc>Información,Meteorología | 2014 | TP | *6.2/10
 · Información sobre la previsión meteorológica de TVE.
 · País: España
 · Productora: Televisión Española (TVE).</desc>
 	</programme>
-	<programme start="20261209153900 +0100" stop="20261209154900 +0100" channel="La 1 Super UHD 4k">
+	<programme start="20261210153900 +0100" stop="20261210155000 +0100" channel="La 1 Super UHD 4k">
     <title>Informativo territorial 2</title>
     <desc>Información,Informativo | 2023 | TP | *6.0/10
 · Espacio de emisión del informativo de cada centro territorial de TVE.
 · País: España</desc>
 	</programme>
-	<programme start="20261209154900 +0100" stop="20261209175800 +0100" channel="La 1 Super UHD 4k">
-    <title>Directo al grano T3 E243</title>
+	<programme start="20261210155000 +0100" stop="20261210175700 +0100" channel="La 1 Super UHD 4k">
+    <title>Directo al grano T3 E244</title>
     <desc>Información,Informativo | 2026 | +16
-· Magacín conducido por Marta Flich y Gonzalo Miró que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.
+· Magacine de actualidad social y política con secciones de humor y de verificación de noticias falsas.
 · País: España</desc>
 	</programme>
-	<programme start="20261209175800 +0100" stop="20261209184600 +0100" channel="La 1 Super UHD 4k">
-    <title>Valle Salvaje T4 E120</title>
+	<programme start="20261210175700 +0100" stop="20261210185100 +0100" channel="La 1 Super UHD 4k">
+    <title>Valle Salvaje T4 E122</title>
     <desc>Series,Telenovela | 2026 | +12
 · Adriana, una joven de 20 años, viaja de Madrid a Asturias tras descubrir que su matrimonio con un desconocido fue concertado en secreto y debe ir a buscarlo a casa de su tía. Allí será obligada a trabajar como criada.
 · País: España
 · Reparto: Rocío Suárez de Puga, Manuela Velasco, José Manuel Seda, Marina Sabadell, Mari Paz Sayago, Chechu Salgado.
 · Productora: Bambú Producciones.</desc>
 	</programme>
-	<programme start="20261209184600 +0100" stop="20261209195000 +0100" channel="La 1 Super UHD 4k">
-    <title>La Promesa T1 E965</title>
+	<programme start="20261210185100 +0100" stop="20261210194800 +0100" channel="La 1 Super UHD 4k">
+    <title>La Promesa T1 E966</title>
     <desc>Series,Drama | 2023 | +12
 · En 1913, una mujer, una venganza y una gran historia de amor.
 · País: España</desc>
 	</programme>
-	<programme start="20261209195000 +0100" stop="20261209202500 +0100" channel="La 1 Super UHD 4k">
-    <title>Malas lenguas T3 E517</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16 | *5.0/10
+	<programme start="20261210194800 +0100" stop="20261210202500 +0100" channel="La 1 Super UHD 4k">
+    <title>Malas lenguas T3 E518</title>
+    <desc>Entretenimiento,Magacín | 2026 | +16 | *9.0/10
 · Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.
 · País: España</desc>
 	</programme>
-	<programme start="20261209202500 +0100" stop="20261209205500 +0100" channel="La 1 Super UHD 4k">
-    <title>Aquí la Tierra T15 E901</title>
+	<programme start="20261210202500 +0100" stop="20261210205500 +0100" channel="La 1 Super UHD 4k">
+    <title>Aquí la Tierra T15 E902</title>
     <desc>Entretenimiento,Magacín | 2026 | TP
 · Magacine de naturaleza e información meteorológica.
 · País: España</desc>
-	</programme>
-	<programme start="20261209205500 +0100" stop="20261209215000 +0100" channel="La 1 Super UHD 4k">
-    <title>Telediario 2</title>
-    <desc>Información,Informativo | 2021 | *6.2/10
-· Cientos de profesionales de TVE salen cada día a la calle en busca de noticias. El resultado, un completo repaso a la actualidad nacional e internacional conducido por Pepa Bueno. También hay espacio para la parcela deportiva.
-· País: España
-· Presenta: Pepa Bueno, Carlos Franganillo Hernández.
-· Dirección: Germán Sancho.
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261209215000 +0100" stop="20261209215500 +0100" channel="La 1 Super UHD 4k">
-    <title>Deportes 2</title>
-    <desc>Deportes,Programa deportes | 2025 | TP | *6.0/10
-· Actualidad deportiva diaria nacional e internacional.
-· País: España
-· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.</desc>
-	</programme>
-	<programme start="20261209215500 +0100" stop="20261209231500 +0100" channel="La 1 Super UHD 4k">
-    <title>La revuelta T3 E368</title>
-    <desc>Entretenimiento,Variedades | 2026 | +12
-· David Broncano y su equipo reciben a todo tipo de personalidades en este irreverente programa en el que el público es protagonista.
-· País: España
-· Productora: Lydia Cerrudo.</desc>
-	</programme>
-	<programme start="20261209231500 +0100" stop="20261210004500 +0100" channel="La 1 Super UHD 4k">
-    <title>Hitster: el juego de los grandes éxitos T1 E5</title>
-    <desc>Música,Programa de música | 2026 | TP
-· Hitster: el juego de los grandes éxitos, nuevo concurso musical con Dani Martínez. Música y humor se dan la mano en la adaptación del juego de mesa.
-· País: España
-· Dirección: Gerard Florejachs, Miki Sabater.
-· Guion: Álvaro Velasco, Daniel	 Rodríguez Risco.</desc>
-	</programme>
-	<programme start="20261210004500 +0100" stop="20261210014000 +0100" channel="La 1 Super UHD 4k">
-    <title>Viaje al centro de la tele T6 · Canta Conmigo</title>
-    <desc>Entretenimiento,Zapping | 2017 | TP | *6.2/10
-· Primera parte de un glamuroso viaje por los duetos más destacados de los programas musicales de TVE.
-· País: España
-· Dirección: Pedro Santos.</desc>
-	</programme>
-	<programme start="20261210014000 +0100" stop="20261210024000 +0100" channel="La 1 Super UHD 4k">
-    <title>Viaje al centro de la tele T7 · Sigue cantando conmigo (primera parte)</title>
-    <desc>Entretenimiento,Zapping | 2018 | TP | *6.0/10
-· Primera parte de un embriagador viaje a través de los mejores duetos de la televisión.
-· País: España
-· Dirección: Pedro Santos.</desc>
-	</programme>
-	<programme start="20261210024000 +0100" stop="20261210060000 +0100" channel="La 1 Super UHD 4k">
-    <title>Noticias 24H</title>
-    <desc>Información,Informativo | 2021 | *6.2/10
-· Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.
-· País: España</desc>
-	</programme>
-	<programme start="20261210060000 +0100" stop="20261210075000 +0100" channel="La 1 Super UHD 4k">
-    <title>Telediario Matinal</title>
-    <desc>Información,Informativo | 2023 | *6.0/10
-· Lorena Baeza y Álex Barreiro conducen este rápido y exhaustivo repaso de todas las noticias de interés general. Además, se ofrece la actualidad meteorológica de España y de Europa y el estado de la mar. Rubén Briones presenta la información deportiva.
-· País: España
-· Presenta: Sirun Demirjian, Lorena Baeza, Álex Barreiro.
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261210075000 +0100" stop="20261210103500 +0100" channel="La 1 Super UHD 4k">
-    <title>La hora de La 1: La hora de la actualidad T10</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16 | *6.4/10
-· Magazine matinal de la 1 en el que se reúne información de actualidad social. El programa cuenta con voces autorizadas que tratan temas que fomenten el pensamiento crítico y el servicio público para ayudar a los ciudadanos en su día a día.
-· País: España
-· Presenta: Silvia Intxaurrondo, Álex Barreiro, Aida Bao.
-· Dirección: Miguel Román, Silvia Intxaurrondo.
-· Productora: Javier Cruz.</desc>
-	</programme>
-	<programme start="20261210103500 +0100" stop="20261210145500 +0100" channel="La 1 Super UHD 4k">
-    <title>Mañaneros 360 T3</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16 | *6.2/10
-· Magazín de actualidad conducido por Jesús Cintora, Adela González y Miriam Moreno, que combina noticias y entretenimiento de la mano de sus colaboradores.
-· País: España
-· Presenta: Adela González, Jesús Cintora, Javier Ruiz, Gonzalo Miró, Miriam Moreno.
-· Dirección: Alberto Fructuoso, Rosa Balsera, Joseba Gast, Juan Lopez-Pastor.
-· Productora: Belén Cruz.</desc>
-	</programme>
-	<programme start="20261210145500 +0100" stop="20261210153000 +0100" channel="La 1 Super UHD 4k">
-    <title>Telediario 1</title>
-    <desc>Información,Informativo | 2014 | *6.2/10
-· El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.
-· País: España
-· Presenta: Alejandra Herranz.
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261210153000 +0100" stop="20261210153500 +0100" channel="La 1 Super UHD 4k">
-    <title>Deportes 1</title>
-    <desc>Deportes,Programa deportes | 2025 | TP | *6.0/10
-· Actualidad deportiva diaria nacional e internacional.
-· País: España
-· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.</desc>
-	</programme>
-	<programme start="20261210153500 +0100" stop="20261210154000 +0100" channel="La 1 Super UHD 4k">
-    <title>El tiempo</title>
-    <desc>Información,Meteorología | 2014 | TP | *6.2/10
-· Información sobre la previsión meteorológica de TVE.
-· País: España
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261210154000 +0100" stop="20261210155000 +0100" channel="La 1 Super UHD 4k">
-    <title>Informativo territorial 2</title>
-    <desc>Información,Informativo | 2023 | TP | *6.0/10
-· Espacio de emisión del informativo de cada centro territorial de TVE.
-· País: España</desc>
-	</programme>
-	<programme start="20261210155000 +0100" stop="20261210174500 +0100" channel="La 1 Super UHD 4k">
-    <title>Directo al grano T3</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16 | *5.8/10
-· Magacín conducido por Marta Flich y Martín Barreiro que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.
-· País: España
-· Presenta: Marta Flich, Gonzalo Miró, Martín Barreiro.</desc>
-	</programme>
-	<programme start="20261210174500 +0100" stop="20261210183500 +0100" channel="La 1 Super UHD 4k">
-    <title>Valle Salvaje T4</title>
-    <desc>Series,Telenovela | 2026 | +12 | *6.2/10
-· Adriana, una joven de 20 años, viaja de Madrid a Asturias tras descubrir que su matrimonio con un desconocido fue concertado en secreto y debe ir a buscarlo a casa de su tía. Allí será obligada a trabajar como criada.
-· País: España
-· Dirección: Miguel Conde.
-· Reparto: Rocío Suárez de Puga, Manuela Velasco, José Manuel Seda, Marco Pernas, Sabela Arán, Marina Sabadell, Mari Paz Sayago, Miren Arrieta, Chechu Salgado.
-· Productora: Bambú Producciones, Radio Televisión Española (RTVE).</desc>
-	</programme>
-	<programme start="20261210183500 +0100" stop="20261210193500 +0100" channel="La 1 Super UHD 4k">
-    <title>La Promesa T1</title>
-    <desc>Series,Drama | 2023 | +12 | *6.6/10
-· En 1913, una mujer, una venganza y una gran historia de amor.
-· País: España
-· Dirección: Miguel Conde.
-· Reparto: Manuel Regueiro, Teresa Quintero, Carmen Asecas, Celia Freijeiro, Joaquín Climent, María Castro, Eva Martín, Ana Garcés, Arturo Sancho.
-· Guion: Alberto Grondona, Benjamín Zafra, Juanma Ruiz.
-· Productora: Bambú Producciones, StudioCanal, Radio Televisión Española (RTVE).</desc>
-	</programme>
-	<programme start="20261210193500 +0100" stop="20261210202500 +0100" channel="La 1 Super UHD 4k">
-    <title>Malas lenguas T3</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16 | *6.2/10
-· Gonzalo Miró presenta este magacín de actualidad en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.
-· País: España
-· Dirección: Jesús Cintora.</desc>
-	</programme>
-	<programme start="20261210202500 +0100" stop="20261210205500 +0100" channel="La 1 Super UHD 4k">
-    <title>Aquí la Tierra</title>
-    <desc>Entretenimiento,Magacín | 2025 | TP | *6.0/10
-· Jacob Petrus ofrece una original mirada sobre el territorio y sus habitantes a través de la meteorología. La divulgación y la información sobre el terreno conviven con el descubrimiento de la naturaleza y el medio ambiente.
-· País: España
-· Presenta: Jacob Petrus, Marc Santandreu.</desc>
 	</programme>
 	<programme start="20261210205500 +0100" stop="20261210215000 +0100" channel="La 1 Super UHD 4k">
     <title>Telediario 2</title>
@@ -257,35 +112,30 @@
 · País: España
 · Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.</desc>
 	</programme>
-	<programme start="20261210215500 +0100" stop="20261210230000 +0100" channel="La 1 Super UHD 4k">
-    <title>La revuelta T3</title>
-    <desc>Entretenimiento,Entrevista | 2026 | +12 | *6.6/10
-· David Broncano conduce La revuelta, un programa de atípicas entrevistas a famosos.
+	<programme start="20261210215500 +0100" stop="20261210231500 +0100" channel="La 1 Super UHD 4k">
+    <title>La revuelta T3 E369</title>
+    <desc>Entretenimiento,Variedades | 2026 | +12
+· Acces de lunes a jueves en el prime time de la 1 de TVE.
 · País: España
-· Presenta: David Broncano.
-· Dirección: David Broncano.
-· Reparto: Ricardo Castella.
 · Productora: Lydia Cerrudo.</desc>
 	</programme>
-	<programme start="20261210230000 +0100" stop="20261211005000 +0100" channel="La 1 Super UHD 4k">
-    <title>El perro andaluz T2</title>
-    <desc>Entretenimiento,Humor | 2026 | +12 | *6.4/10
-· Manu Sánchez presenta este espacio que combina humor, música, entrevistas y actualidad.
+	<programme start="20261210231500 +0100" stop="20261211005000 +0100" channel="La 1 Super UHD 4k">
+    <title>El perro andaluz T2 E23</title>
+    <desc>Entretenimiento,Tertulia | 2026 | +12
+· Manu Sánchez inaugura la nueva temporada de "El perro andaluz" junto a Manuel Carrasco, que interpreta en primicia para televisión uno de sus nuevos temas. Miguel Ángel Revilla viene dispuesto a ladrar y mojarse.
 · País: España
-· Presenta: Manu Sánchez.
 · Dirección: Mercè Llorens.
 · Productora: Manuel Ramos.</desc>
 	</programme>
-	<programme start="20261211005000 +0100" stop="20261211020000 +0100" channel="La 1 Super UHD 4k">
-    <title>El perro andaluz T2</title>
-    <desc>Entretenimiento,Humor | 2026 | +12 | *6.2/10
-· Manu Sánchez presenta este espacio que combina humor, música, entrevistas y actualidad.
+	<programme start="20261211005000 +0100" stop="20261211024500 +0100" channel="La 1 Super UHD 4k">
+    <title>El perro andaluz T2 E22</title>
+    <desc>Entretenimiento,Tertulia | 2026 | +12 | *8.4/10
+· Manu Sánchez inaugura la nueva temporada de "El perro andaluz" junto a Manuel Carrasco, que interpreta en primicia para televisión uno de sus nuevos temas. Miguel Ángel Revilla viene dispuesto a ladrar y mojarse.
 · País: España
-· Presenta: Manu Sánchez.
 · Dirección: Mercè Llorens.
 · Productora: Manuel Ramos.</desc>
 	</programme>
-	<programme start="20261211020000 +0100" stop="20261211060000 +0100" channel="La 1 Super UHD 4k">
+	<programme start="20261211024500 +0100" stop="20261211060000 +0100" channel="La 1 Super UHD 4k">
     <title>Noticias 24H</title>
     <desc>Información,Informativo | 2021 | *6.2/10
 · Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.
@@ -327,7 +177,7 @@
 	</programme>
 	<programme start="20261211153000 +0100" stop="20261211153500 +0100" channel="La 1 Super UHD 4k">
     <title>Deportes 1</title>
-    <desc>Deportes,Programa deportes | 2025 | *6.0/10
+    <desc>Deportes,Programa deportes | 2025 | TP | *6.0/10
 · Actualidad deportiva diaria nacional e internacional.
 · País: España
 · Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.</desc>
@@ -951,53 +801,199 @@
 · Dirección: Marc Sala.
 · Productora: Televisión Española (TVE).</desc>
 	</programme>
-	<programme start="20261209062900 +0100" stop="20261209064400 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261216044500 +0100" stop="20261216060000 +0100" channel="La 1 Super UHD 4k">
+    <title>Noticias 24H</title>
+    <desc>Información,Informativo | 2021 | *6.2/10
+· Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.
+· País: España</desc>
+	</programme>
+	<programme start="20261216060000 +0100" stop="20261216075000 +0100" channel="La 1 Super UHD 4k">
+    <title>Telediario Matinal</title>
+    <desc>Información,Informativo | 2023 | *6.0/10
+· Lorena Baeza y Álex Barreiro conducen este rápido y exhaustivo repaso de todas las noticias de interés general. Además, se ofrece la actualidad meteorológica de España y de Europa y el estado de la mar. Rubén Briones presenta la información deportiva.
+· País: España
+· Presenta: Sirun Demirjian, Lorena Baeza, Álex Barreiro.
+· Productora: Televisión Española (TVE).</desc>
+	</programme>
+	<programme start="20261216075000 +0100" stop="20261216103500 +0100" channel="La 1 Super UHD 4k">
+    <title>La hora de La 1: La hora de la actualidad T10</title>
+    <desc>Entretenimiento,Magacín | 2026 | +16 | *6.4/10
+· Magazine matinal de la 1 en el que se reúne información de actualidad social. El programa cuenta con voces autorizadas que tratan temas que fomenten el pensamiento crítico y el servicio público para ayudar a los ciudadanos en su día a día.
+· País: España
+· Presenta: Silvia Intxaurrondo, Álex Barreiro, Aida Bao.
+· Dirección: Miguel Román, Silvia Intxaurrondo.
+· Productora: Javier Cruz.</desc>
+	</programme>
+	<programme start="20261216103500 +0100" stop="20261216145500 +0100" channel="La 1 Super UHD 4k">
+    <title>Mañaneros 360 T3</title>
+    <desc>Entretenimiento,Magacín | 2026 | +16 | *6.2/10
+· Magazín de actualidad conducido por Jesús Cintora, Adela González y Miriam Moreno, que combina noticias y entretenimiento de la mano de sus colaboradores.
+· País: España
+· Presenta: Adela González, Jesús Cintora, Javier Ruiz, Gonzalo Miró, Miriam Moreno.
+· Dirección: Alberto Fructuoso, Rosa Balsera, Joseba Gast, Juan Lopez-Pastor.
+· Productora: Belén Cruz.</desc>
+	</programme>
+	<programme start="20261216145500 +0100" stop="20261216153000 +0100" channel="La 1 Super UHD 4k">
+    <title>Telediario 1</title>
+    <desc>Información,Informativo | 2014 | *6.2/10
+· El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.
+· País: España
+· Presenta: Alejandra Herranz.
+· Productora: Televisión Española (TVE).</desc>
+	</programme>
+	<programme start="20261216153000 +0100" stop="20261216153500 +0100" channel="La 1 Super UHD 4k">
+    <title>Deportes 1</title>
+    <desc>Deportes,Programa deportes | 2025 | TP | *6.0/10
+· Actualidad deportiva diaria nacional e internacional.
+· País: España
+· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.</desc>
+	</programme>
+	<programme start="20261216153500 +0100" stop="20261216154000 +0100" channel="La 1 Super UHD 4k">
+    <title>El tiempo</title>
+    <desc>Información,Meteorología | 2014 | TP | *6.2/10
+· Información sobre la previsión meteorológica de TVE.
+· País: España
+· Productora: Televisión Española (TVE).</desc>
+	</programme>
+	<programme start="20261216154000 +0100" stop="20261216155000 +0100" channel="La 1 Super UHD 4k">
+    <title>Informativo territorial 2</title>
+    <desc>Información,Informativo | 2023 | TP | *6.0/10
+· Espacio de emisión del informativo de cada centro territorial de TVE.
+· País: España</desc>
+	</programme>
+	<programme start="20261216155000 +0100" stop="20261216174500 +0100" channel="La 1 Super UHD 4k">
+    <title>Directo al grano T3</title>
+    <desc>Entretenimiento,Magacín | 2026 | +16 | *5.8/10
+· Magacín conducido por Marta Flich y Martín Barreiro que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.
+· País: España
+· Presenta: Marta Flich, Gonzalo Miró, Martín Barreiro.</desc>
+	</programme>
+	<programme start="20261216174500 +0100" stop="20261216183500 +0100" channel="La 1 Super UHD 4k">
+    <title>Valle Salvaje T4</title>
+    <desc>Series,Telenovela | 2026 | +12 | *6.2/10
+· Adriana, una joven de 20 años, viaja de Madrid a Asturias tras descubrir que su matrimonio con un desconocido fue concertado en secreto y debe ir a buscarlo a casa de su tía. Allí será obligada a trabajar como criada.
+· País: España
+· Dirección: Miguel Conde.
+· Reparto: Rocío Suárez de Puga, Manuela Velasco, José Manuel Seda, Marco Pernas, Sabela Arán, Marina Sabadell, Mari Paz Sayago, Miren Arrieta, Chechu Salgado.
+· Productora: Bambú Producciones, Radio Televisión Española (RTVE).</desc>
+	</programme>
+	<programme start="20261216183500 +0100" stop="20261216193500 +0100" channel="La 1 Super UHD 4k">
+    <title>La Promesa T1</title>
+    <desc>Series,Drama | 2023 | +12 | *6.6/10
+· En 1913, una mujer, una venganza y una gran historia de amor.
+· País: España
+· Dirección: Miguel Conde.
+· Reparto: Manuel Regueiro, Teresa Quintero, Carmen Asecas, Celia Freijeiro, Joaquín Climent, María Castro, Eva Martín, Ana Garcés, Arturo Sancho.
+· Guion: Alberto Grondona, Benjamín Zafra, Juanma Ruiz.
+· Productora: Bambú Producciones, StudioCanal, Radio Televisión Española (RTVE).</desc>
+	</programme>
+	<programme start="20261216193500 +0100" stop="20261216202500 +0100" channel="La 1 Super UHD 4k">
+    <title>Malas lenguas T3</title>
+    <desc>Entretenimiento,Magacín | 2026 | +16 | *6.2/10
+· Gonzalo Miró presenta este magacín de actualidad en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.
+· País: España
+· Dirección: Jesús Cintora.</desc>
+	</programme>
+	<programme start="20261216202500 +0100" stop="20261216205500 +0100" channel="La 1 Super UHD 4k">
+    <title>Aquí la Tierra</title>
+    <desc>Entretenimiento,Magacín | 2025 | TP | *6.0/10
+· Jacob Petrus ofrece una original mirada sobre el territorio y sus habitantes a través de la meteorología. La divulgación y la información sobre el terreno conviven con el descubrimiento de la naturaleza y el medio ambiente.
+· País: España
+· Presenta: Jacob Petrus, Marc Santandreu.</desc>
+	</programme>
+	<programme start="20261216205500 +0100" stop="20261216215000 +0100" channel="La 1 Super UHD 4k">
+    <title>Telediario 2</title>
+    <desc>Información,Informativo | 2021 | *6.2/10
+· Cientos de profesionales de TVE salen cada día a la calle en busca de noticias. El resultado, un completo repaso a la actualidad nacional e internacional conducido por Pepa Bueno. También hay espacio para la parcela deportiva.
+· País: España
+· Presenta: Pepa Bueno, Carlos Franganillo Hernández.
+· Dirección: Germán Sancho.
+· Productora: Televisión Española (TVE).</desc>
+	</programme>
+	<programme start="20261216215000 +0100" stop="20261216215500 +0100" channel="La 1 Super UHD 4k">
+    <title>Deportes 2</title>
+    <desc>Deportes,Programa deportes | 2025 | TP | *6.0/10
+· Actualidad deportiva diaria nacional e internacional.
+· País: España
+· Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.</desc>
+	</programme>
+	<programme start="20261216215500 +0100" stop="20261216231500 +0100" channel="La 1 Super UHD 4k">
+    <title>La revuelta T3</title>
+    <desc>Entretenimiento,Entrevista | 2026 | +12 | *6.6/10
+· David Broncano conduce La revuelta, un programa de atípicas entrevistas a famosos.
+· País: España
+· Presenta: David Broncano.
+· Dirección: David Broncano.
+· Reparto: Ricardo Castella.
+· Productora: Lydia Cerrudo.</desc>
+	</programme>
+	<programme start="20261216231500 +0100" stop="20261217005000 +0100" channel="La 1 Super UHD 4k">
+    <title>El perro andaluz T2</title>
+    <desc>Entretenimiento,Humor | 2026 | +12 | *6.4/10
+· Manu Sánchez presenta este espacio que combina humor, música, entrevistas y actualidad.
+· País: España
+· Presenta: Manu Sánchez.
+· Dirección: Mercè Llorens.
+· Productora: Manuel Ramos.</desc>
+	</programme>
+	<programme start="20261217005000 +0100" stop="20261217023000 +0100" channel="La 1 Super UHD 4k">
+    <title>El perro andaluz T2</title>
+    <desc>Entretenimiento,Humor | 2026 | +12 | *6.4/10
+· Manu Sánchez presenta este espacio que combina humor, música, entrevistas y actualidad.
+· País: España
+· Presenta: Manu Sánchez.
+· Dirección: Mercè Llorens.
+· Productora: Manuel Ramos.</desc>
+	</programme>
+	<programme start="20261210062900 +0100" stop="20261210064300 +0100" channel="La 2 Super Full HD 8k">
     <title>That's English</title>
     <desc>Cultural/Educativo,Idiomas | 2026 | TP | *5.8/10
 · Programa divulgativo que ofrece un curso de inglés a distancia.
 · País: España
 · Dirección: Andrew Morgan.</desc>
 	</programme>
-	<programme start="20261209064400 +0100" stop="20261209065800 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261210064300 +0100" stop="20261210065700 +0100" channel="La 2 Super Full HD 8k">
     <title>That's English</title>
     <desc>Cultural/Educativo,Idiomas | 2026 | TP | *5.8/10
 · Programa divulgativo que ofrece un curso de inglés a distancia.
 · País: España
 · Dirección: Andrew Morgan.</desc>
 	</programme>
-	<programme start="20261209065800 +0100" stop="20261209071700 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261210065700 +0100" stop="20261210071700 +0100" channel="La 2 Super Full HD 8k">
     <title>La 2 express</title>
     <desc>Entretenimiento | 2019 | TP | *6.0/10
 · En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.
 · País: España</desc>
 	</programme>
-	<programme start="20261209071700 +0100" stop="20261209074400 +0100" channel="La 2 Super Full HD 8k">
-    <title>La Costa Quebrada: Naturaleza entre las mareas</title>
-    <desc>Documentales,Naturaleza | 2025 | TP
-· Este documental recorre la belleza indómita de La Costa Quebrada, un tramo escarpado de la costa cantábrica del norte de España.
+	<programme start="20261210071700 +0100" stop="20261210074400 +0100" channel="La 2 Super Full HD 8k">
+    <title>La carrera por la vida: Guerreros natos · La carrera por la vida: Guerreros de la naturaleza</title>
+    <desc>Documentales,Naturaleza | 2015 | TP | *6.2/10
+· Los machos y hembras de la mayoría de las especies luchan ferozmente para defenderse. En este episodio analizaremos la carrera por la vida desde el punto de vista del alimento, el territorio, el estatus social y el apareamiento.
+· País: Estados Unidos y República Checa
+· Dirección: Max Serio, Bettina Dalton.
+· Productora: Max Serio.</desc>
+	</programme>
+	<programme start="20261210074400 +0100" stop="20261210081200 +0100" channel="La 2 Super Full HD 8k">
+    <title>Beatus Ille T3 · Zahara de la sierra</title>
+    <desc>Cultural/Educativo,Tradición popular | 2026 | TP | *6.0/10
+· El concepto del programa se centra en destacar la riqueza y diversidad de la vida rural en España a través de la lente de un evento anual en un pueblo.
 · País: España</desc>
 	</programme>
-	<programme start="20261209074400 +0100" stop="20261209081000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Flash Moda</title>
-    <desc>Ocio y Aficiones,Moda | 2017 | TP | *6.0/10
-· Un repaso a toda la actualidad del mundo de las pasarelas de la mano de Nieves Álvarez.
+	<programme start="20261210081200 +0100" stop="20261210090100 +0100" channel="La 2 Super Full HD 8k">
+    <title>De parque en parque: Parque Nacional de Picos de Europa</title>
+    <desc>Documentales,Naturaleza | 2022 | TP | *6.6/10
+· Es el primer Parque Nacional de España (1918). Las 67.127 hectáreas pertenecen a tres provincias, Asturias, León y Cantabria. Un lugar de naturaleza, historia y fe.
 · País: España
-· Dirección: Jesús María Montes-Fernández.</desc>
+· Productora: Radio Televisión Española (RTVE), Nubla Films, Tarabilla 97.</desc>
 	</programme>
-	<programme start="20261209081000 +0100" stop="20261209090000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Caminos de Santiago, entre el cielo y la tierra · Camino del milagro</title>
-    <desc>Documentales,Viajes | 2022 | TP | *6.0/10
-· Una síntesis de la historia y la leyenda del milagro Xacobeo, que ha mantenido durante siglos la atención de todo el mundo. Hoy llegan hasta la plaza del Obradoiro miles y miles de gozosos caminantes, unos por una motivación espiritual o religiosa.
-· País: España
-· Dirección: Pepe Azpiroz, Sergio Cabrera.</desc>
+	<programme start="20261210090100 +0100" stop="20261210092900 +0100" channel="La 2 Super Full HD 8k">
+    <title>Castillos de leyenda: Historias macabras</title>
+    <desc>Documentales,Viajes | 2022 | TP | *7.2/10
+· La popular "Torre de las ratas", en Alemania, y Evoramonte, castillo próximo a uno de los lugares más espeluznantes de Portugal: la Capela dos Ossos de Évora, cuyas paredes están revestidas por más de 5.000 piezas óseas de cuerpo humano.
+· País: España y Reino Unido
+· Productora: Radio Televisión Española (RTVE), Zona Mixta.</desc>
 	</programme>
-	<programme start="20261209090000 +0100" stop="20261209092900 +0100" channel="La 2 Super Full HD 8k">
-    <title>Página 2 T20 E368</title>
-    <desc>Entretenimiento,Tertulia | 2026 | TP | *6.0/10
-· Magacín divulgativo sobre el mundo de los libros que utiliza un tono ameno, entretenido y cercano en el que tanto el lector habitual como el ocasional encontrarán toda la información necesaria para satisfacer su interés por la lectura.
-· País: España</desc>
-	</programme>
-	<programme start="20261209092900 +0100" stop="20261209095600 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261210092900 +0100" stop="20261210095600 +0100" channel="La 2 Super Full HD 8k">
     <title>Aquí hay trabajo</title>
     <desc>Información,Magacín | TP | *6.2/10
 · Programa de empleo al alcance de los telespectadores que pueden no sólo conseguir un empleo, sino tener una completa visión del complejo mundo del trabajo.
@@ -1006,7 +1002,7 @@
 · Dirección: Antolín Romero.
 · Productora: Televisión Española (TVE).</desc>
 	</programme>
-	<programme start="20261209095600 +0100" stop="20261209105300 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261210095600 +0100" stop="20261210105600 +0100" channel="La 2 Super Full HD 8k">
     <title>La aventura del saber</title>
     <desc>Cultural/Educativo,Programa cultural | 2025 | TP | *6.0/10
 · Entrevistas y series documentales educativas sobre cultura y sociedad.
@@ -1014,63 +1010,165 @@
 · Dirección: Mara Peterssen, Lurdes Martín.
 · Productora: Televisión Española (TVE).</desc>
 	</programme>
-	<programme start="20261209105300 +0100" stop="20261209110400 +0100" channel="La 2 Super Full HD 8k">
-    <title>La 2 express</title>
-    <desc>Entretenimiento | 2019 | TP | *6.0/10
-· En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.
-· País: España</desc>
+	<programme start="20261210105600 +0100" stop="20261210111300 +0100" channel="La 2 Super Full HD 8k">
+    <title>Zoom tendencias</title>
+    <desc>Ocio y Aficiones,Ocio y cultura | 2017 | TP | *6.0/10
+· Espacio semanal dedicado a destacar y analizar el estilo de vida actual proponiendo reportajes de interiorismo, moda, restauración o cosmética. Aquellas tendencias que marcan la forma de ser hoy en día, serán tratadas en el programa.
+· País: España
+· Dirección: Mercedes Martínez, Mercedes Cámara.</desc>
 	</programme>
-	<programme start="20261209110400 +0100" stop="20261209113000 +0100" channel="La 2 Super Full HD 8k">
-    <title>La carrera por la vida: Herbívoros</title>
-    <desc>Documentales,Naturaleza | 2015 | TP | *6.0/10
-· La sabana africana es el escenario de miles de batallas diarias.
+	<programme start="20261210111300 +0100" stop="20261210115900 +0100" channel="La 2 Super Full HD 8k">
+    <title>Un país para comérselo: Lanzarote. Abrazos de mar y de volcanes</title>
+    <desc>Documentales,Gastronomía | 2013 | TP
+· La actriz Ana Duato recorre la geografía española deleitándose con los platos típicos de cada lugar. El programa da a conocer la tradición culinaria de diversas localidades, y muestra las rutas gastronómicas más suculenta.
+· País: España
+· Dirección: Irene Arzuaga.
+· Reparto: Ana Duato.</desc>
+	</programme>
+	<programme start="20261210115900 +0100" stop="20261210133500 +0100" channel="La 2 Super Full HD 8k">
+    <title>La caza del oro</title>
+    <desc>Cine,Oeste | 1972 | TP | *6.0/10
+· Dos aventureros tienen como objetivo una importante cantidad de oro. Uno es americano y taciturno; el otro, mexicano y extrovertido. Pese a todo, se ven obligados a colaborar.
+· País: España e Italia
+· Dirección: Juan Bosch.
+· Reparto: Juan Patiño, Juan Antonio Rubio, Esteban Dalmases, Carmen Roger, Francisco Jarque, Fernando Sancho, Anthony Steffen, Tania Alvarado, Manuel Guitián, Daniel Martín.
+· Guion: Sergio Donati, Juan Bosch, Renato Izzo, Fabio Piccioni.
+· Música: Marcello Giombini.
+· Productora: Produzioni Europee Associati (PEA), Producciones Cinematográficas Cine XX, A.P.E.A. S.a.s.</desc>
+	</programme>
+	<programme start="20261210133500 +0100" stop="20261210143100 +0100" channel="La 2 Super Full HD 8k">
+    <title>El cazador T8 E157</title>
+    <desc>Entretenimiento,Concurso | 2023 | TP | *10.0/10
+· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
+· País: España
+· Presenta: Rodrigo Vázquez.
+· Productora: Mediacrest, Radio Televisión Española (RTVE).</desc>
+	</programme>
+	<programme start="20261210143100 +0100" stop="20261210153600 +0100" channel="La 2 Super Full HD 8k">
+    <title>El cazador T8 E158</title>
+    <desc>Entretenimiento,Concurso | 2023 | TP
+· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
+· País: España
+· Presenta: Rodrigo Vázquez.
+· Productora: Mediacrest, Radio Televisión Española (RTVE).</desc>
+	</programme>
+	<programme start="20261210153600 +0100" stop="20261210163000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Saber y ganar T30 E680</title>
+    <desc>Entretenimiento,Concurso | 2026 | TP
+· Programa concurso diario en el que tres participantes demuestran sus conocimientos y su agilidad mental. Concursantes: ALICIA NAVARRO, LYDIA RODRÍGUEZ, RAÚL MOYA.
+· País: España
+· Dirección: Abigail Schaaff.</desc>
+	</programme>
+	<programme start="20261210163000 +0100" stop="20261210172500 +0100" channel="La 2 Super Full HD 8k">
+    <title>Wild Argentina: El reino del agua</title>
+    <desc>Documentales,Naturaleza | 2017 | +7 | *6.4/10
+· En la zona norte de Argentina se encuentra una de las reservas más grandes del país. Los esteros del Iberá son un gran territorio de pantanos y lagunas que cuenta con una diversidad equiparable a la del Pantanal.
+· País: Países Bajos y Reino Unido
+· Productora: National Geographic.</desc>
+	</programme>
+	<programme start="20261210172500 +0100" stop="20261210175200 +0100" channel="La 2 Super Full HD 8k">
+    <title>La carrera por la vida: Defensas</title>
+    <desc>Documentales,Naturaleza | 2015 | TP | *5.8/10
+· Algunos dan grandes zancadas y tienen afilados colmillos, otros usan venenos y trucos, pero lo que todos los depredadores tienen en común es que están bien equipados para sobrevivir.
 · País: Estados Unidos y República Checa
 · Dirección: Max Serio, Bettina Dalton.
-· Productora: Max Serio.</desc>
+· Reparto: Lee Perry.</desc>
 	</programme>
-	<programme start="20261209113000 +0100" stop="20261209121000 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261210175200 +0100" stop="20261210194800 +0100" channel="La 2 Super Full HD 8k">
+    <title>Malas lenguas T3 E518</title>
+    <desc>Entretenimiento,Magacín | 2026 | +16 | *6.6/10
+· Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.
+· País: España</desc>
+	</programme>
+	<programme start="20261210194800 +0100" stop="20261210204000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Sukha T2 E162</title>
+    <desc>Ocio y Aficiones,Salud y bienestar | 2026 | +7
+· Programa cultural y divulgativo SUKHA.
+· País: España
+· Dirección: Miguel Alarte, Carmen Bergado.
+· Productora: Miguel Prieto.</desc>
+	</programme>
+	<programme start="20261210204000 +0100" stop="20261210213000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Trivial Pursuit T1 E50</title>
+    <desc>Entretenimiento,Concurso | 2026 | TP | *6.0/10
+· Egoitz Txurruka presenta esta versión televisiva del popular juego de mesa.
+· País: España
+· Presenta: Egoitz Txurruka.
+· Productora: Radio Televisión Española (RTVE), Patricia Flores.</desc>
+	</programme>
+	<programme start="20261210213000 +0100" stop="20261210220000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Cifras y letras T3 E154</title>
+    <desc>Entretenimiento,Concurso | 2026 | TP | *6.0/10
+· Concurso cuyas pruebas deben superarse jugando con cifras y letras y donde, en cada entrega, los concursantes luchan por llevarse el bote acumulado. Presentado por Aitor Albizua, acompañado por los expertos Elena Herraiz y David Calle.
+· País: España
+· Presenta: Aitor Albizua.
+· Dirección: Alfredo Alcelay, Mikel Ciganda.
+· Productora: Radio Televisión Española (RTVE), Juan Carlos Zaldívar.</desc>
+	</programme>
+	<programme start="20261210220000 +0100" stop="20261210223500 +0100" channel="La 2 Super Full HD 8k">
+    <title>Cifras y letras T4 E572</title>
+    <desc>Entretenimiento,Concurso | 2026 | TP
+· En esta nueva entrega, dos concursantes lucharán por el título de campeón de "Cifras y Letras". Lo harán acompañados de Aitor Albizua y los expertos de cifras y letras, David Calle y Elena Herraiz, quienes validarán las respuestas.
+· País: España
+· Dirección: Alfredo Alcelay, Mikel Ciganda.
+· Productora: Juan Carlos Zaldívar.</desc>
+	</programme>
+	<programme start="20261210223500 +0100" stop="20261211004500 +0100" channel="La 2 Super Full HD 8k">
+    <title>Calle Mayor</title>
+    <desc>Cine,Drama | 1956 | TP | *6.4/10
+· Isabel, soltera y frustrada, cae en la cruel broma de un grupo que finge que uno de ellos quiere casarse con ella.
+· País: España y Francia
+· Dirección: Juan Antonio Bardem.
+· Reparto: Luis Peña, Matilde Muñoz Sampedro, José Suárez, Manuel Alexandre, Yves Massard, Betsy Blair.
+· Guion: Juan Antonio Bardem.
+· Música: Isidro B. Maiztegui, Joseph Kosma.
+· Producción: Manuel J. Goyanes.
+· Productora: Play Art, Cesáreo González Producciones Cinematográficas, Ibéria Films, Suevia Films S.A, Guión Producciones Cinematográficas.</desc>
+	</programme>
+	<programme start="20261211004500 +0100" stop="20261211014000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Juncal T1</title>
+    <desc>Series,Drama | 1989 | TP | *6.4/10
+· Juncal, ex torero marcado por una cornada, vive entre mujeres y recuerdos hasta que reencuentra a su hijo novillero y busca volver a los ruedos.
+· País: España
+· Dirección: Jaime de Armiñán.
+· Reparto: Francisco Rabal, Rafael Álvarez \, Fernando Fernán Gómez, Manolo Zarzo, Lola Flores.
+· Guion: Jaime de Armiñán.
+· Productora: Beta Film.</desc>
+	</programme>
+	<programme start="20261211014000 +0100" stop="20261211023500 +0100" channel="La 2 Super Full HD 8k">
+    <title>Juncal T1</title>
+    <desc>Series,Drama | 1989 | TP | *6.4/10
+· Juncal, ex torero marcado por una cornada, vive entre mujeres y recuerdos hasta que reencuentra a su hijo novillero y busca volver a los ruedos.
+· País: España
+· Dirección: Jaime de Armiñán.
+· Reparto: Francisco Rabal, Rafael Álvarez \, Fernando Fernán Gómez, Manolo Zarzo, Lola Flores.
+· Guion: Jaime de Armiñán.
+· Productora: Beta Film.</desc>
+	</programme>
+	<programme start="20261211023500 +0100" stop="20261211033000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Juncal T1</title>
+    <desc>Series,Drama | 1989 | TP | *6.4/10
+· Juncal, ex torero marcado por una cornada, vive entre mujeres y recuerdos hasta que reencuentra a su hijo novillero y busca volver a los ruedos.
+· País: España
+· Dirección: Jaime de Armiñán.
+· Reparto: Francisco Rabal, Rafael Álvarez \, Fernando Fernán Gómez, Manolo Zarzo, Lola Flores.
+· Guion: Jaime de Armiñán.
+· Productora: Beta Film.</desc>
+	</programme>
+	<programme start="20261211033000 +0100" stop="20261211040000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Conciertos de Radio-3 T28 · Toc</title>
+    <desc>Música,Concierto | 2026 | +7
+· Entre la melodía y la crudeza.
+· País: España</desc>
+	</programme>
+	<programme start="20261211040000 +0100" stop="20261211044000 +0100" channel="La 2 Super Full HD 8k">
     <title>Un país para comérselo: Segovia, el camino del agua</title>
     <desc>Documentales,Gastronomía | 2013 | TP | *4.4/10
 · La actriz Ana Duato recorre la geografía española deleitándose con los platos típicos de cada lugar. El programa da a conocer la tradición culinaria de diversas localidades, y muestra las rutas gastronómicas más suculenta.
 · País: España
 · Dirección: Irene Arzuaga.</desc>
 	</programme>
-	<programme start="20261209121000 +0100" stop="20261209133600 +0100" channel="La 2 Super Full HD 8k">
-    <title>Un hombre y un colt</title>
-    <desc>Cine,Oeste | 1967 | TP | *6.0/10
-· Dakota Joe, sicario contratado para matar a un médico, se rebela y roba a su patrón para ayudar a los revolucionarios.
-· País: España e Italia
-· Dirección: Tulio Demicheli.
-· Reparto: Félix Dafauce, Fernando Sancho, Mirko Ellis, Gloria Milland, Ana Carvajal, Marta Reves.
-· Guion: Vicente Maldonado, Tulio Demicheli, Nino Stresa.
-· Música: Ángel Oliver, Coriolano Gori.
-· Producción: Tulio Demicheli, Alberto Grimaldi.
-· Productora: Tulio Demicheli P.C., Produzioni Europee Associati (PEA), Produzioni Europee Associate (PEA), Alberto Grimaldi, Produzioni Europee.</desc>
-	</programme>
-	<programme start="20261209133600 +0100" stop="20261209143500 +0100" channel="La 2 Super Full HD 8k">
-    <title>El cazador T8 E155</title>
-    <desc>Entretenimiento,Concurso | 2023 | TP
-· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
-· País: España
-· Presenta: Rodrigo Vázquez.
-· Productora: Mediacrest, Radio Televisión Española (RTVE).</desc>
-	</programme>
-	<programme start="20261209143500 +0100" stop="20261209153600 +0100" channel="La 2 Super Full HD 8k">
-    <title>El cazador T8 E156</title>
-    <desc>Entretenimiento,Concurso | 2023 | TP
-· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
-· País: España
-· Presenta: Rodrigo Vázquez.
-· Productora: Mediacrest, Radio Televisión Española (RTVE).</desc>
-	</programme>
-	<programme start="20261209153600 +0100" stop="20261209162900 +0100" channel="La 2 Super Full HD 8k">
-    <title>Saber y ganar T30 E679</title>
-    <desc>Entretenimiento,Concurso | 2026 | TP
-· Programa concurso diario en el que tres participantes demuestran sus conocimientos y su agilidad mental. Concursantes: ALICIA NAVARRO, LYDIA RODRÍGUEZ, RAÚL MOYA.
-· País: España
-· Dirección: Abigail Schaaff.</desc>
-	</programme>
-	<programme start="20261209162900 +0100" stop="20261209172400 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261211044000 +0100" stop="20261211053000 +0100" channel="La 2 Super Full HD 8k">
     <title>Perros salvajes: Defendiendo a la manada</title>
     <desc>Documentales,Naturaleza | 2022 | +7 | *6.4/10
 · El licaón vive en manadas de hasta cuarenta individuos. Lo que los diferencia de otros cánidos es el nivel de los vínculos sociales y emocionales que han desarrollado. Y el zorro veloz es un cánido muy peculiar ya que apenas se aleja de su guarida.
@@ -1078,352 +1176,12 @@
 · Dirección: Gavin Maxwell.
 · Productora: BBC Birmingham.</desc>
 	</programme>
-	<programme start="20261209172400 +0100" stop="20261209175200 +0100" channel="La 2 Super Full HD 8k">
-    <title>La carrera por la vida: Reptiles</title>
-    <desc>Documentales,Naturaleza | 2015 | TP | *5.8/10
-· Los cocodrilos descienden de animales que poblaron la Tierra.
-· País: Estados Unidos y República Checa
-· Dirección: Max Serio, Bettina Dalton.
-· Reparto: Lee Perry.
-· Productora: Max Serio.</desc>
-	</programme>
-	<programme start="20261209175200 +0100" stop="20261209194900 +0100" channel="La 2 Super Full HD 8k">
-    <title>Malas lenguas T3 E517</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16 | *5.0/10
-· Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.
-· País: España</desc>
-	</programme>
-	<programme start="20261209194900 +0100" stop="20261209204000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Sukha T2 E161</title>
-    <desc>Ocio y Aficiones,Salud y bienestar | 2026 | +7
-· Programa cultural y divulgativo SUKHA.
+	<programme start="20261211053000 +0100" stop="20261211060000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Zoom tendencias</title>
+    <desc>Ocio y Aficiones,Ocio y cultura | 2017 | TP | *6.0/10
+· Espacio semanal dedicado a destacar y analizar el estilo de vida actual proponiendo reportajes de interiorismo, moda, restauración o cosmética. Aquellas tendencias que marcan la forma de ser hoy en día, serán tratadas en el programa.
 · País: España
-· Dirección: Miguel Alarte, Carmen Bergado.
-· Productora: Miguel Prieto.</desc>
-	</programme>
-	<programme start="20261209204000 +0100" stop="20261209213000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Trivial Pursuit T1 E49</title>
-    <desc>Entretenimiento,Concurso | 2026 | TP | *6.2/10
-· Egoitz Txurruka presenta esta versión televisiva del popular juego de mesa.
-· País: España
-· Presenta: Egoitz Txurruka.
-· Productora: Radio Televisión Española (RTVE), Patricia Flores.</desc>
-	</programme>
-	<programme start="20261209213000 +0100" stop="20261209220500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Cifras y letras T3 E153</title>
-    <desc>Entretenimiento,Concurso | 2026 | TP | *5.8/10
-· Concurso cuyas pruebas deben superarse jugando con cifras y letras y donde, en cada entrega, los concursantes luchan por llevarse el bote acumulado. Presentado por Aitor Albizua, acompañado por los expertos Elena Herraiz y David Calle.
-· País: España
-· Presenta: Aitor Albizua.
-· Dirección: Alfredo Alcelay, Mikel Ciganda.
-· Productora: Radio Televisión Española (RTVE), Juan Carlos Zaldívar.</desc>
-	</programme>
-	<programme start="20261209220500 +0100" stop="20261209223500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Cifras y letras T4 E571</title>
-    <desc>Entretenimiento,Concurso | 2026 | TP
-· Un nuevo concursante aterriza en "Cifras y Letras" con la intención de hacerse con el bote.
-· País: España
-· Dirección: Alfredo Alcelay, Mikel Ciganda.
-· Productora: Juan Carlos Zaldívar.</desc>
-	</programme>
-	<programme start="20261209223500 +0100" stop="20261209233500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Ingeniería Romana: Puertos II</title>
-    <desc>Documentales,Ciencia tecnología | 2015 | TP
-· En "Ingeniería Romana-Puertos", el ingeniero de Obras Públicas, geógrafo e historiador, Isaac Moreno nos llevará a conocer los grandes desconocidos de la obra pública de la antigüedad: los puertos romanos.
-· País: España
-· Dirección: José Antonio Muñiz.</desc>
-	</programme>
-	<programme start="20261209233500 +0100" stop="20261210003000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Ingeniería Romana: Puertos I</title>
-    <desc>Documentales,Ciencia tecnología | 2024 | TP | *8.0/10
-· El ingeniero de Obras Públicas, geógrafo e historiador Isaac Moreno redescubre a los grandes desconocidos de la obra pública de la antigüedad: los puertos romanos.
-· País: España
-· Productora: Radio Televisión Española (RTVE).</desc>
-	</programme>
-	<programme start="20261210003000 +0100" stop="20261210011500 +0100" channel="La 2 Super Full HD 8k">
-    <title>En portada: Centros de datos, los nuevos vecinos</title>
-    <desc>Documentales,Actualidad | 2026 | TP
-· Espacio que ofrece reportajes internacionales de actualidad.
-· País: España</desc>
-	</programme>
-	<programme start="20261210011500 +0100" stop="20261210021000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Documentos TV T41 · Marginados digitales</title>
-    <desc>Información,Reportaje | 2026 | +12
-· La digitalización se considera el motor del progreso. Sin embargo, a medida que nuestro mundo se vuelve cada vez más interconectado y nuestra vida cotidiana se automatiza, está surgiendo una nueva forma de desigualdad.
-· País: España</desc>
-	</programme>
-	<programme start="20261210021000 +0100" stop="20261210025000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Metrópolis T41 · Carta blanca a Miguel Álvarez-Fernández</title>
-    <desc>Ocio y Aficiones,Espectáculo | 2026 | +12
-· Programa de cultura sobre los últimos lenguajes artísticos audiovisuales.
-· País: España
-· Dirección: Roberto Domingo.</desc>
-	</programme>
-	<programme start="20261210025000 +0100" stop="20261210032000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Conciertos de Radio-3 T28 · La Jvnta</title>
-    <desc>Música,Concierto | 2026 | +7
-· Actuaciones del más actual panorama musical al margen de las listas de ventas.
-· País: España</desc>
-	</programme>
-	<programme start="20261210032000 +0100" stop="20261210045000 +0100" channel="La 2 Super Full HD 8k">
-    <title>La Pecera</title>
-    <desc>Cine,Drama | 2023 | +12
-· Después de ser diagnosticada de cáncer, Noelia regresa a su Puerto Rico natal y se reúne con sus amigos y familia, que todavía están lidiando con la contaminación de la Marina de los EE.UU.
-· País: Puerto Rico
-· Dirección: Glorimar Marrero Sanchez, Glorimar Marrero.
-· Reparto: Isel Rodriguez, Modesto Lacen, Magali Carrasquillo, Maximiliano Rivas, Georgina Borri, Anamin Santiago, Carola García, Nancy Millan.
-· Producción: José Esteban Alenda, Amaya Izquierdo.
-· Productora: Tristana Robles, Camille Vandenbunder, Josias Tapia.</desc>
-	</programme>
-	<programme start="20261210045000 +0100" stop="20261210053000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Un país para comérselo: Valencia, el espejo del sol</title>
-    <desc>Documentales,Gastronomía | 2013 | TP | *5.6/10
-· La actriz Ana Duato recorre la geografía española deleitándose con los platos típicos de cada lugar. El programa da a conocer la tradición culinaria de diversas localidades, y muestra las rutas gastronómicas más suculenta.
-· País: España
-· Dirección: Irene Arzuaga.</desc>
-	</programme>
-	<programme start="20261210053000 +0100" stop="20261210053500 +0100" channel="La 2 Super Full HD 8k">
-    <title>La aventura del saber</title>
-    <desc>Cultural/Educativo,Programa cultural | 2025 | TP | *6.0/10
-· Entrevistas y series documentales educativas sobre cultura y sociedad.
-· País: España
-· Dirección: Mara Peterssen, Lurdes Martín.
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261210053500 +0100" stop="20261210063000 +0100" channel="La 2 Super Full HD 8k">
-    <title>La aventura del saber</title>
-    <desc>Cultural/Educativo,Programa cultural | 2025 | TP | *6.0/10
-· Entrevistas y series documentales educativas sobre cultura y sociedad.
-· País: España
-· Dirección: Mara Peterssen, Lurdes Martín.
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261210063000 +0100" stop="20261210064500 +0100" channel="La 2 Super Full HD 8k">
-    <title>That's English</title>
-    <desc>Cultural/Educativo,Idiomas | 2026 | TP | *5.8/10
-· Programa divulgativo que ofrece un curso de inglés a distancia.
-· País: España
-· Dirección: Andrew Morgan.</desc>
-	</programme>
-	<programme start="20261210064500 +0100" stop="20261210065500 +0100" channel="La 2 Super Full HD 8k">
-    <title>That's English</title>
-    <desc>Cultural/Educativo,Idiomas | 2026 | TP | *5.8/10
-· Programa divulgativo que ofrece un curso de inglés a distancia.
-· País: España
-· Dirección: Andrew Morgan.</desc>
-	</programme>
-	<programme start="20261210065500 +0100" stop="20261210074500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Gladiadores</title>
-    <desc>Documentales,Naturaleza | 2024 | TP | *6.0/10
-· Viaje a cuatro ecosistemas en el mundo donde los gladiadores salvajes, desde los animales más pequeños hasta los más grandes, luchan por la supervivencia.
-· País: Estados Unidos y Reino Unido
-· Dirección: Alex Hemingway, Amabel Adcock, Will Benson.
-· Reparto: Sean Bean.
-· Productora: Talesmith, Love Nature, Martin Williams.</desc>
-	</programme>
-	<programme start="20261210074500 +0100" stop="20261210081500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Beatus Ille T3</title>
-    <desc>Cultural/Educativo,Tradición popular | 2026 | TP | *6.0/10
-· Un espacio para conocer cómo es la vida en las pequeñas comunidades rurales y cuáles son sus principales tradiciones.
-· País: España</desc>
-	</programme>
-	<programme start="20261210081500 +0100" stop="20261210090000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Grandes diseños de Suecia</title>
-    <desc>Documentales,Ciencia tecnología | 2021 | TP | *6.2/10
-· El crítico de arquitectura Mark Isitt analiza varios diseños de principio a fin, además de conocer a la gente que construye casas extraordinarias en algunos de los paisajes más impresionantes de Suecia.
-· País: Reino Unido y Suecia
-· Dirección: Cherie Tarighi, Sofia Wiklund.
-· Reparto: Volker Hanisch, Jens Wendland, Mica Mylo, Nils Rieke, Christian Stark, Laura Groeneveld.</desc>
-	</programme>
-	<programme start="20261210090000 +0100" stop="20261210093000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Castillos de leyenda</title>
-    <desc>Documentales,Viajes | 2022 | TP | *6.2/10
-· Serie documental que Europa en busca de las fortalezas más destacadas y las historias y misterios que se esconden tras sus muros. Construcciones que llevan siglos en pie, alzadas como testigos mudos de la historia del continente.
-· País: España y Reino Unido
-· Dirección: Robert Fonollosa.
-· Guion: Raúl Silvestre.
-· Productora: Radio Televisión Española (RTVE), Zona Mixta, Off the Fence, Carlos Jerónimo.</desc>
-	</programme>
-	<programme start="20261210093000 +0100" stop="20261210095500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Aquí hay trabajo</title>
-    <desc>Cultural/Educativo,Programa cultural | 2025 | TP | *6.0/10
-· Programa sobre el empleo, la seguridad y la última hora del mercado laboral.
-· País: España
-· Presenta: Antolín Romero, María José Molina.
-· Dirección: Antolín Romero.
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261210095500 +0100" stop="20261210105500 +0100" channel="La 2 Super Full HD 8k">
-    <title>La aventura del saber</title>
-    <desc>Cultural/Educativo,Programa cultural | 2025 | TP | *6.0/10
-· Entrevistas y series documentales educativas sobre cultura y sociedad.
-· País: España
-· Dirección: Mara Peterssen, Lurdes Martín.
-· Productora: Televisión Española (TVE).</desc>
-	</programme>
-	<programme start="20261210105500 +0100" stop="20261210110500 +0100" channel="La 2 Super Full HD 8k">
-    <title>La 2 express</title>
-    <desc>Entretenimiento | 2019 | TP | *6.0/10
-· En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.
-· País: España</desc>
-	</programme>
-	<programme start="20261210110500 +0100" stop="20261210120000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Las rutas de Ambrosio</title>
-    <desc>Ocio y Aficiones,Cocina | 2022 | TP | *6.0/10
-· Recorrido por la riqueza gastronómica y paisajística de España.
-· País: España
-· Presenta: Verónica Zumalacárregui, Gonzalo D'Ambrosio.
-· Dirección: Javier Jiménez, Nahúm Varas, Jorge Torres-Torres.
-· Guion: Diana Laffond.
-· Productora: Rosa Pérez Roa, Radio Televisión Española (RTVE), Rosa Pérez.</desc>
-	</programme>
-	<programme start="20261210120000 +0100" stop="20261210133000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Cine</title>
-    <desc>· Programa por determinar...</desc>
-	</programme>
-	<programme start="20261210133000 +0100" stop="20261210143500 +0100" channel="La 2 Super Full HD 8k">
-    <title>El cazador</title>
-    <desc>Entretenimiento,Concurso | 2025 | TP | *6.0/10
-· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
-· País: España
-· Presenta: Ion Aramendi, Rodrigo Vázquez.
-· Productora: Radio Televisión Española (RTVE), Time Zone, S.L, Mediacrest.</desc>
-	</programme>
-	<programme start="20261210143500 +0100" stop="20261210153500 +0100" channel="La 2 Super Full HD 8k">
-    <title>El cazador</title>
-    <desc>Entretenimiento,Concurso | 2025 | TP | *6.0/10
-· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
-· País: España
-· Presenta: Ion Aramendi, Rodrigo Vázquez.
-· Productora: Radio Televisión Española (RTVE), Time Zone, S.L, Mediacrest.</desc>
-	</programme>
-	<programme start="20261210153500 +0100" stop="20261210162500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Saber y ganar</title>
-    <desc>Entretenimiento,Concurso | 2025 | TP | *5.8/10
-· Concurso cultural con varios participantes que compiten hasta eliminarse entre sí.
-· País: España
-· Presenta: Jordi Hurtado, Pilar Vázquez.
-· Dirección: Sergi Schaaff.
-· Productora: Quart.</desc>
-	</programme>
-	<programme start="20261210162500 +0100" stop="20261210172000 +0100" channel="La 2 Super Full HD 8k">
-    <title>La vida secreta de los koalas</title>
-    <desc>Documentales,Naturaleza | 2016 | TP | *6.0/10
-· A pesar de necesitar dormir entre 18 y 21 horas al día, los koalas son capaces de desplegar una gran cantidad de energía, agilidad y agresividad, especialmente en tiempos de celo. Esta serie documental desvela sus secretos.
-· País: Australia y Estados Unidos
-· Dirección: Phil Stebbing, Ashley Davies.
-· Reparto: Virge Gilchrist.</desc>
-	</programme>
-	<programme start="20261210172000 +0100" stop="20261210175000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Tecnología animal</title>
-    <desc>Documentales,Naturaleza | 2021 | TP | *6.0/10
-· Esta serie investiga cómo podríamos aprovechar las capacidades únicas de adaptación de la naturaleza para revolucionar nuestro futuro.
-· País: Estados Unidos y Reino Unido
-· Productora: Beach House Pictures.</desc>
-	</programme>
-	<programme start="20261210175000 +0100" stop="20261210194500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Malas lenguas T3</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16 | *6.2/10
-· Gonzalo Miró presenta este magacín de actualidad en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.
-· País: España
-· Dirección: Jesús Cintora.</desc>
-	</programme>
-	<programme start="20261210194500 +0100" stop="20261210204000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Sukha T2</title>
-    <desc>Entretenimiento,Magacín | 2026 | +7 | *6.0/10
-· Magacín diario con una amplia mirada al panorama cultural actual que gira sobre tres términos: felicidad, placer y bienestar, que son precisamente el significado de la palabra sánscrita 'sukha'.
-· País: España
-· Presenta: Pablo González Batista, Pablo Motos, Susana Castañón, Jerónimo Fernández.
-· Dirección: Miguel Alarte, Carmen Bergado, Miguel Ángel Hoyos.
-· Productora: Miguel Prieto, Radio Televisión Española (RTVE).</desc>
-	</programme>
-	<programme start="20261210204000 +0100" stop="20261210212500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Trivial Pursuit T1</title>
-    <desc>Entretenimiento,Concurso | 2026 | TP | *6.0/10
-· Egoitz Txurruka presenta esta versión televisiva del popular juego de mesa.
-· País: España
-· Presenta: Egoitz Txurruka.
-· Dirección: Álvaro Manzano.
-· Productora: Time Zone, S.L, Radio Televisión Española (RTVE), Patricia Flores.</desc>
-	</programme>
-	<programme start="20261210212500 +0100" stop="20261210220000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Cifras y letras T3</title>
-    <desc>Entretenimiento,Concurso | 2025 | TP | *6.0/10
-· Concurso cuyas pruebas deben superarse jugando con cifras y letras y donde, en cada entrega, los concursantes luchan por llevarse el bote acumulado. Presentado por Aitor Albizua, acompañado por los expertos Elena Herraiz y David Calle.
-· País: España
-· Presenta: Aitor Albizua.
-· Dirección: Alfredo Alcelay, Mikel Ciganda.
-· Productora: Radio Televisión Española (RTVE), Juan Carlos Zaldívar.</desc>
-	</programme>
-	<programme start="20261210220000 +0100" stop="20261210223000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Cifras y letras T3</title>
-    <desc>Entretenimiento,Concurso | 2025 | TP | *6.0/10
-· Concurso cuyas pruebas deben superarse jugando con cifras y letras y donde, en cada entrega, los concursantes luchan por llevarse el bote acumulado. Presentado por Aitor Albizua, acompañado por los expertos Elena Herraiz y David Calle.
-· País: España
-· Presenta: Aitor Albizua.
-· Dirección: Alfredo Alcelay, Mikel Ciganda.
-· Productora: Radio Televisión Española (RTVE), Juan Carlos Zaldívar.</desc>
-	</programme>
-	<programme start="20261210223000 +0100" stop="20261211010000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Cine</title>
-    <desc>· Programa por determinar...</desc>
-	</programme>
-	<programme start="20261211010000 +0100" stop="20261211015500 +0100" channel="La 2 Super Full HD 8k">
-    <title>La barraca T1</title>
-    <desc>Series,Drama | 1979 | TP | *6.2/10
-· El Tío Barret mata a Don Salvador y va a prisión; la familia Batiste ocupa la barraca y sufre el rechazo violento de los huertanos.
-· País: España
-· Dirección: León Klimovsky.
-· Reparto: Álvaro de Luna, Verónica Orueta, Marisa de Leza, Estela Delgado, Ángel Sempere, Victoria Abril, José Luis Lemos, Eduardo Fajardo, Victoria Tejela, Esperanza Solano, Andrés Atienza, Guillermo Carmona, Diana Salcedo, Lola Herrera.
-· Guion: Manuel Mur Oti.
-· Productora: Eduardo Manzanos, Eduardo Brochero, Televisión Española (TVE), Aldebarán Films S.A.</desc>
-	</programme>
-	<programme start="20261211015500 +0100" stop="20261211025000 +0100" channel="La 2 Super Full HD 8k">
-    <title>La barraca T1</title>
-    <desc>Series,Drama | 1979 | TP | *6.2/10
-· El Tío Barret mata a Don Salvador y va a prisión; la familia Batiste ocupa la barraca y sufre el rechazo violento de los huertanos.
-· País: España
-· Dirección: León Klimovsky.
-· Reparto: Álvaro de Luna, Verónica Orueta, Marisa de Leza, Estela Delgado, Ángel Sempere, Victoria Abril, José Luis Lemos, Eduardo Fajardo, Victoria Tejela, Esperanza Solano, Andrés Atienza, Guillermo Carmona, Diana Salcedo, Lola Herrera.
-· Guion: Manuel Mur Oti.
-· Productora: Eduardo Manzanos, Eduardo Brochero, Televisión Española (TVE), Aldebarán Films S.A.</desc>
-	</programme>
-	<programme start="20261211025000 +0100" stop="20261211033500 +0100" channel="La 2 Super Full HD 8k">
-    <title>La barraca T1</title>
-    <desc>Series,Drama | 1979 | TP | *6.2/10
-· El Tío Barret mata a Don Salvador y va a prisión; la familia Batiste ocupa la barraca y sufre el rechazo violento de los huertanos.
-· País: España
-· Dirección: León Klimovsky.
-· Reparto: Álvaro de Luna, Verónica Orueta, Marisa de Leza, Estela Delgado, Ángel Sempere, Victoria Abril, José Luis Lemos, Eduardo Fajardo, Victoria Tejela, Esperanza Solano, Andrés Atienza, Guillermo Carmona, Diana Salcedo, Lola Herrera.
-· Guion: Manuel Mur Oti.
-· Productora: Eduardo Manzanos, Eduardo Brochero, Televisión Española (TVE), Aldebarán Films S.A.</desc>
-	</programme>
-	<programme start="20261211033500 +0100" stop="20261211040500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Conciertos de Radio-3</title>
-    <desc>Música,Concierto | 2026 | +7 | *5.8/10
-· Programa musical que recoge la actuación en directo de algún cantante o grupo.
-· País: España
-· Dirección: Tomás Fernando Flores.</desc>
-	</programme>
-	<programme start="20261211040500 +0100" stop="20261211050000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Las rutas de Ambrosio</title>
-    <desc>Ocio y Aficiones,Cocina | 2022 | TP | *6.2/10
-· Recorrido por la riqueza gastronómica y paisajística de España.
-· País: España
-· Presenta: Verónica Zumalacárregui, Gonzalo D'Ambrosio.
-· Dirección: Javier Jiménez, Nahúm Varas, Jorge Torres-Torres.
-· Guion: Diana Laffond.
-· Productora: Rosa Pérez Roa, Radio Televisión Española (RTVE), Rosa Pérez.</desc>
-	</programme>
-	<programme start="20261211050000 +0100" stop="20261211054500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Documental</title>
-    <desc>· Programa por determinar...</desc>
-	</programme>
-	<programme start="20261211054500 +0100" stop="20261211060000 +0100" channel="La 2 Super Full HD 8k">
-    <title>La 2 express</title>
-    <desc>Entretenimiento | 2019 | TP | *6.0/10
-· En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.
-· País: España</desc>
+· Dirección: Mercedes Martínez, Mercedes Cámara.</desc>
 	</programme>
 	<programme start="20261211060000 +0100" stop="20261211063000 +0100" channel="La 2 Super Full HD 8k">
     <title>En lengua de signos</title>
@@ -1446,30 +1204,21 @@
 · País: España
 · Dirección: Andrew Morgan.</desc>
 	</programme>
-	<programme start="20261211065500 +0100" stop="20261211071000 +0100" channel="La 2 Super Full HD 8k">
-    <title>La 2 express</title>
-    <desc>Entretenimiento | 2019 | TP | *6.0/10
-· En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.
-· País: España</desc>
+	<programme start="20261211065500 +0100" stop="20261211074500 +0100" channel="La 2 Super Full HD 8k">
+    <title>Un año en la vida de una nutria</title>
+    <desc>Documentales,Naturaleza | 2020 | TP | *6.2/10
+· La nutria, es famosa por su naturaleza juguetona y su agilidad bajo el agua. Sin embargo, la mayor parte de su vida pasa desapercibida. Siguiendo a una joven familia de nutrias, desvelaremos algunos de sus secretos.
+· País: Alemania
+· Dirección: Phil Coles.</desc>
 	</programme>
-	<programme start="20261211071000 +0100" stop="20261211080000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Gladiadores</title>
-    <desc>Documentales,Naturaleza | 2024 | TP | *6.0/10
-· Viaje a cuatro ecosistemas en el mundo donde los gladiadores salvajes, desde los animales más pequeños hasta los más grandes, luchan por la supervivencia.
-· País: Estados Unidos y Reino Unido
-· Dirección: Alex Hemingway, Amabel Adcock, Will Benson.
-· Reparto: Sean Bean.
-· Productora: Talesmith, Love Nature, Martin Williams.</desc>
+	<programme start="20261211074500 +0100" stop="20261211083500 +0100" channel="La 2 Super Full HD 8k">
+    <title>De parque en parque</title>
+    <desc>Documentales,Naturaleza | 2022 | TP | *6.2/10
+· Los parques nacionales españoles tienen una estrecha relación con el territorio.
+· País: España
+· Productora: Radio Televisión Española (RTVE), Nubla Films, Tarabilla 97.</desc>
 	</programme>
-	<programme start="20261211080000 +0100" stop="20261211084500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Grandes diseños de Suecia</title>
-    <desc>Documentales,Ciencia tecnología | 2021 | TP | *6.2/10
-· El crítico de arquitectura Mark Isitt analiza varios diseños de principio a fin, además de conocer a la gente que construye casas extraordinarias en algunos de los paisajes más impresionantes de Suecia.
-· País: Reino Unido y Suecia
-· Dirección: Cherie Tarighi, Sofia Wiklund.
-· Reparto: Volker Hanisch, Jens Wendland, Mica Mylo, Nils Rieke, Christian Stark, Laura Groeneveld.</desc>
-	</programme>
-	<programme start="20261211084500 +0100" stop="20261211093000 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261211083500 +0100" stop="20261211093000 +0100" channel="La 2 Super Full HD 8k">
     <title>De tapas por España T3</title>
     <desc>Ocio y Aficiones,Cocina | 2026 | TP | *6.2/10
 · Un viaje donde se marida la historia, el arte y la gastronomía.
@@ -1478,27 +1227,28 @@
 	</programme>
 	<programme start="20261211093000 +0100" stop="20261211095500 +0100" channel="La 2 Super Full HD 8k">
     <title>Aquí hay trabajo</title>
-    <desc>Cultural/Educativo,Programa cultural | 2025 | TP | *6.0/10
-· Programa sobre el empleo, la seguridad y la última hora del mercado laboral.
+    <desc>Información,Magacín | TP | *6.2/10
+· Programa de empleo al alcance de los telespectadores que pueden no sólo conseguir un empleo, sino tener una completa visión del complejo mundo del trabajo.
 · País: España
 · Presenta: Antolín Romero, María José Molina.
 · Dirección: Antolín Romero.
 · Productora: Televisión Española (TVE).</desc>
 	</programme>
-	<programme start="20261211095500 +0100" stop="20261211105500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261211095500 +0100" stop="20261211110000 +0100" channel="La 2 Super Full HD 8k">
     <title>UNED</title>
     <desc>Cultural/Educativo,Formación | 2017 | TP | *6.0/10
 · Programa educativo vinculado a los cursos de la U.N.E.D.
 · País: España
 · Productora: Centro de Diseño y Producción de Medios Audiovisuales (CEMAV).</desc>
 	</programme>
-	<programme start="20261211105500 +0100" stop="20261211110500 +0100" channel="La 2 Super Full HD 8k">
-    <title>La 2 express</title>
-    <desc>Entretenimiento | 2019 | TP | *6.0/10
-· En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.
-· País: España</desc>
+	<programme start="20261211110000 +0100" stop="20261211111500 +0100" channel="La 2 Super Full HD 8k">
+    <title>¡Qué animal!</title>
+    <desc>Ocio y Aficiones,Naturaleza | 2023 | TP | *6.0/10
+· El programa se adentra en las particularidades de la fauna de nuestro planeta con una nueva perspectiva. ¿En qué nos parecemos? ¿Cómo nos relacionamos?
+· País: España
+· Dirección: Sergi Castelar.</desc>
 	</programme>
-	<programme start="20261211110500 +0100" stop="20261211113000 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261211111500 +0100" stop="20261211114000 +0100" channel="La 2 Super Full HD 8k">
     <title>El escarabajo verde</title>
     <desc>Documentales,Naturaleza | 2026 | TP | *6.0/10
 · Programa divulgativo sobre ecología y medio ambiente. Sus contenidos quieren llegar a un público amplio y no especializado, para que todos descubran que la ecología es interesante porque es necesaria, útil y amena.
@@ -1509,7 +1259,7 @@
 · Guion: Mónica Lázaro.
 · Productora: Televisión Española (TVE).</desc>
 	</programme>
-	<programme start="20261211113000 +0100" stop="20261211120000 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261211114000 +0100" stop="20261211133500 +0100" channel="La 2 Super Full HD 8k">
     <title>El escarabajo verde</title>
     <desc>Documentales,Naturaleza | 2026 | TP | *6.0/10
 · Programa divulgativo sobre ecología y medio ambiente. Sus contenidos quieren llegar a un público amplio y no especializado, para que todos descubran que la ecología es interesante porque es necesaria, útil y amena.
@@ -1520,11 +1270,7 @@
 · Guion: Mónica Lázaro.
 · Productora: Televisión Española (TVE).</desc>
 	</programme>
-	<programme start="20261211120000 +0100" stop="20261211133000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Cine</title>
-    <desc>· Programa por determinar...</desc>
-	</programme>
-	<programme start="20261211133000 +0100" stop="20261211143000 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261211133500 +0100" stop="20261211143500 +0100" channel="La 2 Super Full HD 8k">
     <title>El cazador</title>
     <desc>Entretenimiento,Concurso | 2025 | TP | *6.0/10
 · Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
@@ -1532,7 +1278,7 @@
 · Presenta: Ion Aramendi, Rodrigo Vázquez.
 · Productora: Radio Televisión Española (RTVE), Time Zone, S.L, Mediacrest.</desc>
 	</programme>
-	<programme start="20261211143000 +0100" stop="20261211153500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261211143500 +0100" stop="20261211153500 +0100" channel="La 2 Super Full HD 8k">
     <title>El cazador</title>
     <desc>Entretenimiento,Concurso | 2025 | TP | *6.0/10
 · Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
@@ -1540,7 +1286,7 @@
 · Presenta: Ion Aramendi, Rodrigo Vázquez.
 · Productora: Radio Televisión Española (RTVE), Time Zone, S.L, Mediacrest.</desc>
 	</programme>
-	<programme start="20261211153500 +0100" stop="20261211162500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261211153500 +0100" stop="20261211172000 +0100" channel="La 2 Super Full HD 8k">
     <title>Saber y ganar</title>
     <desc>Entretenimiento,Concurso | 2025 | TP | *5.8/10
 · Concurso cultural con varios participantes que compiten hasta eliminarse entre sí.
@@ -1549,20 +1295,14 @@
 · Dirección: Sergi Schaaff.
 · Productora: Quart.</desc>
 	</programme>
-	<programme start="20261211162500 +0100" stop="20261211171500 +0100" channel="La 2 Super Full HD 8k">
-    <title>La vida secreta de los koalas</title>
-    <desc>Documentales,Naturaleza | 2016 | TP | *6.0/10
-· A pesar de necesitar dormir entre 18 y 21 horas al día, los koalas son capaces de desplegar una gran cantidad de energía, agilidad y agresividad, especialmente en tiempos de celo. Esta serie documental desvela sus secretos.
-· País: Australia y Estados Unidos
-· Dirección: Phil Stebbing, Ashley Davies.
-· Reparto: Virge Gilchrist.</desc>
-	</programme>
-	<programme start="20261211171500 +0100" stop="20261211175000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Tecnología animal</title>
-    <desc>Documentales,Naturaleza | 2021 | TP | *6.0/10
-· Esta serie investiga cómo podríamos aprovechar las capacidades únicas de adaptación de la naturaleza para revolucionar nuestro futuro.
-· País: Estados Unidos y Reino Unido
-· Productora: Beach House Pictures.</desc>
+	<programme start="20261211172000 +0100" stop="20261211175000 +0100" channel="La 2 Super Full HD 8k">
+    <title>La carrera por la vida</title>
+    <desc>Documentales,Naturaleza | 2015 | TP | *6.0/10
+· Documental que explora los animales que se adaptan mediante mutaciones aleatorias.
+· País: Estados Unidos y República Checa
+· Dirección: Max Serio, Bettina Dalton.
+· Reparto: Lee Perry.
+· Productora: Max Serio.</desc>
 	</programme>
 	<programme start="20261211175000 +0100" stop="20261211194500 +0100" channel="La 2 Super Full HD 8k">
     <title>Malas lenguas T3</title>
@@ -1573,23 +1313,23 @@
 	</programme>
 	<programme start="20261211194500 +0100" stop="20261211204000 +0100" channel="La 2 Super Full HD 8k">
     <title>Sukha T2</title>
-    <desc>Entretenimiento,Magacín | 2026 | +7 | *6.0/10
+    <desc>Entretenimiento,Magacín | 2026 | TP | *6.0/10
 · Magacín diario con una amplia mirada al panorama cultural actual que gira sobre tres términos: felicidad, placer y bienestar, que son precisamente el significado de la palabra sánscrita 'sukha'.
 · País: España
 · Presenta: Pablo González Batista, Pablo Motos, Susana Castañón, Jerónimo Fernández.
 · Dirección: Miguel Alarte, Carmen Bergado, Miguel Ángel Hoyos.
 · Productora: Miguel Prieto, Radio Televisión Española (RTVE).</desc>
 	</programme>
-	<programme start="20261211204000 +0100" stop="20261211212500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261211204000 +0100" stop="20261211213000 +0100" channel="La 2 Super Full HD 8k">
     <title>Trivial Pursuit T1</title>
     <desc>Entretenimiento,Concurso | 2026 | TP | *6.0/10
 · Egoitz Txurruka presenta esta versión televisiva del popular juego de mesa.
 · País: España
 · Presenta: Egoitz Txurruka.
-· Dirección: Alvaro Manzano.
+· Dirección: Álvaro Manzano.
 · Productora: Time Zone, S.L, Radio Televisión Española (RTVE), Patricia Flores.</desc>
 	</programme>
-	<programme start="20261211212500 +0100" stop="20261211220000 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261211213000 +0100" stop="20261211220000 +0100" channel="La 2 Super Full HD 8k">
     <title>Cifras y letras T3</title>
     <desc>Entretenimiento,Concurso | 2025 | TP | *6.0/10
 · Concurso cuyas pruebas deben superarse jugando con cifras y letras y donde, en cada entrega, los concursantes luchan por llevarse el bote acumulado. Presentado por Aitor Albizua, acompañado por los expertos Elena Herraiz y David Calle.
@@ -1598,7 +1338,16 @@
 · Dirección: Alfredo Alcelay, Mikel Ciganda.
 · Productora: Radio Televisión Española (RTVE), Juan Carlos Zaldívar.</desc>
 	</programme>
-	<programme start="20261211220000 +0100" stop="20261211223000 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261211220000 +0100" stop="20261211223500 +0100" channel="La 2 Super Full HD 8k">
+    <title>Cifras y letras T4</title>
+    <desc>Entretenimiento,Concurso | 2026 | TP | *5.8/10
+· Concurso cuyas pruebas deben superarse jugando con cifras y letras y donde, en cada entrega, los concursantes luchan por llevarse el bote acumulado. Presentado por Aitor Albizua, acompañado por los expertos Elena Herraiz y David Calle.
+· País: España
+· Presenta: Aitor Albizua.
+· Dirección: Alfredo Alcelay, Mikel Ciganda.
+· Productora: Radio Televisión Española (RTVE), Juan Carlos Zaldívar.</desc>
+	</programme>
+	<programme start="20261211223500 +0100" stop="20261211230000 +0100" channel="La 2 Super Full HD 8k">
     <title>Plano general</title>
     <desc>Información,Entrevista | 2025 | +7 | *6.0/10
 · El periodista Jenaro Castro muestra el lado humano de personajes relevantes.
@@ -1606,59 +1355,53 @@
 · Dirección: Jenaro Castro Muiña, Jenaro Muiña.
 · Productora: Radio Televisión Española (RTVE).</desc>
 	</programme>
-	<programme start="20261211223000 +0100" stop="20261212002000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Cine</title>
-    <desc>· Programa por determinar...</desc>
+	<programme start="20261211230000 +0100" stop="20261212005000 +0100" channel="La 2 Super Full HD 8k">
+    <title>El falsificador de pasaportes</title>
+    <desc>Cine,Drama | 2022 | +12 | *6.2/10
+· Berlín, 1942. En plena Segunda Guerra Mundial, el joven judío Cioma Schönhaus se ha quedado solo cuando su familia es llevada a campos de concentración. Aprovechando su talento para falsificar documentos suplanta la identidad de un oficial.
+· País: Alemania y Luxemburgo
+· Dirección: Maggie Peren.
+· Reparto: Louis Hofmann, Luna Wedler, Jonathan Berlin, Steve Karier, Nina Gummich, Jochanah Mahnke.
+· Guion: Maggie Peren.
+· Música: Mario Grigorov.
+· Producción: Dietrich Kluge, Jutta Lieck-Klenke, Alexander Dumreicher-Ivanceanu, Bady Minck.
+· Productora: Network Movie Film-und Fernsehproduktion, Zweites Deutsches Fernsehen (ZDF), Dreifilm GbR, Amour Fou Luxembourg, Filmförderungsanstalt (FFA), Alexander Dumreicher-Ivanceanu.</desc>
 	</programme>
-	<programme start="20261212002000 +0100" stop="20261212015500 +0100" channel="La 2 Super Full HD 8k">
-    <title>Cine</title>
-    <desc>· Programa por determinar...</desc>
+	<programme start="20261212005000 +0100" stop="20261212021500 +0100" channel="La 2 Super Full HD 8k">
+    <title>Harka</title>
+    <desc>Cine,Drama | 2022 | +12 | *6.0/10
+· Ali, un hombre que vende gasolina ilegalmente en las calles de Sidi Bouzid (Túnez) sueña con una vida mejor en Europa. Sin embargo, cuando su padre muere, Ali debe volver a casa para ocuparse de su familia, pero la situación social le llevará al límite.
+· País: Francia, Luxemburgo y Túnez
+· Dirección: Lotfy Nathan.
+· Reparto: Adam Bessa, Najib Allagui, Anoir Nasr, Salima Maatoug, Ikbal Harbi, Khaled Brahem, Hamida Gueddich, Chaker Jammali, Sami Ghrab, Zohra Chetioui, Aladin Atrous, Mohamed Jlassi.
+· Guion: Lotfy Nathan.
+· Productora: Anonymous Content, Cinenovo, Spacemaker Productions, Alex Hughes, Doha Film Institute, The, AFAC - The Arab Fund for Arts and Culture.</desc>
 	</programme>
-	<programme start="20261212015500 +0100" stop="20261212030500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261212021500 +0100" stop="20261212032500 +0100" channel="La 2 Super Full HD 8k">
     <title>Las noches del Monumental</title>
     <desc>Música,Concierto | 2025 | TP | *6.2/10
 · Emisión de conciertos en vivo de música clásica, jazz, flamenco y copla, entre otros géneros, desde el Teatro Monumental, con grupos de la Orquesta y Coro RTVE y artistas de reconocido prestigio.
 · País: España</desc>
 	</programme>
-	<programme start="20261212030500 +0100" stop="20261212040000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Las rutas de Ambrosio</title>
-    <desc>Ocio y Aficiones,Cocina | 2022 | TP | *6.2/10
-· Recorrido por la riqueza gastronómica y paisajística de España.
-· País: España
-· Presenta: Verónica Zumalacárregui, Gonzalo D'Ambrosio.
-· Dirección: Javier Jiménez, Nahúm Varas, Jorge Torres-Torres.
-· Guion: Diana Laffond.
-· Productora: Rosa Pérez Roa, Radio Televisión Española (RTVE), Rosa Pérez.</desc>
+	<programme start="20261212032500 +0100" stop="20261212053000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Sinjar</title>
+    <desc>Cine,Drama | 2022 | +16 | *5.6/10
+· En Barcelona, Carlota busca a su hijo adolescente, que ha huido de casa. En Sinjar, en la frontera entre Irak y Siria, Hadia vive como esclava junto a tres de sus hijos. En cambio, Arjin consigue escapar... Tres mujeres separadas de sus seres queridos.
+· País: Estados Unidos y España
+· Dirección: Anna Bofarull.
+· Reparto: Nora Navas, Halima Ilter, Eman Eido, Guim Puig, Mouafaq Rushdie, Franz Harram, Àlex Casanovas.
+· Guion: Anna Bofarull.
+· Música: Gerard Pastor.
+· Producción: Anna Bofarull, Azadeh Khatibi.
+· Productora: KaBoGa, Genius at Large.</desc>
 	</programme>
-	<programme start="20261212040000 +0100" stop="20261212044000 +0100" channel="La 2 Super Full HD 8k">
-    <title>Grandes diseños de Suecia</title>
-    <desc>Documentales,Ciencia tecnología | 2021 | TP | *6.2/10
-· El crítico de arquitectura Mark Isitt analiza varios diseños de principio a fin, además de conocer a la gente que construye casas extraordinarias en algunos de los paisajes más impresionantes de Suecia.
-· País: Reino Unido y Suecia
-· Dirección: Cherie Tarighi, Sofia Wiklund.
-· Reparto: Volker Hanisch, Jens Wendland, Mica Mylo, Nils Rieke, Christian Stark, Laura Groeneveld.</desc>
-	</programme>
-	<programme start="20261212044000 +0100" stop="20261212052500 +0100" channel="La 2 Super Full HD 8k">
-    <title>La vida secreta de los koalas</title>
-    <desc>Documentales,Naturaleza | 2016 | TP | *6.0/10
-· A pesar de necesitar dormir entre 18 y 21 horas al día, los koalas son capaces de desplegar una gran cantidad de energía, agilidad y agresividad, especialmente en tiempos de celo. Esta serie documental desvela sus secretos.
-· País: Australia y Estados Unidos
-· Dirección: Phil Stebbing, Ashley Davies.
-· Reparto: Virge Gilchrist.</desc>
-	</programme>
-	<programme start="20261212052500 +0100" stop="20261212054500 +0100" channel="La 2 Super Full HD 8k">
-    <title>¡Qué animal!</title>
-    <desc>Ocio y Aficiones,Naturaleza | 2023 | TP | *6.0/10
-· El programa se adentra en las particularidades de la fauna de nuestro planeta con una nueva perspectiva. ¿En qué nos parecemos? ¿Cómo nos relacionamos?
-· País: España
-· Dirección: Sergi Castelar.</desc>
-	</programme>
-	<programme start="20261212054500 +0100" stop="20261212060000 +0100" channel="La 2 Super Full HD 8k">
-    <title>En tren por Gran Bretaña</title>
-    <desc>Documentales,Viajes | 2018 | TP | *6.0/10
-· Michael Portillo viaja por las redes ferroviarias de Gran Bretaña, Irlanda y la Isla de Man, con una copia de la Guía de Bradshaw de la década de 1840, comparando cómo los diferentes destinos han cambiado desde la época victoriana.
+	<programme start="20261212053000 +0100" stop="20261212060000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Wild Argentina</title>
+    <desc>Documentales,Naturaleza | 2017 | +7 | *5.8/10
+· Los animales más salvajes de Argentina aparecen en esta serie documental. Aquí, todos los animales tienen un sangriento instinto de supervivencia. Por ejemplo, os depredadores de las laderas de los Andes o de la Patagonia.
 · País: Reino Unido
-· Presenta: Michael Portillo.</desc>
+· Dirección: Poppy Riddle.
+· Productora: National Geographic.</desc>
 	</programme>
 	<programme start="20261212060000 +0100" stop="20261212061500 +0100" channel="La 2 Super Full HD 8k">
     <title>¡Qué animal!</title>
@@ -2621,96 +2364,481 @@
 · País: España
 · Dirección: Sergi Castelar.</desc>
 	</programme>
-  <programme start="20261209003000 -0600" stop="20261209010000 -0600" channel="MX | Canal TV Azteca">
+	<programme start="20261216053000 +0100" stop="20261216063000 +0100" channel="La 2 Super Full HD 8k">
+    <title>La aventura del saber</title>
+    <desc>Cultural/Educativo,Programa cultural | 2025 | TP | *6.0/10
+· Entrevistas y series documentales educativas sobre cultura y sociedad.
+· País: España
+· Dirección: Mara Peterssen, Lurdes Martín.
+· Productora: Televisión Española (TVE).</desc>
+	</programme>
+	<programme start="20261216063000 +0100" stop="20261216064500 +0100" channel="La 2 Super Full HD 8k">
+    <title>That's English</title>
+    <desc>Cultural/Educativo,Idiomas | 2026 | TP | *5.8/10
+· Programa divulgativo que ofrece un curso de inglés a distancia.
+· País: España
+· Dirección: Andrew Morgan.</desc>
+	</programme>
+	<programme start="20261216064500 +0100" stop="20261216065500 +0100" channel="La 2 Super Full HD 8k">
+    <title>That's English</title>
+    <desc>Cultural/Educativo,Idiomas | 2026 | TP | *5.8/10
+· Programa divulgativo que ofrece un curso de inglés a distancia.
+· País: España
+· Dirección: Andrew Morgan.</desc>
+	</programme>
+	<programme start="20261216065500 +0100" stop="20261216072000 +0100" channel="La 2 Super Full HD 8k">
+    <title>La 2 express</title>
+    <desc>Entretenimiento | 2019 | TP | *6.0/10
+· En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.
+· País: España</desc>
+	</programme>
+	<programme start="20261216072000 +0100" stop="20261216075000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Caravana educativa</title>
+    <desc>Cultural/Educativo,Formación | 2024 | TP | *6.0/10
+· Sara Escudero y Luis Quevedo viajan en una caravana acompañados de maestros educativos referentes en España. A través de sus talleres, aprenderemos cómo transmiten sus conocimientos a los más pequeños.
+· País: España
+· Presenta: Sara Escudero, Luis Quevedo.</desc>
+	</programme>
+	<programme start="20261216075000 +0100" stop="20261216081500 +0100" channel="La 2 Super Full HD 8k">
+    <title>Flash Moda</title>
+    <desc>Ocio y Aficiones,Moda | 2017 | TP | *6.0/10
+· Un repaso a toda la actualidad del mundo de las pasarelas de la mano de Nieves Álvarez.
+· País: España
+· Dirección: Jesús María Montes-Fernández.</desc>
+	</programme>
+	<programme start="20261216081500 +0100" stop="20261216090000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Grandes diseños de Suecia</title>
+    <desc>Documentales,Ciencia tecnología | 2021 | TP | *6.2/10
+· El crítico de arquitectura Mark Isitt analiza varios diseños de principio a fin, además de conocer a la gente que construye casas extraordinarias en algunos de los paisajes más impresionantes de Suecia.
+· País: Reino Unido y Suecia
+· Dirección: Cherie Tarighi, Sofia Wiklund.
+· Reparto: Volker Hanisch, Jens Wendland, Mica Mylo, Nils Rieke, Christian Stark, Laura Groeneveld.</desc>
+	</programme>
+	<programme start="20261216090000 +0100" stop="20261216093000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Página 2</title>
+    <desc>Cultural/Educativo,Literatura | 2025 | TP | *6.0/10
+· Magacín divulgativo sobre el mundo de los libros que utiliza un tono ameno, entretenido y cercano en el que tanto el lector habitual como el ocasional encontrarán toda la información necesaria para satisfacer su interés por la lectura.
+· País: España
+· Presenta: Óscar López.</desc>
+	</programme>
+	<programme start="20261216093000 +0100" stop="20261216095500 +0100" channel="La 2 Super Full HD 8k">
+    <title>Aquí hay trabajo</title>
+    <desc>Cultural/Educativo,Programa cultural | 2025 | TP | *6.0/10
+· Programa sobre el empleo, la seguridad y la última hora del mercado laboral.
+· País: España
+· Presenta: Antolín Romero, María José Molina.
+· Dirección: Antolín Romero.
+· Productora: Televisión Española (TVE).</desc>
+	</programme>
+	<programme start="20261216095500 +0100" stop="20261216105500 +0100" channel="La 2 Super Full HD 8k">
+    <title>La aventura del saber</title>
+    <desc>Cultural/Educativo,Programa cultural | 2025 | TP | *6.0/10
+· Entrevistas y series documentales educativas sobre cultura y sociedad.
+· País: España
+· Dirección: Mara Peterssen, Lurdes Martín.
+· Productora: Televisión Española (TVE).</desc>
+	</programme>
+	<programme start="20261216105500 +0100" stop="20261216115000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Las rutas de</title>
+    <desc>Ocio y Aficiones,Cocina | 2018 | TP | *5.8/10
+· Nahum Varas dirige este programa presentado por Verónica Zumalacárregui, quien nos enseña la gastronomia de las islas Canarias acercándose a sus gentes y mostrando los productos emblemáticos y recetarios de cada una de las islas.
+· País: España
+· Presenta: Verónica Zumalacárregui.
+· Dirección: Nahúm Varas.
+· Guion: Diana Laffond.
+· Productora: Radio Televisión Española (RTVE).</desc>
+	</programme>
+	<programme start="20261216115000 +0100" stop="20261216133000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Cine</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+	<programme start="20261216133000 +0100" stop="20261216143000 +0100" channel="La 2 Super Full HD 8k">
+    <title>El cazador</title>
+    <desc>Entretenimiento,Concurso | 2025 | TP | *6.0/10
+· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
+· País: España
+· Presenta: Ion Aramendi, Rodrigo Vázquez.
+· Productora: Radio Televisión Española (RTVE), Time Zone, S.L, Mediacrest.</desc>
+	</programme>
+	<programme start="20261216143000 +0100" stop="20261216153500 +0100" channel="La 2 Super Full HD 8k">
+    <title>El cazador</title>
+    <desc>Entretenimiento,Concurso | 2025 | TP | *6.0/10
+· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
+· País: España
+· Presenta: Ion Aramendi, Rodrigo Vázquez.
+· Productora: Radio Televisión Española (RTVE), Time Zone, S.L, Mediacrest.</desc>
+	</programme>
+	<programme start="20261216153500 +0100" stop="20261216162500 +0100" channel="La 2 Super Full HD 8k">
+    <title>Saber y ganar</title>
+    <desc>Entretenimiento,Concurso | 2025 | TP | *5.8/10
+· Concurso cultural con varios participantes que compiten hasta eliminarse entre sí.
+· País: España
+· Presenta: Jordi Hurtado, Pilar Vázquez.
+· Dirección: Sergi Schaaff.
+· Productora: Quart.</desc>
+	</programme>
+	<programme start="20261216162500 +0100" stop="20261216172000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Documental</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+	<programme start="20261216172000 +0100" stop="20261216175000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Tecnología animal</title>
+    <desc>Documentales,Naturaleza | 2021 | TP | *6.0/10
+· Esta serie investiga cómo podríamos aprovechar las capacidades únicas de adaptación de la naturaleza para revolucionar nuestro futuro.
+· País: Estados Unidos y Reino Unido
+· Productora: Beach House Pictures.</desc>
+	</programme>
+	<programme start="20261216175000 +0100" stop="20261216194500 +0100" channel="La 2 Super Full HD 8k">
+    <title>Malas lenguas T3</title>
+    <desc>Entretenimiento,Magacín | 2026 | +16 | *6.2/10
+· Gonzalo Miró presenta este magacín de actualidad en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.
+· País: España
+· Dirección: Jesús Cintora.</desc>
+	</programme>
+	<programme start="20261216194500 +0100" stop="20261216204000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Sukha T2</title>
+    <desc>Entretenimiento,Magacín | 2026 | +7 | *6.0/10
+· Magacín diario con una amplia mirada al panorama cultural actual que gira sobre tres términos: felicidad, placer y bienestar, que son precisamente el significado de la palabra sánscrita 'sukha'.
+· País: España
+· Presenta: Pablo González Batista, Pablo Motos, Susana Castañón, Jerónimo Fernández.
+· Dirección: Miguel Alarte, Carmen Bergado, Miguel Ángel Hoyos.
+· Productora: Miguel Prieto, Radio Televisión Española (RTVE).</desc>
+	</programme>
+	<programme start="20261216204000 +0100" stop="20261216212500 +0100" channel="La 2 Super Full HD 8k">
+    <title>Trivial Pursuit T1</title>
+    <desc>Entretenimiento,Concurso | 2026 | TP | *6.0/10
+· Egoitz Txurruka presenta esta versión televisiva del popular juego de mesa.
+· País: España
+· Presenta: Egoitz Txurruka.
+· Dirección: Álvaro Manzano.
+· Productora: Time Zone, S.L, Radio Televisión Española (RTVE), Patricia Flores.</desc>
+	</programme>
+	<programme start="20261216212500 +0100" stop="20261216220000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Cifras y letras T3</title>
+    <desc>Entretenimiento,Concurso | 2025 | TP | *6.0/10
+· Concurso cuyas pruebas deben superarse jugando con cifras y letras y donde, en cada entrega, los concursantes luchan por llevarse el bote acumulado. Presentado por Aitor Albizua, acompañado por los expertos Elena Herraiz y David Calle.
+· País: España
+· Presenta: Aitor Albizua.
+· Dirección: Alfredo Alcelay, Mikel Ciganda.
+· Productora: Radio Televisión Española (RTVE), Juan Carlos Zaldívar.</desc>
+	</programme>
+	<programme start="20261216220000 +0100" stop="20261216223000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Cifras y letras T3</title>
+    <desc>Entretenimiento,Concurso | 2025 | TP | *6.0/10
+· Concurso cuyas pruebas deben superarse jugando con cifras y letras y donde, en cada entrega, los concursantes luchan por llevarse el bote acumulado. Presentado por Aitor Albizua, acompañado por los expertos Elena Herraiz y David Calle.
+· País: España
+· Presenta: Aitor Albizua.
+· Dirección: Alfredo Alcelay, Mikel Ciganda.
+· Productora: Radio Televisión Española (RTVE), Juan Carlos Zaldívar.</desc>
+	</programme>
+	<programme start="20261216223000 +0100" stop="20261216233000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Documental</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+	<programme start="20261216233000 +0100" stop="20261217001000 +0100" channel="La 2 Super Full HD 8k">
+    <title>En portada</title>
+    <desc>Documentales,Actualidad | 2026 | TP | *5.8/10
+· Espacio que ofrece reportajes internacionales de actualidad.
+· País: España
+· Presenta: Lorenzo Milá.
+· Dirección: José Antonio Guardiola.
+· Productora: Televisión Española (TVE), Radio Televisión Española (RTVE).</desc>
+	</programme>
+	<programme start="20261217001000 +0100" stop="20261217010500 +0100" channel="La 2 Super Full HD 8k">
+    <title>Documentos TV</title>
+    <desc>Información,Reportaje | 2025 | +7 | *6.0/10
+· Prestigiosos reportajes y documentales de televisiones y productoras de todo el mundo.
+· País: España
+· Dirección: Pilar Requena.
+· Productora: Televisión Española (TVE).</desc>
+	</programme>
+	<programme start="20261217010500 +0100" stop="20261217020000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Documental</title>
+    <desc>· Programa por determinar...</desc>
+	</programme>
+	<programme start="20261217020000 +0100" stop="20261217023000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Conciertos de Radio-3</title>
+    <desc>Música,Concierto | 2026 | +7 | *5.8/10
+· Programa musical que recoge la actuación en directo de algún cantante o grupo.
+· País: España
+· Dirección: Tomás Fernando Flores.</desc>
+	</programme>
+	<programme start="20261217023000 +0100" stop="20261217032500 +0100" channel="La 2 Super Full HD 8k">
+    <title>Las rutas de Ambrosio</title>
+    <desc>Ocio y Aficiones,Cocina | 2022 | TP | *6.0/10
+· Recorrido por la riqueza gastronómica y paisajística de España.
+· País: España
+· Presenta: Verónica Zumalacárregui, Gonzalo D'Ambrosio.
+· Dirección: Javier Jiménez, Nahúm Varas, Jorge Torres-Torres.
+· Guion: Diana Laffond.
+· Productora: Rosa Pérez Roa, Radio Televisión Española (RTVE), Rosa Pérez.</desc>
+	</programme>
+	<programme start="20261217032500 +0100" stop="20261217041000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Grandes diseños de Suecia</title>
+    <desc>Documentales,Ciencia tecnología | 2020 | *6.0/10
+· El crítico de arquitectura Mark Isitt analiza varios diseños de principio a fin, además de conocer a la gente que construye casas extraordinarias en algunos de los paisajes más impresionantes de Suecia.
+· País: Suecia
+· Presenta: Mark Isitt.
+· Dirección: Cherie Tarighi, Sofia Wiklund.
+· Reparto: Volker Hanisch.
+· Productora: TV4 Sweden.</desc>
+	</programme>
+	<programme start="20261217041000 +0100" stop="20261217050000 +0100" channel="La 2 Super Full HD 8k">
+    <title>Gladiadores</title>
+    <desc>Documentales,Naturaleza | 2024 | TP | *6.0/10
+· Viaje a cuatro ecosistemas en el mundo donde los gladiadores salvajes, desde los animales más pequeños hasta los más grandes, luchan por la supervivencia.
+· País: Estados Unidos y Reino Unido
+· Dirección: Alex Hemingway, Amabel Adcock, Will Benson.
+· Reparto: Sean Bean.
+· Productora: Talesmith, Love Nature, Martin Williams.</desc>
+	</programme>
+	<programme start="20261217050000 +0100" stop="20261217052500 +0100" channel="La 2 Super Full HD 8k">
+    <title>¡Qué animal!</title>
+    <desc>Ocio y Aficiones,Naturaleza | 2023 | TP | *6.0/10
+· El programa se adentra en las particularidades de la fauna de nuestro planeta con una nueva perspectiva. ¿En qué nos parecemos? ¿Cómo nos relacionamos?
+· País: España
+· Dirección: Sergi Castelar.</desc>
+	</programme>
+	<programme start="20261217052500 +0100" stop="20261217053000 +0100" channel="La 2 Super Full HD 8k">
+    <title>La 2 express</title>
+    <desc>Entretenimiento | 2019 | TP | *6.0/10
+· En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.
+· País: España</desc>
+	</programme>
+  <programme start="20261210003000 -0600" stop="20261210010000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">AQC</title>
   </programme>
-  <programme start="20261209010000 -0600" stop="20261209020000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210010000 -0600" stop="20261210020000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Ventaneando</title>
     <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
     <date>1996</date>
     <category lang="es">Programa</category>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
   </programme>
-  <programme start="20261209020000 -0600" stop="20261209030000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210020000 -0600" stop="20261210030000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
     <sub-title lang="es">6 a 10</sub-title>
   </programme>
-  <programme start="20261209030000 -0600" stop="20261209040000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210030000 -0600" stop="20261210040000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Rutas de la Vida</title>
     <sub-title lang="es">56 a 60</sub-title>
   </programme>
-  <programme start="20261209040000 -0600" stop="20261209050000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210040000 -0600" stop="20261210050000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Lo que la gente cuenta</title>
     <sub-title lang="es">16 a 20</sub-title>
   </programme>
-  <programme start="20261209050000 -0600" stop="20261209053000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210050000 -0600" stop="20261210053000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">El otro México</title>
     <sub-title lang="es">56 a 60</sub-title>
   </programme>
-  <programme start="20261209053000 -0600" stop="20261209060000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210053000 -0600" stop="20261210060000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">AQC</title>
   </programme>
-  <programme start="20261209060000 -0600" stop="20261209070000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210060000 -0600" stop="20261210070000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Hechos Contigo</title>
   </programme>
-  <programme start="20261209070000 -0600" stop="20261209090000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210070000 -0600" stop="20261210090000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Hechos A.M</title>
   </programme>
-  <programme start="20261209090000 -0600" stop="20261209110000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210090000 -0600" stop="20261210110000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Venga la alegría</title>
     <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
     <date>2006</date>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
   </programme>
-  <programme start="20261209110000 -0600" stop="20261209130000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210110000 -0600" stop="20261210130000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Venga la alegría</title>
     <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
     <date>2006</date>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
   </programme>
-  <programme start="20261209130000 -0600" stop="20261209140000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210130000 -0600" stop="20261210140000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Ventaneando</title>
     <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
     <date>1996</date>
     <category lang="es">Programa</category>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
   </programme>
-  <programme start="20261209140000 -0600" stop="20261209150000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210140000 -0600" stop="20261210150000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Hechos meridiano</title>
   </programme>
-  <programme start="20261209150000 -0600" stop="20261209163000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210150000 -0600" stop="20261210163000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Al extremo</title>
   </programme>
-  <programme start="20261209163000 -0600" stop="20261209183000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210163000 -0600" stop="20261210183000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Acércate a Rocío</title>
   </programme>
-  <programme start="20261209183000 -0600" stop="20261209193000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210183000 -0600" stop="20261210193000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Ventaneando</title>
     <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
     <date>1996</date>
     <category lang="es">Programa</category>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
   </programme>
-  <programme start="20261209193000 -0600" stop="20261209203000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210193000 -0600" stop="20261210203000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Rutas de la Vida</title>
     <sub-title lang="es">56 a 60</sub-title>
   </programme>
-  <programme start="20261209203000 -0600" stop="20261209213000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210203000 -0600" stop="20261210213000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
     <sub-title lang="es">6 a 10</sub-title>
   </programme>
-  <programme start="20261209213000 -0600" stop="20261209223000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210213000 -0600" stop="20261210223000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Lo que la gente cuenta</title>
     <sub-title lang="es">16 a 20</sub-title>
   </programme>
-  <programme start="20261209223000 -0600" stop="20261209233000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210223000 -0600" stop="20261210233000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Noticiero hechos noche</title>
   </programme>
-  <programme start="20261209233000 -0600" stop="20261210000000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Tolerancia cero</title>
-  </programme>
-  <programme start="20261210000000 -0600" stop="20261210003000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261210233000 -0600" stop="20261211003000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">El otro México</title>
+    <sub-title lang="es">22 y 23</sub-title>
+  </programme>
+  <programme start="20261211003000 -0600" stop="20261211010000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">AQC</title>
+  </programme>
+  <programme start="20261211010000 -0600" stop="20261211020000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Ventaneando</title>
+    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
+    <date>1996</date>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
+  </programme>
+  <programme start="20261211020000 -0600" stop="20261211030000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mujeres rompiendo el silencio</title>
+    <sub-title lang="es">6 a 10</sub-title>
+  </programme>
+  <programme start="20261211030000 -0600" stop="20261211040000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Rutas de la Vida</title>
+    <sub-title lang="es">56 a 60</sub-title>
+  </programme>
+  <programme start="20261211040000 -0600" stop="20261211050000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Lo que la gente cuenta</title>
+    <sub-title lang="es">16 a 20</sub-title>
+  </programme>
+  <programme start="20261211050000 -0600" stop="20261211053000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">El otro México</title>
+    <sub-title lang="es">56 a 60</sub-title>
+  </programme>
+  <programme start="20261211053000 -0600" stop="20261211060000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">AQC</title>
+  </programme>
+  <programme start="20261211060000 -0600" stop="20261211070000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos Contigo</title>
+  </programme>
+  <programme start="20261211070000 -0600" stop="20261211090000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos A.M</title>
+  </programme>
+  <programme start="20261211090000 -0600" stop="20261211110000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261211110000 -0600" stop="20261211130000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261211130000 -0600" stop="20261211140000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Ventaneando</title>
+    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
+    <date>1996</date>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
+  </programme>
+  <programme start="20261211140000 -0600" stop="20261211150000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos meridiano</title>
+  </programme>
+  <programme start="20261211150000 -0600" stop="20261211163000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Al extremo</title>
+  </programme>
+  <programme start="20261211163000 -0600" stop="20261211183000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Acércate a Rocío</title>
+  </programme>
+  <programme start="20261211183000 -0600" stop="20261211193000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Ventaneando</title>
+    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
+    <date>1996</date>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
+  </programme>
+  <programme start="20261211193000 -0600" stop="20261211203000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Rutas de la Vida</title>
+    <sub-title lang="es">56 a 60</sub-title>
+  </programme>
+  <programme start="20261211203000 -0600" stop="20261211213000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mujeres rompiendo el silencio</title>
+    <sub-title lang="es">6 a 10</sub-title>
+  </programme>
+  <programme start="20261211213000 -0600" stop="20261211223000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Lo que la gente cuenta</title>
+    <sub-title lang="es">16 a 20</sub-title>
+  </programme>
+  <programme start="20261211223000 -0600" stop="20261211230000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Noticiero hechos noche</title>
+  </programme>
+  <programme start="20261211230000 -0600" stop="20261212000000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mañanitas a la Virgen de Guadalupe</title>
+  </programme>
+  <programme start="20261212000000 -0600" stop="20261212010000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Misa 12 de Diciembre</title>
+  </programme>
+  <programme start="20261212010000 -0600" stop="20261212020000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Ventaneando</title>
+    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
+    <date>1996</date>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
+  </programme>
+  <programme start="20261212020000 -0600" stop="20261212030000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mujeres rompiendo el silencio</title>
+    <sub-title lang="es">6 a 10</sub-title>
+  </programme>
+  <programme start="20261212030000 -0600" stop="20261212040000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Rutas de la Vida</title>
+    <sub-title lang="es">56 a 60</sub-title>
+  </programme>
+  <programme start="20261212040000 -0600" stop="20261212050000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Lo que la gente cuenta</title>
+    <sub-title lang="es">16 a 20</sub-title>
+  </programme>
+  <programme start="20261212050000 -0600" stop="20261212053000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">El otro México</title>
+  </programme>
+  <programme start="20261212053000 -0600" stop="20261212060000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">AQC</title>
+  </programme>
+  <programme start="20261212060000 -0600" stop="20261212080000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Échenme al gato</title>
+  </programme>
+  <programme start="20261212080000 -0600" stop="20261212090000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos Sábado</title>
+  </programme>
+  <programme start="20261212090000 -0600" stop="20261212110000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261212110000 -0600" stop="20261212130000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261212130000 -0600" stop="20261212150000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Sábado al extremo</title>
+  </programme>
+  <programme start="20261212150000 -0600" stop="20261212160000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mujeres rompiendo el silencio</title>
+  </programme>
+  <programme start="20261212160000 -0600" stop="20261212170000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mujeres rompiendo el silencio</title>
+  </programme>
+  <programme start="20261212170000 -0600" stop="20261212180000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mujeres rompiendo el silencio</title>
   </programme>
   <programme start="20261210003000 -0600" stop="20261210010000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">AQC</title>
@@ -2864,370 +2992,88 @@
   <programme start="20261211163000 -0600" stop="20261211183000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Acércate a Rocío</title>
   </programme>
-  <programme start="20261209003000 -0600" stop="20261209010000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">AQC</title>
-  </programme>
-  <programme start="20261209010000 -0600" stop="20261209020000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261211183000 -0600" stop="20261211193000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Ventaneando</title>
     <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
     <date>1996</date>
     <category lang="es">Programa</category>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
   </programme>
-  <programme start="20261209020000 -0600" stop="20261209030000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Mujeres rompiendo el silencio</title>
-    <sub-title lang="es">6 a 10</sub-title>
-  </programme>
-  <programme start="20261209030000 -0600" stop="20261209040000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261211193000 -0600" stop="20261211203000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Rutas de la Vida</title>
     <sub-title lang="es">56 a 60</sub-title>
   </programme>
-  <programme start="20261209040000 -0600" stop="20261209050000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Lo que la gente cuenta</title>
-    <sub-title lang="es">16 a 20</sub-title>
-  </programme>
-  <programme start="20261209050000 -0600" stop="20261209053000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">El otro México</title>
-    <sub-title lang="es">56 a 60</sub-title>
-  </programme>
-  <programme start="20261209053000 -0600" stop="20261209060000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">AQC</title>
-  </programme>
-  <programme start="20261209060000 -0600" stop="20261209070000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos Contigo</title>
-  </programme>
-  <programme start="20261209070000 -0600" stop="20261209090000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos A.M</title>
-  </programme>
-  <programme start="20261209090000 -0600" stop="20261209110000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría</title>
-    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
-    <date>2006</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
-  </programme>
-  <programme start="20261209110000 -0600" stop="20261209130000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría</title>
-    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
-    <date>2006</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
-  </programme>
-  <programme start="20261209130000 -0600" stop="20261209140000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Ventaneando</title>
-    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
-    <date>1996</date>
-    <category lang="es">Programa</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
-  </programme>
-  <programme start="20261209140000 -0600" stop="20261209150000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos meridiano</title>
-  </programme>
-  <programme start="20261209150000 -0600" stop="20261209163000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Al extremo</title>
-  </programme>
-  <programme start="20261209163000 -0600" stop="20261209183000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Acércate a Rocío</title>
-  </programme>
-  <programme start="20261209183000 -0600" stop="20261209193000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Ventaneando</title>
-    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
-    <date>1996</date>
-    <category lang="es">Programa</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
-  </programme>
-  <programme start="20261209193000 -0600" stop="20261209203000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Rutas de la Vida</title>
-    <sub-title lang="es">56 a 60</sub-title>
-  </programme>
-  <programme start="20261209203000 -0600" stop="20261209213000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261211203000 -0600" stop="20261211213000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
     <sub-title lang="es">6 a 10</sub-title>
   </programme>
-  <programme start="20261209213000 -0600" stop="20261209223000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261211213000 -0600" stop="20261211223000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Lo que la gente cuenta</title>
     <sub-title lang="es">16 a 20</sub-title>
   </programme>
-  <programme start="20261209223000 -0600" stop="20261209233000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261211223000 -0600" stop="20261211230000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Noticiero hechos noche</title>
   </programme>
-  <programme start="20261209233000 -0600" stop="20261210000000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Tolerancia cero</title>
+  <programme start="20261211230000 -0600" stop="20261212000000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mañanitas a la Virgen de Guadalupe</title>
   </programme>
-  <programme start="20261210000000 -0600" stop="20261210003000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">El otro México</title>
+  <programme start="20261212000000 -0600" stop="20261212010000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Misa 12 de Diciembre</title>
   </programme>
-  <programme start="20261210003000 -0600" stop="20261210010000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">AQC</title>
-  </programme>
-  <programme start="20261210010000 -0600" stop="20261210020000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261212010000 -0600" stop="20261212020000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Ventaneando</title>
     <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
     <date>1996</date>
     <category lang="es">Programa</category>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
   </programme>
-  <programme start="20261210020000 -0600" stop="20261210030000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261212020000 -0600" stop="20261212030000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
     <sub-title lang="es">6 a 10</sub-title>
   </programme>
-  <programme start="20261210030000 -0600" stop="20261210040000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261212030000 -0600" stop="20261212040000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Rutas de la Vida</title>
     <sub-title lang="es">56 a 60</sub-title>
   </programme>
-  <programme start="20261210040000 -0600" stop="20261210050000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261212040000 -0600" stop="20261212050000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Lo que la gente cuenta</title>
     <sub-title lang="es">16 a 20</sub-title>
   </programme>
-  <programme start="20261210050000 -0600" stop="20261210053000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261212050000 -0600" stop="20261212053000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">El otro México</title>
-    <sub-title lang="es">56 a 60</sub-title>
   </programme>
-  <programme start="20261210053000 -0600" stop="20261210060000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261212053000 -0600" stop="20261212060000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">AQC</title>
   </programme>
-  <programme start="20261210060000 -0600" stop="20261210070000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos Contigo</title>
+  <programme start="20261212060000 -0600" stop="20261212080000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Échenme al gato</title>
   </programme>
-  <programme start="20261210070000 -0600" stop="20261210090000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos A.M</title>
+  <programme start="20261212080000 -0600" stop="20261212090000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos Sábado</title>
   </programme>
-  <programme start="20261210090000 -0600" stop="20261210110000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261212090000 -0600" stop="20261212110000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Venga la alegría</title>
     <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
     <date>2006</date>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
   </programme>
-  <programme start="20261210110000 -0600" stop="20261210130000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261212110000 -0600" stop="20261212130000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Venga la alegría</title>
     <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
     <date>2006</date>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
   </programme>
-  <programme start="20261210130000 -0600" stop="20261210140000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Ventaneando</title>
-    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
-    <date>1996</date>
-    <category lang="es">Programa</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
+  <programme start="20261212130000 -0600" stop="20261212150000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Sábado al extremo</title>
   </programme>
-  <programme start="20261210140000 -0600" stop="20261210150000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos meridiano</title>
-  </programme>
-  <programme start="20261210150000 -0600" stop="20261210163000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Al extremo</title>
-  </programme>
-  <programme start="20261210163000 -0600" stop="20261210183000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Acércate a Rocío</title>
-  </programme>
-  <programme start="20261210183000 -0600" stop="20261210193000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Ventaneando</title>
-    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
-    <date>1996</date>
-    <category lang="es">Programa</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
-  </programme>
-  <programme start="20261210193000 -0600" stop="20261210203000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Rutas de la Vida</title>
-    <sub-title lang="es">56 a 60</sub-title>
-  </programme>
-  <programme start="20261210203000 -0600" stop="20261210213000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261212150000 -0600" stop="20261212160000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
-    <sub-title lang="es">6 a 10</sub-title>
   </programme>
-  <programme start="20261210213000 -0600" stop="20261210223000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Lo que la gente cuenta</title>
-    <sub-title lang="es">16 a 20</sub-title>
-  </programme>
-  <programme start="20261210223000 -0600" stop="20261210233000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Noticiero hechos noche</title>
-  </programme>
-  <programme start="20261210233000 -0600" stop="20261211003000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">El otro México</title>
-    <sub-title lang="es">22 y 23</sub-title>
-  </programme>
-  <programme start="20261211003000 -0600" stop="20261211010000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">AQC</title>
-  </programme>
-  <programme start="20261211010000 -0600" stop="20261211020000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Ventaneando</title>
-    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
-    <date>1996</date>
-    <category lang="es">Programa</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
-  </programme>
-  <programme start="20261211020000 -0600" stop="20261211030000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261212160000 -0600" stop="20261212170000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
-    <sub-title lang="es">6 a 10</sub-title>
   </programme>
-  <programme start="20261211030000 -0600" stop="20261211040000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Rutas de la Vida</title>
-    <sub-title lang="es">56 a 60</sub-title>
-  </programme>
-  <programme start="20261211040000 -0600" stop="20261211050000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Lo que la gente cuenta</title>
-    <sub-title lang="es">16 a 20</sub-title>
-  </programme>
-  <programme start="20261211050000 -0600" stop="20261211053000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">El otro México</title>
-    <sub-title lang="es">56 a 60</sub-title>
-  </programme>
-  <programme start="20261211053000 -0600" stop="20261211060000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">AQC</title>
-  </programme>
-  <programme start="20261211060000 -0600" stop="20261211070000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos Contigo</title>
-  </programme>
-  <programme start="20261211070000 -0600" stop="20261211090000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos A.M</title>
-  </programme>
-  <programme start="20261211090000 -0600" stop="20261211110000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría</title>
-    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
-    <date>2006</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
-  </programme>
-  <programme start="20261211110000 -0600" stop="20261211130000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría</title>
-    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
-    <date>2006</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
-  </programme>
-  <programme start="20261211130000 -0600" stop="20261211140000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Ventaneando</title>
-    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
-    <date>1996</date>
-    <category lang="es">Programa</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
-  </programme>
-  <programme start="20261211140000 -0600" stop="20261211150000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos meridiano</title>
-  </programme>
-  <programme start="20261211150000 -0600" stop="20261211163000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Al extremo</title>
-  </programme>
-  <programme start="20261211163000 -0600" stop="20261211183000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Acércate a Rocío</title>
-  </programme>
-  <programme start="20261208003500 +0100" stop="20261208005500 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Wywiad z Miroslavem Klose</title>
-    <desc lang="pl">Wywiad z Miroslavem Klose, legendarnym napastnikiem i jednym z najlepszych strzelców w historii mundiali, w którym opowiada o karierze piłkarskiej oraz doświadczeniach zdobywanych dziś jako trener.</desc>
-    <category lang="pl">wywiad</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5561332.jpg" />
-  </programme>
-  <programme start="20261208005500 +0100" stop="20261208014500 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Olympique Lyon - Między legendą a teraźniejszością</title>
-    <desc lang="pl">Olympique to jeden z najsłynniejszych klubów we Francji. Jego złota era przypadła na pierwszą dekadę XXI w., kiedy to siedmiokrotnie sięgnął po mistrzostwo Ligue 1. Twórcy przypominają tamte sukcesy.</desc>
-    <category lang="pl">film dokumentalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984456.jpg" />
-  </programme>
-  <programme start="20261208014500 +0100" stop="20261208020000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Najlepsze gole Schalke 04</title>
-    <desc lang="pl">Barwy klubu FC Schalke 04 Gelsenkirchhen reprezentowało wielu snajperów, m.in. Klaus Fischer, Ebbe Sand, Kevin Kuranyi. W programie widzowie zobaczą najlepsze gole w historii drużyny z Gelsenkirchen.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
-  </programme>
-  <programme start="20261208020000 +0100" stop="20261208040000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga włoska - mecz: AS Roma - AC Monza</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6932954.jpg" />
-  </programme>
-  <programme start="20261208040000 +0100" stop="20261208045000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Najlepsi napastnicy Bundesligi lat 90</title>
-    <desc lang="pl">Stefan Kuntz, Mario Basler, Fredi Bobic, Ulf Kirsten, Toni Polster i wielu innych zachwycało umiejętnościami w latach 90. W programie przyjrzymy się sylwetkom łowców bramek i najpiękniejszym golom.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
-  </programme>
-  <programme start="20261208045000 +0100" stop="20261208053000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Najlepsi bramkarze Bundesligi lat 90</title>
-    <desc lang="pl">Biografie najlepszych bramkarzy lat 90., którzy zapisali się w historii niemieckiej ekstraklasy. Widzowie poznają życiorysy Olivera Kahna, Gabora Kiraly'a, Jensa Lehmanna czy Dirka Heynena.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6737167.jpg" />
-  </programme>
-  <programme start="20261208053000 +0100" stop="20261208060000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Podróż do świata Calcio</title>
-    <sub-title lang="pl">San Siro</sub-title>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796010.jpg" />
-  </programme>
-  <programme start="20261208060000 +0100" stop="20261208070000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Pierwszy tytuł Kloppa</title>
-    <desc lang="pl">Jürgen Klopp poprowadził Borussię Dortmund do mistrzostwa Bundesligi w sezonie 2010/2011. O sile zespołu stanowiło wówczas trzech Polaków: Robert Lewandowski, Jakub Błaszczykowski i Łukasz Piszczek.</desc>
-    <category lang="pl">film dokumentalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796010.jpg" />
-  </programme>
-  <programme start="20261208070000 +0100" stop="20261208090000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga niemiecka - mecz: FC Schalke 04 - Borussia Dortmund</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6900286.jpg" />
-  </programme>
-  <programme start="20261208090000 +0100" stop="20261208110000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga włoska - mecz: SS Lazio - Atalanta BC</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6579178.jpg" />
-  </programme>
-  <programme start="20261208110000 +0100" stop="20261208112000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Bundesliga Clubs</title>
-    <sub-title lang="pl">VfB Stuttgart</sub-title>
-    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
-  </programme>
-  <programme start="20261208112000 +0100" stop="20261208114000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Bundesliga Clubs</title>
-    <sub-title lang="pl">TSG Hoffenheim</sub-title>
-    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
-  </programme>
-  <programme start="20261208114000 +0100" stop="20261208120000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Bundesliga Clubs</title>
-    <sub-title lang="pl">Bayer 04 Leverkusen</sub-title>
-    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
-  </programme>
-  <programme start="20261208120000 +0100" stop="20261208140000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga portugalska - mecz: CD Santa Clara - FC Porto</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6550491.jpg" />
-  </programme>
-  <programme start="20261208140000 +0100" stop="20261208160000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Formuła 1: Grand Prix Abu Zabi</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
-  </programme>
-  <programme start="20261208160000 +0100" stop="20261208180000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga włoska - mecz: Frosinone Calcio - Inter Mediolan</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6576032.jpg" />
-  </programme>
-  <programme start="20261208180000 +0100" stop="20261208200000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga niemiecka - mecz: FC Bayern Monachium - SC Paderborn 07</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6555875.jpg" />
-  </programme>
-  <programme start="20261208200000 +0100" stop="20261208204000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Formuliada</title>
-    <desc lang="pl">Dziennikarze i eksperci związani ze stacją Eleven Sports staną w ogniu pytań sprawdzających wiedzę na temat królowej sportów motorowych. Na widzów czekają zaskakujące ciekawostki i anegdoty z padoku.</desc>
-    <date>2026</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419712.jpg" />
-    <country lang="pl">"Polska"</country>
-  </programme>
-  <programme start="20261208204000 +0100" stop="20261208224000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Formuła 1: Grand Prix Abu Zabi</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
-  </programme>
-  <programme start="20261208224000 +0100" stop="20261208231000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Ligue 1 Show</title>
-    <desc lang="pl">Magazyn poświęcony rozgrywkom ligi francuskiej. Prezentowane są w nim wywiady z zawodnikami, ligowe ciekawostki oraz zapowiedzi meczów z nadchodzącej kolejki.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6563929.jpg" />
-    <episode-num system="onscreen">E14</episode-num>
-  </programme>
-  <programme start="20261208231000 +0100" stop="20261208235000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Podróż do świata Calcio</title>
-    <sub-title lang="pl">AFC Bournemouth - Rossoneri z Wysp</sub-title>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796010.jpg" />
-  </programme>
-  <programme start="20261208235000 +0100" stop="20261209003500 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Podróż do świata Calcio</title>
-    <sub-title lang="pl">Dzień z Giacomo Caló</sub-title>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
+  <programme start="20261212170000 -0600" stop="20261212180000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mujeres rompiendo el silencio</title>
   </programme>
   <programme start="20261209003500 +0100" stop="20261209011000 +0100" channel="Eleven Sports 1 Polonia">
     <title lang="pl">Podróż do świata Calcio</title>
@@ -3457,12 +3303,10 @@
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6556892.jpg" />
   </programme>
   <programme start="20261210180000 +0100" stop="20261210184500 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Formuliada</title>
-    <desc lang="pl">Dziennikarze i eksperci związani ze stacją Eleven Sports staną w ogniu pytań sprawdzających wiedzę na temat królowej sportów motorowych. Na widzów czekają zaskakujące ciekawostki i anegdoty z padoku.</desc>
-    <date>2026</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419712.jpg" />
-    <country lang="pl">"Polska"</country>
+    <title lang="pl">Podróż do świata Calcio</title>
+    <sub-title lang="pl">Dzień z Giacomo Caló</sub-title>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
   </programme>
   <programme start="20261210184500 +0100" stop="20261210192500 +0100" channel="Eleven Sports 1 Polonia">
     <title lang="pl">Inside Serie A</title>
@@ -3479,12 +3323,11 @@
     <episode-num system="onscreen">E16</episode-num>
   </programme>
   <programme start="20261210200000 +0100" stop="20261210204000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Formuliada</title>
-    <desc lang="pl">Dziennikarze i eksperci związani ze stacją Eleven Sports staną w ogniu pytań sprawdzających wiedzę na temat królowej sportów motorowych. Na widzów czekają zaskakujące ciekawostki i anegdoty z padoku.</desc>
-    <date>2026</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984440.jpg" />
-    <country lang="pl">"Polska"</country>
+    <title lang="pl">Full Impact Serie A</title>
+    <desc lang="pl">Program poświęcony jednej z najlepszych piłkarskich lig na świecie - włoskiej Serie A.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5901248.jpg" />
+    <episode-num system="onscreen">E14</episode-num>
   </programme>
   <programme start="20261210204000 +0100" stop="20261210224000 +0100" channel="Eleven Sports 1 Polonia">
     <title lang="pl">Formuła 1: Grand Prix Abu Zabi</title>
@@ -3601,12 +3444,10 @@
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6659389.jpg" />
   </programme>
   <programme start="20261211132500 +0100" stop="20261211140000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Formuliada</title>
-    <desc lang="pl">Dziennikarze i eksperci związani ze stacją Eleven Sports staną w ogniu pytań sprawdzających wiedzę na temat królowej sportów motorowych. Na widzów czekają zaskakujące ciekawostki i anegdoty z padoku.</desc>
-    <date>2026</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984440.jpg" />
-    <country lang="pl">"Polska"</country>
+    <title lang="pl">Wywiad Eleven</title>
+    <desc lang="pl">Dziennikarze przeprowadzają wywiady między innymi z popularnymi sportowcami.</desc>
+    <category lang="pl">serial dokumentalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984456.jpg" />
   </programme>
   <programme start="20261211140000 +0100" stop="20261211160000 +0100" channel="Eleven Sports 1 Polonia">
     <title lang="pl">Formuła 1: Grand Prix Abu Zabi</title>
@@ -3731,12 +3572,10 @@
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6659389.jpg" />
   </programme>
   <programme start="20261212125000 +0100" stop="20261212133000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Formuliada</title>
-    <desc lang="pl">Dziennikarze i eksperci związani ze stacją Eleven Sports staną w ogniu pytań sprawdzających wiedzę na temat królowej sportów motorowych. Na widzów czekają zaskakujące ciekawostki i anegdoty z padoku.</desc>
-    <date>2026</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984440.jpg" />
-    <country lang="pl">"Polska"</country>
+    <title lang="pl">Podróż do świata Calcio</title>
+    <sub-title lang="pl">AFC Bournemouth - Rossoneri z Wysp</sub-title>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
   </programme>
   <programme start="20261212133000 +0100" stop="20261212144500 +0100" channel="Eleven Sports 1 Polonia">
     <title lang="pl">Formuła 1: Grand Prix Abu Zabi</title>
@@ -3781,12 +3620,10 @@
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4742982.jpg" />
   </programme>
   <programme start="20261213001500 +0100" stop="20261213005000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Formuliada</title>
-    <desc lang="pl">Dziennikarze i eksperci związani ze stacją Eleven Sports staną w ogniu pytań sprawdzających wiedzę na temat królowej sportów motorowych. Na widzów czekają zaskakujące ciekawostki i anegdoty z padoku.</desc>
-    <date>2026</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419712.jpg" />
-    <country lang="pl">"Polska"</country>
+    <title lang="pl">Wywiad Eleven</title>
+    <desc lang="pl">Dziennikarze przeprowadzają wywiady między innymi z popularnymi sportowcami.</desc>
+    <category lang="pl">serial dokumentalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984456.jpg" />
   </programme>
   <programme start="20261213005000 +0100" stop="20261213020000 +0100" channel="Eleven Sports 1 Polonia">
     <title lang="pl">Formuła 1: Grand Prix Abu Zabi</title>
@@ -3887,91 +3724,140 @@
     <category lang="pl">magazyn piłkarski</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4742982.jpg" />
   </programme>
-  <programme start="20261208000000 +0100" stop="20261208020000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga francuska - mecz: Olympique Marsylia - OGC Nice</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5901286.jpg" />
+  <programme start="20261214002000 +0100" stop="20261214004000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Wywiad z Miroslavem Klose</title>
+    <desc lang="pl">Wywiad z Miroslavem Klose, legendarnym napastnikiem i jednym z najlepszych strzelców w historii mundiali, w którym opowiada o karierze piłkarskiej oraz doświadczeniach zdobywanych dziś jako trener.</desc>
+    <category lang="pl">wywiad</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419772.jpg" />
   </programme>
-  <programme start="20261208020000 +0100" stop="20261208024500 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Moi bohaterowie</title>
-    <sub-title lang="pl">Joshua Kimmich</sub-title>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6521733.jpg" />
-  </programme>
-  <programme start="20261208024500 +0100" stop="20261208032500 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Legendy ligi niemieckiej</title>
-    <sub-title lang="pl">Lothar Matthaeus</sub-title>
-    <desc lang="pl">Biografie postaci, które trwale zapisały się w historii niemieckiej Bundesligi. W programie m.in. wywiady z zasłużonymi piłkarzami oraz klubowymi działaczami, a także wypowiedzi ekspertów piłkarskich.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4176220.jpg" />
-  </programme>
-  <programme start="20261208032500 +0100" stop="20261208040000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Birds of paradise</title>
-    <desc lang="pl">Filmowcy i dziennikarze zebrali ciekawostki dotyczące Bundesligi. Każdy znajdzie coś dla siebie, niemiecka liga bowiem to nie tylko sport, ale przedsięwzięcie dotykające różnych dziedzin życia.</desc>
+  <programme start="20261214004000 +0100" stop="20261214005500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Ousmane Dembélé - Pierwsze kroki</title>
     <category lang="pl">film dokumentalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6789153.jpg" />
   </programme>
-  <programme start="20261208040000 +0100" stop="20261208060000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga włoska - mecz: Bologna FC - AS Roma</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6556892.jpg" />
-  </programme>
-  <programme start="20261208060000 +0100" stop="20261208080000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga niemiecka - mecz: RB Lipsk - 1. FSV Mainz 05</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6627772.jpg" />
-  </programme>
-  <programme start="20261208080000 +0100" stop="20261208100000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">RC Lens - Sekrety sukcesu</title>
-    <category lang="pl">reportaż</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6846046.jpg" />
-  </programme>
-  <programme start="20261208100000 +0100" stop="20261208120000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga francuska - mecz: Olympique Marsylia - OGC Nice</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5901286.jpg" />
-  </programme>
-  <programme start="20261208120000 +0100" stop="20261208140000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga niemiecka - mecz: FC Schalke 04 - Borussia Dortmund</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6900286.jpg" />
-  </programme>
-  <programme start="20261208140000 +0100" stop="20261208160000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga włoska - mecz: AC Milan - Parma Calcio 1913</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa7044113.jpg" />
-  </programme>
-  <programme start="20261208160000 +0100" stop="20261208180000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga niemiecka - mecz: FC Bayern Monachium - SC Paderborn 07</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6555875.jpg" />
-  </programme>
-  <programme start="20261208180000 +0100" stop="20261208200000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Formuła 1</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
-  </programme>
-  <programme start="20261208200000 +0100" stop="20261208220000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga włoska - mecz: SS Lazio - Atalanta BC</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6579178.jpg" />
-  </programme>
-  <programme start="20261208220000 +0100" stop="20261208224000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Formuliada</title>
-    <desc lang="pl">Dziennikarze i eksperci związani ze stacją Eleven Sports staną w ogniu pytań sprawdzających wiedzę na temat królowej sportów motorowych. Na widzów czekają zaskakujące ciekawostki i anegdoty z padoku.</desc>
-    <date>2026</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984440.jpg" />
-    <country lang="pl">"Polska"</country>
-  </programme>
-  <programme start="20261208224000 +0100" stop="20261208231500 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Podróż do świata Calcio</title>
-    <sub-title lang="pl">Karty Panini</sub-title>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
-  </programme>
-  <programme start="20261208231500 +0100" stop="20261208234500 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">AJ Auxerre - Małe miasto, wielki klub</title>
-    <desc lang="pl">Opowieść o AJ Auxerre. Klub został założony w 1905 roku w niewielkim mieście w Burgundii. Mimo lokalizacji z dala od metropolii przez lata rzucał wyzwanie tuzom francuskiego futbolu.</desc>
+  <programme start="20261214005500 +0100" stop="20261214014000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Olympique Lyon - Między legendą a teraźniejszością</title>
+    <desc lang="pl">Olympique to jeden z najsłynniejszych klubów we Francji. Jego złota era przypadła na pierwszą dekadę XXI w., kiedy to siedmiokrotnie sięgnął po mistrzostwo Ligue 1. Twórcy przypominają tamte sukcesy.</desc>
     <category lang="pl">film dokumentalny</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419736.jpg" />
   </programme>
-  <programme start="20261208234500 +0100" stop="20261209000000 +0100" channel="Eleven Sports 2 Polonia">
+  <programme start="20261214014000 +0100" stop="20261214020000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Najlepsze gole Schalke 04</title>
+    <desc lang="pl">Barwy klubu FC Schalke 04 Gelsenkirchhen reprezentowało wielu snajperów, m.in. Klaus Fischer, Ebbe Sand, Kevin Kuranyi. W programie widzowie zobaczą najlepsze gole w historii drużyny z Gelsenkirchen.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796010.jpg" />
+  </programme>
+  <programme start="20261214020000 +0100" stop="20261214040000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - mecz: SS Lazio - AS Roma</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6556892.jpg" />
+  </programme>
+  <programme start="20261214040000 +0100" stop="20261214045000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Najlepsi napastnicy Bundesligi lat 90</title>
+    <desc lang="pl">Stefan Kuntz, Mario Basler, Fredi Bobic, Ulf Kirsten, Toni Polster i wielu innych zachwycało umiejętnościami w latach 90. W programie przyjrzymy się sylwetkom łowców bramek i najpiękniejszym golom.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
+  </programme>
+  <programme start="20261214045000 +0100" stop="20261214053000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Najlepsi bramkarze Bundesligi lat 90</title>
+    <desc lang="pl">Biografie najlepszych bramkarzy lat 90., którzy zapisali się w historii niemieckiej ekstraklasy. Widzowie poznają życiorysy Olivera Kahna, Gabora Kiraly'a, Jensa Lehmanna czy Dirka Heynena.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6737167.jpg" />
+  </programme>
+  <programme start="20261214053000 +0100" stop="20261214060000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Podróż do świata Calcio</title>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
+  </programme>
+  <programme start="20261214060000 +0100" stop="20261214070000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Bundesliga Dino</title>
+    <desc lang="pl">Historia Hamburgera SV, jednego z najbardziej utytułowanych klubów piłkarskich Bundesligi. Twórcy analizują sezon 2017/2018, kiedy Dinozaury po raz pierwszy spadły z najwyższej klasy rozgrywkowej.</desc>
+    <category lang="pl">film dokumentalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796010.jpg" />
+  </programme>
+  <programme start="20261214070000 +0100" stop="20261214090000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga niemiecka - mecz: Borussia Dortmund - FC Augsburg</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6973908.jpg" />
+  </programme>
+  <programme start="20261214090000 +0100" stop="20261214110000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - mecz: SS Lazio - AS Roma</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6556892.jpg" />
+  </programme>
+  <programme start="20261214110000 +0100" stop="20261214112000 +0100" channel="Eleven Sports 1 Polonia">
     <title lang="pl">Bundesliga Clubs</title>
+    <sub-title lang="pl">RB Lipsk</sub-title>
     <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
     <category lang="pl">magazyn piłkarski</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
+  </programme>
+  <programme start="20261214112000 +0100" stop="20261214114000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Bundesliga Clubs</title>
+    <sub-title lang="pl">VfB Stuttgart</sub-title>
+    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
+  </programme>
+  <programme start="20261214114000 +0100" stop="20261214120000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Bundesliga Clubs</title>
+    <sub-title lang="pl">TSG Hoffenheim</sub-title>
+    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
+  </programme>
+  <programme start="20261214120000 +0100" stop="20261214140000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga portugalska - mecz: FC Porto - Estrela Amadora</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa7029888.jpg" />
+  </programme>
+  <programme start="20261214140000 +0100" stop="20261214144000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Formuła 1: Grand Prix Australii</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
+  </programme>
+  <programme start="20261214144000 +0100" stop="20261214152000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Formuła 1: Grand Prix Chin</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
+  </programme>
+  <programme start="20261214152000 +0100" stop="20261214160000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Formuła 1: Grand Prix Japonii</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
+  </programme>
+  <programme start="20261214160000 +0100" stop="20261214162000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Najszybsze gole Bundesligi</title>
+    <desc lang="pl">W tym programie zobaczymy bramki, które padły zaraz po pierwszym gwizdku sędziego. Okazuje się, że w historii Bundesligi gole strzelone w pierwszych sekundach spotkań wcale nie należały do rzadkości.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
+  </programme>
+  <programme start="20261214162000 +0100" stop="20261214170000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Ligue1</title>
+    <desc lang="pl">Magazyn sportowy poświęcony rozgrywkom francuskiej Ligue 1. Prezentowane są w nim skróty wszystkich meczów minionego weekendu oraz bramki.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
+    <episode-num system="onscreen">E14</episode-num>
+  </programme>
+  <programme start="20261214170000 +0100" stop="20261214174500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Bundesliga</title>
+    <desc lang="pl">Najnowsze informacje z boisk niemieckiej ekstraklasy ze szczególnym uwzględnieniem Bayernu Monachium. Relacje z treningów i konferencji prasowych, wywiady z zawodnikami, trenerami i in.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
+    <episode-num system="onscreen">E13</episode-num>
+  </programme>
+  <programme start="20261214174500 +0100" stop="20261214182500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Serie A</title>
+    <desc lang="pl">Magazyn poświęcony rozgrywkom ligi włoskiej. Prezentowane są w nim wywiady z zawodnikami, ligowe ciekawostki oraz zapowiedzi meczów z nadchodzącej kolejki.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
+    <episode-num system="onscreen">E15</episode-num>
+  </programme>
+  <programme start="20261214182500 +0100" stop="20261214204000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - mecz: Atalanta BC - Genoa CFC</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6579178.jpg" />
+  </programme>
+  <programme start="20261214204000 +0100" stop="20261214225500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - mecz: Juventus FC - AC Monza</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6425155.jpg" />
+  </programme>
+  <programme start="20261214225500 +0100" stop="20261215000000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Eleven Top Goals</title>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5901247.jpg" />
   </programme>
   <programme start="20261209000000 +0100" stop="20261209020000 +0100" channel="Eleven Sports 2 Polonia">
     <title lang="pl">Liga francuska - mecz: Toulouse FC - Paris Saint-Germain</title>
@@ -4169,12 +4055,10 @@
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6570307.jpg" />
   </programme>
   <programme start="20261210220000 +0100" stop="20261210224500 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Formuliada</title>
-    <desc lang="pl">Dziennikarze i eksperci związani ze stacją Eleven Sports staną w ogniu pytań sprawdzających wiedzę na temat królowej sportów motorowych. Na widzów czekają zaskakujące ciekawostki i anegdoty z padoku.</desc>
-    <date>2026</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984477.jpg" />
-    <country lang="pl">"Polska"</country>
+    <title lang="pl">Podróż do świata Calcio</title>
+    <sub-title lang="pl">Stadion na wyspie</sub-title>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796010.jpg" />
   </programme>
   <programme start="20261210224500 +0100" stop="20261210232000 +0100" channel="Eleven Sports 2 Polonia">
     <title lang="pl">Inside Serie A</title>
@@ -4461,12 +4345,10 @@
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6973908.jpg" />
   </programme>
   <programme start="20261213140000 +0100" stop="20261213144000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Formuliada</title>
-    <desc lang="pl">Dziennikarze i eksperci związani ze stacją Eleven Sports staną w ogniu pytań sprawdzających wiedzę na temat królowej sportów motorowych. Na widzów czekają zaskakujące ciekawostki i anegdoty z padoku.</desc>
-    <date>2026</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984440.jpg" />
-    <country lang="pl">"Polska"</country>
+    <title lang="pl">Podróż do świata Calcio</title>
+    <sub-title lang="pl">Stadion na wyspie</sub-title>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
   </programme>
   <programme start="20261213144000 +0100" stop="20261213145500 +0100" channel="Eleven Sports 2 Polonia">
     <title lang="pl">F2: Chasing the Dream</title>
@@ -4499,5 +4381,98 @@
     <title lang="pl">Pewnego razu w Gruzji - historia Khvichy Kvaratskhelii</title>
     <category lang="pl">film dokumentalny</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6720162.jpg" />
+  </programme>
+  <programme start="20261214000000 +0100" stop="20261214020000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga francuska - mecz: FC Lorient - Lille OSC</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6932965.jpg" />
+  </programme>
+  <programme start="20261214020000 +0100" stop="20261214024500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Moi bohaterowie</title>
+    <sub-title lang="pl">Joshua Kimmich</sub-title>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6521733.jpg" />
+  </programme>
+  <programme start="20261214024500 +0100" stop="20261214032500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Legendy ligi niemieckiej</title>
+    <sub-title lang="pl">Lothar Matthaeus</sub-title>
+    <desc lang="pl">Biografie postaci, które trwale zapisały się w historii niemieckiej Bundesligi. W programie m.in. wywiady z zasłużonymi piłkarzami oraz klubowymi działaczami, a także wypowiedzi ekspertów piłkarskich.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4176220.jpg" />
+  </programme>
+  <programme start="20261214032500 +0100" stop="20261214040000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Birds of paradise</title>
+    <desc lang="pl">Filmowcy i dziennikarze zebrali ciekawostki dotyczące Bundesligi. Każdy znajdzie coś dla siebie, niemiecka liga bowiem to nie tylko sport, ale przedsięwzięcie dotykające różnych dziedzin życia.</desc>
+    <category lang="pl">film dokumentalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796010.jpg" />
+  </programme>
+  <programme start="20261214040000 +0100" stop="20261214060000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga włoska - mecz: Inter Mediolan - Torino FC</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6570307.jpg" />
+  </programme>
+  <programme start="20261214060000 +0100" stop="20261214080000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga niemiecka - mecz: 1. FSV Mainz 05 - SC Freiburg</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
+  </programme>
+  <programme start="20261214080000 +0100" stop="20261214084000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Legendy ligi niemieckiej</title>
+    <sub-title lang="pl">Lothar Matthaeus</sub-title>
+    <desc lang="pl">Biografie postaci, które trwale zapisały się w historii niemieckiej Bundesligi. W programie m.in. wywiady z zasłużonymi piłkarzami oraz klubowymi działaczami, a także wypowiedzi ekspertów piłkarskich.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4176220.jpg" />
+  </programme>
+  <programme start="20261214084000 +0100" stop="20261214091000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Legendy Bundesligi</title>
+    <desc lang="pl">Biografie postaci, które trwale zapisały się w historii niemieckiej Bundesligi. W programie m.in. wywiady z zasłużonymi piłkarzami oraz klubowymi działaczami, a także wypowiedzi ekspertów piłkarskich.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4176220.jpg" />
+  </programme>
+  <programme start="20261214091000 +0100" stop="20261214100000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Pierwszy tytuł Kloppa</title>
+    <desc lang="pl">Jürgen Klopp poprowadził Borussię Dortmund do mistrzostwa Bundesligi w sezonie 2010/2011. O sile zespołu stanowiło wówczas trzech Polaków: Robert Lewandowski, Jakub Błaszczykowski i Łukasz Piszczek.</desc>
+    <category lang="pl">film dokumentalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
+  </programme>
+  <programme start="20261214100000 +0100" stop="20261214120000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga francuska - mecz: Paris Saint-Germain - Paris FC</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6563929.jpg" />
+  </programme>
+  <programme start="20261214120000 +0100" stop="20261214140000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga niemiecka - mecz: TSG 1899 Hoffenheim - FC Bayern Monachium</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6555875.jpg" />
+  </programme>
+  <programme start="20261214140000 +0100" stop="20261214160000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga włoska - mecz: Inter Mediolan - Torino FC</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6570307.jpg" />
+  </programme>
+  <programme start="20261214160000 +0100" stop="20261214180000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga niemiecka - mecz: Borussia Dortmund - FC Augsburg</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6973908.jpg" />
+  </programme>
+  <programme start="20261214180000 +0100" stop="20261214184500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Formuła 1: Grand Prix Australii</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
+  </programme>
+  <programme start="20261214184500 +0100" stop="20261214192000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Formuła 1: Grand Prix Chin - sprint</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
+  </programme>
+  <programme start="20261214192000 +0100" stop="20261214195500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Formuła 1: Grand Prix Japonii - sesja kwalifikacyjna</title>
+    <desc lang="pl">Po rundach w Australii i Chinach cykl F1 przenosi się do Kraju Kwitnącej Wiśni. Właśnie w Suzuce zespoły inżynierów będą mogły wdrożyć pierwsze poprawki w silnikach nowych bolidów. Nadziei na odmianę swojego losu upatrują w tym m.in. Lando Norris i Max Verstappen. Mistrz oraz wicemistrz świata na starcie sezonu zostali przyćmieni przez George'a Russella i Kimiego Antonellego. Obaj kierowcy Mercedesa mają już na koncie po jednym wygranym wyścigu. Czy w Japonii umocnią się w czubie klasyfikacji generalnej.</desc>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
+  </programme>
+  <programme start="20261214195500 +0100" stop="20261214211000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Eleven Gol Live</title>
+    <desc lang="pl">Dziennikarze i eksperci stacji Eleven Sports podsumowują najciekawsze piłkarskie wydarzenia weekendu.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4742982.jpg" />
+  </programme>
+  <programme start="20261214211000 +0100" stop="20261214232000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga portugalska - mecz: SL Benfica - SC Braga</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6900574.jpg" />
+  </programme>
+  <programme start="20261214232000 +0100" stop="20261215000000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Formuła 1: Grand Prix Abu Zabi</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
   </programme>
 </tv>
