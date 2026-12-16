@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="miEPG 15/12/2026 08:50" generator-info-url="https://github.com/davidmuma/miEPG">
+<tv generator-info-name="miEPG 16/12/2026 05:09" generator-info-url="https://github.com/davidmuma/miEPG">
   <channel id="La 1 Super UHD 4k">
     <display-name>La 1 Super UHD 4k</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Nuevo_Logo_de_TVE_UHD_en_2022_%2B_2023_%2B_2024.png" />
@@ -21,22 +21,22 @@
     <display-name>Eleven Sports 2 Polonia</display-name>
     <icon src="http://epg.ovh/logo/Eleven+Sports+2.png" />
   </channel>
-	<programme start="20261215075000 +0100" stop="20261215103500 +0100" channel="La 1 Super UHD 4k">
+	<programme start="20261215075000 +0100" stop="20261215103700 +0100" channel="La 1 Super UHD 4k">
     <title>La hora de La 1: La hora de la actualidad T10 E247</title>
-    <desc>Información,Informativo | 2026 | +16
+    <desc>Información,Informativo | 2026 | +16 | *6.0/10
 · Magazine matinal en el que se reúne información de actualidad.
 · País: España
 · Dirección: Miguel Román.</desc>
 	</programme>
-	<programme start="20261215103500 +0100" stop="20261215145500 +0100" channel="La 1 Super UHD 4k">
+	<programme start="20261215103700 +0100" stop="20261215145500 +0100" channel="La 1 Super UHD 4k">
     <title>Mañaneros 360 T3 E82</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16
+    <desc>Entretenimiento,Magacín | 2026 | +16 | *6.0/10
 · Mañaneros es el magacine matinal de entretenimiento de TVE, que recoge la actualidad con rigor y en tiempo real., de una manera ágil, amable e interactiva.
 · País: España
 · Dirección: Alberto Fructuoso, Joseba Gast, Juan Lopez-Pastor.
 · Productora: Belén Cruz.</desc>
 	</programme>
-	<programme start="20261215145500 +0100" stop="20261215153000 +0100" channel="La 1 Super UHD 4k">
+	<programme start="20261215145500 +0100" stop="20261215153200 +0100" channel="La 1 Super UHD 4k">
     <title>Telediario 1</title>
     <desc>Información,Informativo | 2014 | *6.2/10
 · El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.
@@ -44,14 +44,14 @@
 · Presenta: Alejandra Herranz.
 · Productora: Televisión Española (TVE).</desc>
 	</programme>
-	<programme start="20261215153000 +0100" stop="20261215153500 +0100" channel="La 1 Super UHD 4k">
+	<programme start="20261215153200 +0100" stop="20261215153700 +0100" channel="La 1 Super UHD 4k">
     <title>Deportes 1</title>
     <desc>Deportes,Programa deportes | 2025 | TP | *6.0/10
 · Actualidad deportiva diaria nacional e internacional.
 · País: España
 · Presenta: Ana Ibáñez, Lara Gandarillas, Marcos López.</desc>
 	</programme>
-	<programme start="20261215153500 +0100" stop="20261215154000 +0100" channel="La 1 Super UHD 4k">
+	<programme start="20261215153700 +0100" stop="20261215154000 +0100" channel="La 1 Super UHD 4k">
     <title>El tiempo</title>
     <desc>Información,Meteorología | 2014 | TP | *6.2/10
 · Información sobre la previsión meteorológica de TVE.
@@ -64,13 +64,13 @@
 · Espacio de emisión del informativo de cada centro territorial de TVE.
 · País: España</desc>
 	</programme>
-	<programme start="20261215155000 +0100" stop="20261215175000 +0100" channel="La 1 Super UHD 4k">
+	<programme start="20261215155000 +0100" stop="20261215175800 +0100" channel="La 1 Super UHD 4k">
     <title>Directo al grano T3 E247</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16
+    <desc>Entretenimiento,Magacín | 2026 | +16 | *2.0/10
 · Magacín conducido por Marta Flich y Gonzalo Miró que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.
 · País: España</desc>
 	</programme>
-	<programme start="20261215175000 +0100" stop="20261215184000 +0100" channel="La 1 Super UHD 4k">
+	<programme start="20261215175800 +0100" stop="20261215184600 +0100" channel="La 1 Super UHD 4k">
     <title>Valle Salvaje T4 E125</title>
     <desc>Series,Telenovela | 2026 | +12
 · Adriana, una joven de 20 años, viaja de Madrid a Asturias tras descubrir que su matrimonio con un desconocido fue concertado en secreto y debe ir a buscarlo a casa de su tía. Allí será obligada a trabajar como criada.
@@ -78,7 +78,7 @@
 · Reparto: Rocío Suárez de Puga, Manuela Velasco, José Manuel Seda, Marina Sabadell, Mari Paz Sayago, Chechu Salgado.
 · Productora: Bambú Producciones.</desc>
 	</programme>
-	<programme start="20261215184000 +0100" stop="20261215194500 +0100" channel="La 1 Super UHD 4k">
+	<programme start="20261215184600 +0100" stop="20261215194500 +0100" channel="La 1 Super UHD 4k">
     <title>La Promesa T1 E969</title>
     <desc>Series,Drama | 2023 | +12
 · En 1913, una mujer, una venganza y una gran historia de amor.
@@ -86,7 +86,7 @@
 	</programme>
 	<programme start="20261215194500 +0100" stop="20261215202500 +0100" channel="La 1 Super UHD 4k">
     <title>Malas lenguas T3 E521</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16
+    <desc>Entretenimiento,Magacín | 2026 | +16 | *2.0/10
 · Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.
 · País: España</desc>
 	</programme>
@@ -98,7 +98,7 @@
 	</programme>
 	<programme start="20261215205000 +0100" stop="20261215225000 +0100" channel="La 1 Super UHD 4k">
     <title>DIRECTO Dieciseisavos: Zaragoza - Barcelona T26/27 · Copa del Rey Mapfre</title>
-    <desc>Deportes,Fútbol | 2026 | TP | *7.4/10
+    <desc>Deportes,Fútbol | 2026 | TP | *8.0/10
 · Partido de los dieciseisavos de final de la Copa del Rey entre Zaragoza y Barcelona.
 · País: España</desc>
 	</programme>
@@ -116,14 +116,7 @@
 · País: España
 · Guion: Miguel Ángel Hernández Arango.</desc>
 	</programme>
-	<programme start="20261216012000 +0100" stop="20261216014000 +0100" channel="La 1 Super UHD 4k">
-    <title>Making of Desposados</title>
-    <desc>Documentales,Documental | 2026 | +16
-· "Making of" del largometraje "Desposados", dirigido por Vicente Villanueva y que cuenta con la presencia de intérpretes como Pablo Chiapella, Adrián Lastra, Salva Reina o Cristina Castaño.
-· Dirección: Vicente Villanueva.
-· Reparto: Adrián Lastra, Salva Reina.</desc>
-	</programme>
-	<programme start="20261216014000 +0100" stop="20261216043500 +0100" channel="La 1 Super UHD 4k">
+	<programme start="20261216012000 +0100" stop="20261216041500 +0100" channel="La 1 Super UHD 4k">
     <title>La noche en 24 horas</title>
     <desc>Información,Informativo | 2018 | *6.2/10
 · Informativo diario nocturno presentado por Marc Sala que ofrece un análisis profundo y plural de la actualidad de la jornada.
@@ -131,6 +124,13 @@
 · Presenta: Marc Sala.
 · Dirección: Marc Sala.
 · Productora: Televisión Española (TVE).</desc>
+	</programme>
+	<programme start="20261216041500 +0100" stop="20261216043500 +0100" channel="La 1 Super UHD 4k">
+    <title>Making of Desposados</title>
+    <desc>Documentales,Documental | 2026 | +16
+· "Making of" del largometraje "Desposados", dirigido por Vicente Villanueva y que cuenta con la presencia de intérpretes como Pablo Chiapella, Adrián Lastra, Salva Reina o Cristina Castaño.
+· Dirección: Vicente Villanueva.
+· Reparto: Adrián Lastra, Salva Reina.</desc>
 	</programme>
 	<programme start="20261216043500 +0100" stop="20261216060000 +0100" channel="La 1 Super UHD 4k">
     <title>Noticias 24H</title>
@@ -210,7 +210,7 @@
 	</programme>
 	<programme start="20261216183500 +0100" stop="20261216193500 +0100" channel="La 1 Super UHD 4k">
     <title>La Promesa T1</title>
-    <desc>Series,Drama | 2023 | +12 | *6.8/10
+    <desc>Series,Drama | 2023 | +12 | *6.6/10
 · En 1913, una mujer, una venganza y una gran historia de amor.
 · País: España
 · Dirección: Miguel Conde.
@@ -250,7 +250,7 @@
 	</programme>
 	<programme start="20261216215500 +0100" stop="20261216231500 +0100" channel="La 1 Super UHD 4k">
     <title>La revuelta T3</title>
-    <desc>Entretenimiento,Entrevista | 2026 | +12 | *6.6/10
+    <desc>Entretenimiento,Late Night | 2026 | +12 | *6.6/10
 · David Broncano conduce La revuelta, un programa de atípicas entrevistas a famosos.
 · País: España
 · Presenta: David Broncano.
@@ -959,7 +959,7 @@
 · Dirección: Antonio Montero, Julián Del Olmo.
 · Productora: Televisión Española (TVE).</desc>
 	</programme>
-	<programme start="20261215073200 +0100" stop="20261215075500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215073200 +0100" stop="20261215075800 +0100" channel="La 2 Super Full HD 8k">
     <title>La carrera por la vida: Defensas</title>
     <desc>Documentales,Naturaleza | 2015 | TP | *5.8/10
 · Algunos dan grandes zancadas y tienen afilados colmillos, otros usan venenos y trucos, pero lo que todos los depredadores tienen en común es que están bien equipados para sobrevivir.
@@ -967,18 +967,20 @@
 · Dirección: Max Serio, Bettina Dalton.
 · Reparto: Lee Perry.</desc>
 	</programme>
-	<programme start="20261215075500 +0100" stop="20261215084500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215075800 +0100" stop="20261215084700 +0100" channel="La 2 Super Full HD 8k">
     <title>De parque en parque: Parque Nacional del Teide</title>
     <desc>Documentales,Naturaleza | 2022 | TP | *6.0/10
-· El parque debe su formación a unas erupciones volcánicas producidas hace millones de años.</desc>
+· El parque debe su formación a unas erupciones volcánicas producidas hace millones de años.
+· País: España
+· Productora: Radio Televisión Española (RTVE), Nubla Films, Tarabilla 97.</desc>
 	</programme>
-	<programme start="20261215084500 +0100" stop="20261215093000 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215084700 +0100" stop="20261215092900 +0100" channel="La 2 Super Full HD 8k">
     <title>Agrosfera T26 E820</title>
     <desc>Entretenimiento,Magacín | 2025 | TP
 · "Agrosfera" lleva la actualidad del campo y el mar a agricultores, ganaderos, pescadores y habitantes del medio rural.
 · País: España</desc>
 	</programme>
-	<programme start="20261215093000 +0100" stop="20261215095500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215092900 +0100" stop="20261215095600 +0100" channel="La 2 Super Full HD 8k">
     <title>Aquí hay trabajo</title>
     <desc>Información,Magacín | TP | *6.2/10
 · Programa de empleo al alcance de los telespectadores que pueden no sólo conseguir un empleo, sino tener una completa visión del complejo mundo del trabajo.
@@ -987,7 +989,7 @@
 · Dirección: Antolín Romero.
 · Productora: Televisión Española (TVE).</desc>
 	</programme>
-	<programme start="20261215095500 +0100" stop="20261215105500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215095600 +0100" stop="20261215105500 +0100" channel="La 2 Super Full HD 8k">
     <title>La aventura del saber</title>
     <desc>Cultural/Educativo,Programa cultural | 2025 | TP | *6.0/10
 · Entrevistas y series documentales educativas sobre cultura y sociedad.
@@ -995,19 +997,21 @@
 · Dirección: Mara Peterssen, Lurdes Martín.
 · Productora: Televisión Española (TVE).</desc>
 	</programme>
-	<programme start="20261215105500 +0100" stop="20261215111500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215105500 +0100" stop="20261215111800 +0100" channel="La 2 Super Full HD 8k">
     <title>Zoom tendencias</title>
     <desc>Ocio y Aficiones,Ocio y cultura | 2017 | TP | *6.0/10
 · Espacio semanal dedicado a destacar y analizar el estilo de vida actual proponiendo reportajes de interiorismo, moda, restauración o cosmética. Aquellas tendencias que marcan la forma de ser hoy en día, serán tratadas en el programa.
 · País: España
 · Dirección: Mercedes Martínez, Mercedes Cámara.</desc>
 	</programme>
-	<programme start="20261215111500 +0100" stop="20261215121000 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215111800 +0100" stop="20261215121000 +0100" channel="La 2 Super Full HD 8k">
     <title>Un país para comérselo: Burgos, raíces</title>
     <desc>Documentales,Gastronomía | 2013 | TP | *5.0/10
-· En esta ocasión Ana Duato visita la ciudad de Burgos conocida por sus yacimientos.</desc>
+· En esta ocasión Ana Duato visita la ciudad de Burgos conocida por sus yacimientos.
+· País: España
+· Dirección: Irene Arzuaga, Juan Echanove.</desc>
 	</programme>
-	<programme start="20261215121000 +0100" stop="20261215133500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215121000 +0100" stop="20261215134000 +0100" channel="La 2 Super Full HD 8k">
     <title>Plomo sobre Dallas</title>
     <desc>Cine,Oeste | 1970 | +12 | *6.0/10
 · Un forastero llega a Townstone, pueblo arrasado por el tren, y busca un rancho misterioso cuyo secreto los vecinos intentan ocultar.
@@ -1018,40 +1022,58 @@
 · Música: Ana Satrova.
 · Productora: Producciones Cinematográficas Centro S.A. (PROCENSA).</desc>
 	</programme>
-	<programme start="20261215133500 +0100" stop="20261215143500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215134000 +0100" stop="20261215143700 +0100" channel="La 2 Super Full HD 8k">
     <title>El cazador T8 E163</title>
     <desc>Entretenimiento,Concurso | 2023 | TP
-· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.</desc>
+· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
+· País: España
+· Presenta: Rodrigo Vázquez.
+· Productora: Mediacrest, Radio Televisión Española (RTVE).</desc>
 	</programme>
-	<programme start="20261215143500 +0100" stop="20261215153500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215143700 +0100" stop="20261215153600 +0100" channel="La 2 Super Full HD 8k">
     <title>El cazador T8 E164</title>
     <desc>Entretenimiento,Concurso | 2023 | TP
-· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.</desc>
+· Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
+· País: España
+· Presenta: Rodrigo Vázquez.
+· Productora: Mediacrest, Radio Televisión Española (RTVE).</desc>
 	</programme>
-	<programme start="20261215153500 +0100" stop="20261215162500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215153600 +0100" stop="20261215162800 +0100" channel="La 2 Super Full HD 8k">
     <title>Saber y ganar T30 E683</title>
     <desc>Entretenimiento,Concurso | 2026 | TP
-· Programa concurso diario en el que tres participantes demuestran sus conocimientos y su agilidad mental. Concursantes: SILVIA PASCUAL, JESÚS LABORDA, RAÚL MOYA.</desc>
+· Programa concurso diario en el que tres participantes demuestran sus conocimientos y su agilidad mental. Concursantes: SILVIA PASCUAL, JESÚS LABORDA, RAÚL MOYA.
+· País: España
+· Dirección: Abigail Schaaff.</desc>
 	</programme>
-	<programme start="20261215162500 +0100" stop="20261215172500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215162800 +0100" stop="20261215172600 +0100" channel="La 2 Super Full HD 8k">
     <title>Eslovenia salvaje</title>
     <desc>Documentales,Naturaleza | 2021 | TP | *6.2/10
-· Eslovenia es una pequeña nación verde situada en el corazón de Europa, cuya diversidad geográfica ha dado lugar a una gran abundancia de fauna y flora.</desc>
+· Eslovenia es una pequeña nación verde situada en el corazón de Europa, cuya diversidad geográfica ha dado lugar a una gran abundancia de fauna y flora.
+· País: Eslovenia
+· Dirección: Matej Vranic.
+· Reparto: Jure Longyka, Michael Manske.
+· Productora: Windrose Pictures, Fotokom.</desc>
 	</programme>
-	<programme start="20261215172500 +0100" stop="20261215175000 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215172600 +0100" stop="20261215175200 +0100" channel="La 2 Super Full HD 8k">
     <title>La carrera por la vida: La carrera a ras de suelo: La mantis</title>
     <desc>Documentales,Naturaleza | 2015 | TP | *6.0/10
-· En este episodio analizamos la carrera por la vida a una pequeña escala, que no por pequeña es menos competitiva ni menos cruel. Los insectos reptan por el suelo, saltan y cantan en los árboles y zumban y bailan por el aire.</desc>
+· En este episodio analizamos la carrera por la vida a una pequeña escala, que no por pequeña es menos competitiva ni menos cruel. Los insectos reptan por el suelo, saltan y cantan en los árboles y zumban y bailan por el aire.
+· País: Estados Unidos y República Checa
+· Dirección: Max Serio, Bettina Dalton.</desc>
 	</programme>
-	<programme start="20261215175000 +0100" stop="20261215194500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215175200 +0100" stop="20261215195000 +0100" channel="La 2 Super Full HD 8k">
     <title>Malas lenguas T3 E521</title>
-    <desc>Entretenimiento,Magacín | 2026 | +16
-· Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.</desc>
+    <desc>Entretenimiento,Magacín | 2026 | +16 | *2.0/10
+· Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.
+· País: España</desc>
 	</programme>
-	<programme start="20261215194500 +0100" stop="20261215202500 +0100" channel="La 2 Super Full HD 8k">
+	<programme start="20261215195000 +0100" stop="20261215202500 +0100" channel="La 2 Super Full HD 8k">
     <title>Sukha T2 E167</title>
     <desc>Ocio y Aficiones,Salud y bienestar | 2026 | TP
-· Programa cultural y divulgativo SUKHA.</desc>
+· Programa cultural y divulgativo SUKHA.
+· País: España
+· Dirección: Miguel Alarte, Carmen Bergado.
+· Productora: Miguel Prieto.</desc>
 	</programme>
 	<programme start="20261215202500 +0100" stop="20261215205500 +0100" channel="La 2 Super Full HD 8k">
     <title>Trivial Pursuit T1 E3</title>
@@ -1074,17 +1096,29 @@
 	<programme start="20261215213000 +0100" stop="20261215220000 +0100" channel="La 2 Super Full HD 8k">
     <title>Cifras y letras T3 E158</title>
     <desc>Entretenimiento,Concurso | 2025 | TP | *5.8/10
-· Concurso cuyas pruebas deben superarse jugando con cifras y letras y donde, en cada entrega, los concursantes luchan por llevarse el bote acumulado. Presentado por Aitor Albizua, acompañado por los expertos Elena Herraiz y David Calle.</desc>
+· Concurso cuyas pruebas deben superarse jugando con cifras y letras y donde, en cada entrega, los concursantes luchan por llevarse el bote acumulado. Presentado por Aitor Albizua, acompañado por los expertos Elena Herraiz y David Calle.
+· País: España
+· Presenta: Aitor Albizua.
+· Dirección: Alfredo Alcelay, Mikel Ciganda.
+· Productora: Radio Televisión Española (RTVE), Juan Carlos Zaldívar.</desc>
 	</programme>
 	<programme start="20261215220000 +0100" stop="20261215223500 +0100" channel="La 2 Super Full HD 8k">
     <title>Cifras y letras T4 E575</title>
     <desc>Entretenimiento,Concurso | 2026 | TP
-· En la entrega de hoy, las cifras y las letras vuelven a ser las protagonistas. Dos concursantes se enfrentarán entre sí para superar en puntos a su rival, tras una primera ronda y cuatro intensos duelos.</desc>
+· En la entrega de hoy, las cifras y las letras vuelven a ser las protagonistas. Dos concursantes se enfrentarán entre sí para superar en puntos a su rival, tras una primera ronda y cuatro intensos duelos.
+· País: España
+· Dirección: Alfredo Alcelay, Mikel Ciganda.
+· Productora: Juan Carlos Zaldívar.</desc>
 	</programme>
 	<programme start="20261215223500 +0100" stop="20261216003000 +0100" channel="La 2 Super Full HD 8k">
     <title>Versión española</title>
-    <desc>Cine
-· Explora una amplia selección de películas en Movistar Plus, desde los últimos estrenos hasta clásicos del cine y títulos imprescindibles.</desc>
+    <desc>Cine,Programa de cine | 1998 | +7 | *6.0/10
+· Programa de promoción del cine español con la proyección de una película y un coloquio.
+· País: España
+· Presenta: Cayetana Guillén Cuervo.
+· Dirección: Félix Piñuela.
+· Producción: Jesús Manrique.
+· Productora: Televisión Española (TVE).</desc>
 	</programme>
 	<programme start="20261216003000 +0100" stop="20261216015000 +0100" channel="La 2 Super Full HD 8k">
     <title>Gaza mon amour</title>
@@ -1101,12 +1135,18 @@
 	<programme start="20261216015000 +0100" stop="20261216021500 +0100" channel="La 2 Super Full HD 8k">
     <title>Conciertos de Radio-3 T28 · Versiones invierno 2</title>
     <desc>Música,Concierto | 2026 | +7
-· Actuaciones del más actual panorama musical al margen de las listas de ventas.</desc>
+· Actuaciones del más actual panorama musical al margen de las listas de ventas.
+· País: España</desc>
 	</programme>
 	<programme start="20261216021500 +0100" stop="20261216034500 +0100" channel="La 2 Super Full HD 8k">
     <title>Pequeña flor</title>
     <desc>Cine,Comedia | 2022 | +16
-· José y Lucie viven juntos un hermoso matrimonio. Cuando llega el aburrimiento, Lucie acude a un terapeuta para salvar su matrimonio, mientras su marido va a ver a Jean-Claude, su vecino.</desc>
+· José y Lucie viven juntos un hermoso matrimonio. Cuando llega el aburrimiento, Lucie acude a un terapeuta para salvar su matrimonio, mientras su marido va a ver a Jean-Claude, su vecino.
+· País: Argentina, Bélgica y Francia
+· Dirección: Santiago Mitre.
+· Reparto: Jean-Luc Piraux, Melvil Poupaud, Eva Zayas Brito Cornet, Calypso Roure, Amapola Golzman, Luca Denti, Violeta Osorio Ramirez, Thierry Robert.
+· Guion: Mariano Llinás.
+· Productora: Didar Domehri, Région Auvergne-Rhône-Alpes, Tax Shelter de Movie Tax Invest.</desc>
 	</programme>
 	<programme start="20261216034500 +0100" stop="20261216044000 +0100" channel="La 2 Super Full HD 8k">
     <title>Altas capacidades (Out of the Box)</title>
@@ -1119,7 +1159,9 @@
 	<programme start="20261216044000 +0100" stop="20261216052000 +0100" channel="La 2 Super Full HD 8k">
     <title>Un país para comérselo: Asturias azul y verde</title>
     <desc>Documentales,Gastronomía | TP | *5.2/10
-· Ana Duato se calza el vestido de neopreno para sumergirse en las aguas del Cantábrico en busca de ostras. La actriz visita Asturias para degustar platos y bebidas típicos de la región.</desc>
+· Ana Duato se calza el vestido de neopreno para sumergirse en las aguas del Cantábrico en busca de ostras. La actriz visita Asturias para degustar platos y bebidas típicos de la región.
+· País: España
+· Dirección: Irene Arzuaga, Juan Echanove.</desc>
 	</programme>
 	<programme start="20261216052000 +0100" stop="20261216053000 +0100" channel="La 2 Super Full HD 8k">
     <title>La 2 express</title>
@@ -1286,8 +1328,9 @@
 	</programme>
 	<programme start="20261216194500 +0100" stop="20261216210000 +0100" channel="La 2 Super Full HD 8k">
     <title>Gala Anual del Comité Olímpico Español</title>
-    <desc>Entretenimiento | 2026
-· Homenaje a personas y entidades que contribuyen al deporte olímpico español.</desc>
+    <desc>Entretenimiento | 2026 | TP
+· Homenaje a personas y entidades que contribuyen al deporte olímpico español.
+· País: España</desc>
 	</programme>
 	<programme start="20261216210000 +0100" stop="20261216213500 +0100" channel="La 2 Super Full HD 8k">
     <title>Trivial Pursuit T1</title>
@@ -1319,12 +1362,19 @@
 	<programme start="20261216223500 +0100" stop="20261216233500 +0100" channel="La 2 Super Full HD 8k">
     <title>Ingeniería Romana: Acueductos I</title>
     <desc>Documentales,Ciencia tecnología | 2015 | TP | *6.8/10
-· Análisis de la construcción por parte de ingenieros romanos de la red de acueductos.</desc>
+· Análisis de la construcción por parte de ingenieros romanos de la red de acueductos.
+· País: España
+· Dirección: Jose Muñiz-Javier.
+· Productora: Radio Televisión Española (RTVE).</desc>
 	</programme>
 	<programme start="20261216233500 +0100" stop="20261217002500 +0100" channel="La 2 Super Full HD 8k">
     <title>Ingeniería Romana T1 · Acueductos II</title>
     <desc>Cultural/Educativo,Programa cultural | 2024 | TP | *5.8/10
-· Análisis de la construcción por parte de ingenieros romanos de la red de acueductos.</desc>
+· Análisis de la construcción por parte de ingenieros romanos de la red de acueductos.
+· País: España
+· Presenta: Isaac Moreno.
+· Dirección: José Antonio Muñiz, Javier Téllez.
+· Productora: Radio Televisión Española (RTVE).</desc>
 	</programme>
 	<programme start="20261217002500 +0100" stop="20261217012500 +0100" channel="La 2 Super Full HD 8k">
     <title>Ingeniería Romana: Minería</title>
@@ -2587,80 +2637,6 @@
 · En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.
 · País: España</desc>
 	</programme>
-  <programme start="20261214010000 -0600" stop="20261214020000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Rutas de la Vida</title>
-  </programme>
-  <programme start="20261214020000 -0600" stop="20261214030000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Mujeres rompiendo el silencio</title>
-  </programme>
-  <programme start="20261214030000 -0600" stop="20261214040000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Mujeres rompiendo el silencio</title>
-  </programme>
-  <programme start="20261214040000 -0600" stop="20261214050000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Lo que la gente cuenta</title>
-  </programme>
-  <programme start="20261214050000 -0600" stop="20261214053000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">El otro México</title>
-  </programme>
-  <programme start="20261214053000 -0600" stop="20261214060000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">AQC</title>
-  </programme>
-  <programme start="20261214060000 -0600" stop="20261214070000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos Contigo</title>
-  </programme>
-  <programme start="20261214070000 -0600" stop="20261214090000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos A.M</title>
-  </programme>
-  <programme start="20261214090000 -0600" stop="20261214110000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría</title>
-    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
-    <date>2006</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
-  </programme>
-  <programme start="20261214110000 -0600" stop="20261214130000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría</title>
-    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
-    <date>2006</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
-  </programme>
-  <programme start="20261214130000 -0600" stop="20261214140000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Ventaneando</title>
-    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
-    <date>1996</date>
-    <category lang="es">Programa</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
-  </programme>
-  <programme start="20261214140000 -0600" stop="20261214150000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos meridiano</title>
-  </programme>
-  <programme start="20261214150000 -0600" stop="20261214163000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Al extremo</title>
-  </programme>
-  <programme start="20261214163000 -0600" stop="20261214183000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Acércate a Rocío</title>
-  </programme>
-  <programme start="20261214183000 -0600" stop="20261214193000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Ventaneando</title>
-    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
-    <date>1996</date>
-    <category lang="es">Programa</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
-  </programme>
-  <programme start="20261214193000 -0600" stop="20261214203000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Rutas de la Vida</title>
-  </programme>
-  <programme start="20261214203000 -0600" stop="20261214213000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Mujeres rompiendo el silencio</title>
-  </programme>
-  <programme start="20261214213000 -0600" stop="20261214223000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Lo que la gente cuenta</title>
-  </programme>
-  <programme start="20261214223000 -0600" stop="20261214233000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos noche</title>
-  </programme>
-  <programme start="20261214233000 -0600" stop="20261215003000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">El otro México</title>
-  </programme>
   <programme start="20261215003000 -0600" stop="20261215010000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">AQC</title>
   </programme>
@@ -2673,15 +2649,19 @@
   </programme>
   <programme start="20261215020000 -0600" stop="20261215030000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
+    <sub-title lang="es">11 al 15</sub-title>
   </programme>
   <programme start="20261215030000 -0600" stop="20261215040000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Rutas de la Vida</title>
+    <sub-title lang="es">61 al 65</sub-title>
   </programme>
   <programme start="20261215040000 -0600" stop="20261215050000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Lo que la gente cuenta</title>
+    <sub-title lang="es">21 al 25</sub-title>
   </programme>
   <programme start="20261215050000 -0600" stop="20261215053000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">El otro México</title>
+    <sub-title lang="es">61 al 65</sub-title>
   </programme>
   <programme start="20261215053000 -0600" stop="20261215060000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">AQC</title>
@@ -2729,18 +2709,22 @@
   </programme>
   <programme start="20261215193000 -0600" stop="20261215203000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Rutas de la Vida</title>
+    <sub-title lang="es">61 al 65</sub-title>
   </programme>
   <programme start="20261215203000 -0600" stop="20261215213000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
+    <sub-title lang="es">11 al 15</sub-title>
   </programme>
   <programme start="20261215213000 -0600" stop="20261215223000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Lo que la gente cuenta</title>
+    <sub-title lang="es">21 al 25</sub-title>
   </programme>
   <programme start="20261215223000 -0600" stop="20261215233000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Hechos noche</title>
   </programme>
   <programme start="20261215233000 -0600" stop="20261216003000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">El otro México</title>
+    <sub-title lang="es">26 al 29</sub-title>
   </programme>
   <programme start="20261216003000 -0600" stop="20261216010000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">AQC</title>
@@ -2754,15 +2738,19 @@
   </programme>
   <programme start="20261216020000 -0600" stop="20261216030000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
+    <sub-title lang="es">11 al 15</sub-title>
   </programme>
   <programme start="20261216030000 -0600" stop="20261216040000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Rutas de la Vida</title>
+    <sub-title lang="es">61 al 65</sub-title>
   </programme>
   <programme start="20261216040000 -0600" stop="20261216050000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Lo que la gente cuenta</title>
+    <sub-title lang="es">21 al 25</sub-title>
   </programme>
   <programme start="20261216050000 -0600" stop="20261216053000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">El otro México</title>
+    <sub-title lang="es">61 al 65</sub-title>
   </programme>
   <programme start="20261216053000 -0600" stop="20261216060000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">AQC</title>
@@ -2801,79 +2789,96 @@
   <programme start="20261216163000 -0600" stop="20261216183000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Acércate a Rocío</title>
   </programme>
-  <programme start="20261214010000 -0600" stop="20261214020000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Rutas de la Vida</title>
-  </programme>
-  <programme start="20261214020000 -0600" stop="20261214030000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Mujeres rompiendo el silencio</title>
-  </programme>
-  <programme start="20261214030000 -0600" stop="20261214040000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Mujeres rompiendo el silencio</title>
-  </programme>
-  <programme start="20261214040000 -0600" stop="20261214050000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Lo que la gente cuenta</title>
-  </programme>
-  <programme start="20261214050000 -0600" stop="20261214053000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">El otro México</title>
-  </programme>
-  <programme start="20261214053000 -0600" stop="20261214060000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">AQC</title>
-  </programme>
-  <programme start="20261214060000 -0600" stop="20261214070000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos Contigo</title>
-  </programme>
-  <programme start="20261214070000 -0600" stop="20261214090000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos A.M</title>
-  </programme>
-  <programme start="20261214090000 -0600" stop="20261214110000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría</title>
-    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
-    <date>2006</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
-  </programme>
-  <programme start="20261214110000 -0600" stop="20261214130000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría</title>
-    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
-    <date>2006</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
-  </programme>
-  <programme start="20261214130000 -0600" stop="20261214140000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261216183000 -0600" stop="20261216193000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Ventaneando</title>
     <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
     <date>1996</date>
     <category lang="es">Programa</category>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
   </programme>
-  <programme start="20261214140000 -0600" stop="20261214150000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos meridiano</title>
-  </programme>
-  <programme start="20261214150000 -0600" stop="20261214163000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Al extremo</title>
-  </programme>
-  <programme start="20261214163000 -0600" stop="20261214183000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Acércate a Rocío</title>
-  </programme>
-  <programme start="20261214183000 -0600" stop="20261214193000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Ventaneando</title>
-    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
-    <date>1996</date>
-    <category lang="es">Programa</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
-  </programme>
-  <programme start="20261214193000 -0600" stop="20261214203000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261216193000 -0600" stop="20261216203000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Rutas de la Vida</title>
+    <sub-title lang="es">61 al 65</sub-title>
   </programme>
-  <programme start="20261214203000 -0600" stop="20261214213000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261216203000 -0600" stop="20261216213000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
+    <sub-title lang="es">11 al 15</sub-title>
   </programme>
-  <programme start="20261214213000 -0600" stop="20261214223000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261216213000 -0600" stop="20261216223000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Lo que la gente cuenta</title>
+    <sub-title lang="es">21 al 25</sub-title>
   </programme>
-  <programme start="20261214223000 -0600" stop="20261214233000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261216223000 -0600" stop="20261216233000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Hechos noche</title>
   </programme>
-  <programme start="20261214233000 -0600" stop="20261215003000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261216233000 -0600" stop="20261217000000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Tolerancia cero</title>
+  </programme>
+  <programme start="20261217000000 -0600" stop="20261217003000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">El otro México</title>
+  </programme>
+  <programme start="20261217003000 -0600" stop="20261217010000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">AQC</title>
+  </programme>
+  <programme start="20261217010000 -0600" stop="20261217020000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Ventaneando</title>
+    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
+    <date>1996</date>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
+  </programme>
+  <programme start="20261217020000 -0600" stop="20261217030000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mujeres rompiendo el silencio</title>
+    <sub-title lang="es">11 al 15</sub-title>
+  </programme>
+  <programme start="20261217030000 -0600" stop="20261217040000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Rutas de la Vida</title>
+    <sub-title lang="es">61 al 65</sub-title>
+  </programme>
+  <programme start="20261217040000 -0600" stop="20261217050000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Lo que la gente cuenta</title>
+    <sub-title lang="es">21 al 25</sub-title>
+  </programme>
+  <programme start="20261217050000 -0600" stop="20261217053000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">El otro México</title>
+    <sub-title lang="es">61 al 65</sub-title>
+  </programme>
+  <programme start="20261217053000 -0600" stop="20261217060000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">AQC</title>
+  </programme>
+  <programme start="20261217060000 -0600" stop="20261217070000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos Contigo</title>
+  </programme>
+  <programme start="20261217070000 -0600" stop="20261217090000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos A.M</title>
+  </programme>
+  <programme start="20261217090000 -0600" stop="20261217110000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261217110000 -0600" stop="20261217130000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261217130000 -0600" stop="20261217140000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Ventaneando</title>
+    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
+    <date>1996</date>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
+  </programme>
+  <programme start="20261217140000 -0600" stop="20261217150000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos meridiano</title>
+  </programme>
+  <programme start="20261217150000 -0600" stop="20261217163000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Al extremo</title>
+  </programme>
+  <programme start="20261217163000 -0600" stop="20261217183000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Acércate a Rocío</title>
   </programme>
   <programme start="20261215003000 -0600" stop="20261215010000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">AQC</title>
@@ -2887,15 +2892,19 @@
   </programme>
   <programme start="20261215020000 -0600" stop="20261215030000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
+    <sub-title lang="es">11 al 15</sub-title>
   </programme>
   <programme start="20261215030000 -0600" stop="20261215040000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Rutas de la Vida</title>
+    <sub-title lang="es">61 al 65</sub-title>
   </programme>
   <programme start="20261215040000 -0600" stop="20261215050000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Lo que la gente cuenta</title>
+    <sub-title lang="es">21 al 25</sub-title>
   </programme>
   <programme start="20261215050000 -0600" stop="20261215053000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">El otro México</title>
+    <sub-title lang="es">61 al 65</sub-title>
   </programme>
   <programme start="20261215053000 -0600" stop="20261215060000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">AQC</title>
@@ -2943,18 +2952,22 @@
   </programme>
   <programme start="20261215193000 -0600" stop="20261215203000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Rutas de la Vida</title>
+    <sub-title lang="es">61 al 65</sub-title>
   </programme>
   <programme start="20261215203000 -0600" stop="20261215213000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
+    <sub-title lang="es">11 al 15</sub-title>
   </programme>
   <programme start="20261215213000 -0600" stop="20261215223000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Lo que la gente cuenta</title>
+    <sub-title lang="es">21 al 25</sub-title>
   </programme>
   <programme start="20261215223000 -0600" stop="20261215233000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Hechos noche</title>
   </programme>
   <programme start="20261215233000 -0600" stop="20261216003000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">El otro México</title>
+    <sub-title lang="es">26 al 29</sub-title>
   </programme>
   <programme start="20261216003000 -0600" stop="20261216010000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">AQC</title>
@@ -2968,15 +2981,19 @@
   </programme>
   <programme start="20261216020000 -0600" stop="20261216030000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
+    <sub-title lang="es">11 al 15</sub-title>
   </programme>
   <programme start="20261216030000 -0600" stop="20261216040000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Rutas de la Vida</title>
+    <sub-title lang="es">61 al 65</sub-title>
   </programme>
   <programme start="20261216040000 -0600" stop="20261216050000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Lo que la gente cuenta</title>
+    <sub-title lang="es">21 al 25</sub-title>
   </programme>
   <programme start="20261216050000 -0600" stop="20261216053000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">El otro México</title>
+    <sub-title lang="es">61 al 65</sub-title>
   </programme>
   <programme start="20261216053000 -0600" stop="20261216060000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">AQC</title>
@@ -3013,6 +3030,97 @@
     <title lang="es">Al extremo</title>
   </programme>
   <programme start="20261216163000 -0600" stop="20261216183000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Acércate a Rocío</title>
+  </programme>
+  <programme start="20261216183000 -0600" stop="20261216193000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Ventaneando</title>
+    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
+    <date>1996</date>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
+  </programme>
+  <programme start="20261216193000 -0600" stop="20261216203000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Rutas de la Vida</title>
+    <sub-title lang="es">61 al 65</sub-title>
+  </programme>
+  <programme start="20261216203000 -0600" stop="20261216213000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mujeres rompiendo el silencio</title>
+    <sub-title lang="es">11 al 15</sub-title>
+  </programme>
+  <programme start="20261216213000 -0600" stop="20261216223000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Lo que la gente cuenta</title>
+    <sub-title lang="es">21 al 25</sub-title>
+  </programme>
+  <programme start="20261216223000 -0600" stop="20261216233000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos noche</title>
+  </programme>
+  <programme start="20261216233000 -0600" stop="20261217000000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Tolerancia cero</title>
+  </programme>
+  <programme start="20261217000000 -0600" stop="20261217003000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">El otro México</title>
+  </programme>
+  <programme start="20261217003000 -0600" stop="20261217010000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">AQC</title>
+  </programme>
+  <programme start="20261217010000 -0600" stop="20261217020000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Ventaneando</title>
+    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
+    <date>1996</date>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
+  </programme>
+  <programme start="20261217020000 -0600" stop="20261217030000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mujeres rompiendo el silencio</title>
+    <sub-title lang="es">11 al 15</sub-title>
+  </programme>
+  <programme start="20261217030000 -0600" stop="20261217040000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Rutas de la Vida</title>
+    <sub-title lang="es">61 al 65</sub-title>
+  </programme>
+  <programme start="20261217040000 -0600" stop="20261217050000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Lo que la gente cuenta</title>
+    <sub-title lang="es">21 al 25</sub-title>
+  </programme>
+  <programme start="20261217050000 -0600" stop="20261217053000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">El otro México</title>
+    <sub-title lang="es">61 al 65</sub-title>
+  </programme>
+  <programme start="20261217053000 -0600" stop="20261217060000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">AQC</title>
+  </programme>
+  <programme start="20261217060000 -0600" stop="20261217070000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos Contigo</title>
+  </programme>
+  <programme start="20261217070000 -0600" stop="20261217090000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos A.M</title>
+  </programme>
+  <programme start="20261217090000 -0600" stop="20261217110000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261217110000 -0600" stop="20261217130000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261217130000 -0600" stop="20261217140000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Ventaneando</title>
+    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
+    <date>1996</date>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
+  </programme>
+  <programme start="20261217140000 -0600" stop="20261217150000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos meridiano</title>
+  </programme>
+  <programme start="20261217150000 -0600" stop="20261217163000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Al extremo</title>
+  </programme>
+  <programme start="20261217163000 -0600" stop="20261217183000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Acércate a Rocío</title>
   </programme>
   <programme start="20261214002000 +0100" stop="20261214004000 +0100" channel="Eleven Sports 1 Polonia">
