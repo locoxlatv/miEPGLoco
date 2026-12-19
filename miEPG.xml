@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="miEPG 18/12/2026 16:53" generator-info-url="https://github.com/davidmuma/miEPG">
+<tv generator-info-name="miEPG 19/12/2026 16:00" generator-info-url="https://github.com/davidmuma/miEPG">
   <channel id="La 1 Super UHD 4k">
     <display-name>La 1 Super UHD 4k</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Nuevo_Logo_de_TVE_UHD_en_2022_%2B_2023_%2B_2024.png" />
@@ -2664,94 +2664,248 @@
 · En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.
 · País: España</desc>
 	</programme>
-  <programme start="20261217003000 -0600" stop="20261217010000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218003000 -0600" stop="20261218010000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">AQC</title>
   </programme>
-  <programme start="20261217010000 -0600" stop="20261217020000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218010000 -0600" stop="20261218020000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Ventaneando</title>
     <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
     <date>1996</date>
     <category lang="es">Programa</category>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
   </programme>
-  <programme start="20261217020000 -0600" stop="20261217030000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218020000 -0600" stop="20261218030000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
     <sub-title lang="es">11 al 15</sub-title>
   </programme>
-  <programme start="20261217030000 -0600" stop="20261217040000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218030000 -0600" stop="20261218040000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Rutas de la Vida</title>
     <sub-title lang="es">61 al 65</sub-title>
   </programme>
-  <programme start="20261217040000 -0600" stop="20261217050000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218040000 -0600" stop="20261218050000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Lo que la gente cuenta</title>
     <sub-title lang="es">21 al 25</sub-title>
   </programme>
-  <programme start="20261217050000 -0600" stop="20261217053000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218050000 -0600" stop="20261218053000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">El otro México</title>
     <sub-title lang="es">61 al 65</sub-title>
   </programme>
-  <programme start="20261217053000 -0600" stop="20261217060000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218053000 -0600" stop="20261218060000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">AQC</title>
   </programme>
-  <programme start="20261217060000 -0600" stop="20261217070000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218060000 -0600" stop="20261218070000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Hechos Contigo</title>
   </programme>
-  <programme start="20261217070000 -0600" stop="20261217090000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218070000 -0600" stop="20261218090000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Hechos A.M</title>
   </programme>
-  <programme start="20261217090000 -0600" stop="20261217110000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218090000 -0600" stop="20261218110000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Venga la alegría</title>
     <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
     <date>2006</date>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
   </programme>
-  <programme start="20261217110000 -0600" stop="20261217130000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218110000 -0600" stop="20261218130000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Venga la alegría</title>
     <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
     <date>2006</date>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
   </programme>
-  <programme start="20261217130000 -0600" stop="20261217140000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218130000 -0600" stop="20261218140000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Ventaneando</title>
     <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
     <date>1996</date>
     <category lang="es">Programa</category>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
   </programme>
-  <programme start="20261217140000 -0600" stop="20261217150000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218140000 -0600" stop="20261218150000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Hechos meridiano</title>
   </programme>
-  <programme start="20261217150000 -0600" stop="20261217163000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218150000 -0600" stop="20261218163000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Al extremo</title>
   </programme>
-  <programme start="20261217163000 -0600" stop="20261217183000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218163000 -0600" stop="20261218183000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Acércate a Rocío</title>
   </programme>
-  <programme start="20261217183000 -0600" stop="20261217193000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218183000 -0600" stop="20261218193000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Ventaneando</title>
     <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
     <date>1996</date>
     <category lang="es">Programa</category>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
   </programme>
-  <programme start="20261217193000 -0600" stop="20261217203000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218193000 -0600" stop="20261218203000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Rutas de la Vida</title>
     <sub-title lang="es">61 al 65</sub-title>
   </programme>
-  <programme start="20261217203000 -0600" stop="20261217213000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218203000 -0600" stop="20261218213000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
     <sub-title lang="es">11 al 15</sub-title>
   </programme>
-  <programme start="20261217213000 -0600" stop="20261217223000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218213000 -0600" stop="20261218223000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Lo que la gente cuenta</title>
     <sub-title lang="es">21 al 25</sub-title>
   </programme>
-  <programme start="20261217223000 -0600" stop="20261217233000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218223000 -0600" stop="20261218233000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Hechos noche</title>
   </programme>
-  <programme start="20261217233000 -0600" stop="20261218003000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261218233000 -0600" stop="20261219003000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">El otro México</title>
-    <sub-title lang="es">31 y 32</sub-title>
+    <sub-title lang="es">33 y 34</sub-title>
+  </programme>
+  <programme start="20261219003000 -0600" stop="20261219010000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">AQC</title>
+  </programme>
+  <programme start="20261219010000 -0600" stop="20261219020000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Ventaneando</title>
+    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
+    <date>1996</date>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
+  </programme>
+  <programme start="20261219020000 -0600" stop="20261219030000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mujeres rompiendo el silencio</title>
+    <sub-title lang="es">11 al 15</sub-title>
+  </programme>
+  <programme start="20261219030000 -0600" stop="20261219040000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Rutas de la Vida</title>
+    <sub-title lang="es">61 al 65</sub-title>
+  </programme>
+  <programme start="20261219040000 -0600" stop="20261219050000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Lo que la gente cuenta</title>
+    <sub-title lang="es">21 al 25</sub-title>
+  </programme>
+  <programme start="20261219050000 -0600" stop="20261219053000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">El otro México</title>
+  </programme>
+  <programme start="20261219053000 -0600" stop="20261219060000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">AQC</title>
+  </programme>
+  <programme start="20261219060000 -0600" stop="20261219080000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Simbad el mareado</title>
+  </programme>
+  <programme start="20261219080000 -0600" stop="20261219090000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos Sábado</title>
+  </programme>
+  <programme start="20261219090000 -0600" stop="20261219110000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261219110000 -0600" stop="20261219130000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261219130000 -0600" stop="20261219150000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Sábado al extremo</title>
+  </programme>
+  <programme start="20261219150000 -0600" stop="20261219160000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mujeres rompiendo el silencio</title>
+  </programme>
+  <programme start="20261219160000 -0600" stop="20261219170000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mujeres rompiendo el silencio</title>
+  </programme>
+  <programme start="20261219170000 -0600" stop="20261219180000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mujeres rompiendo el silencio</title>
+  </programme>
+  <programme start="20261219180000 -0600" stop="20261219190000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Lo que callamos las mujeres</title>
+    <desc lang="es">Un programa donde las televidentes pueden enviar sus historias y estas son llevadas en forma de un programa donde tratan de resolverles el problema. El programa trata sobre todo a esos casos de Silencio ya que de ahí se origina el nombre de la serie, y trata estos casos que en mayor parte no son aceptados por la sociedad.Entre los problemas que se tratan de resolver están celos, violencia familiar, suicidio, niños de la calle, embarazos no deseados, delincuencia, drogas, pornografía, entre otros.Al final de cada episodio se da un listado para que el televidente pueda pedir ayuda en caso de tener un problema similar al dramatizado por ese capítulo.</desc>
+    <credits>
+      <director>Alberto Cervantes</director>
+      <director>Carlos Guerra</director>
+      <producer>Genoveva Martínez</producer>
+      <producer>María Eva Hernández</producer>
+    </credits>
+    <date>2001</date>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/lo_que_callamos_las_mujeres.png" />
+  </programme>
+  <programme start="20261219190000 -0600" stop="20261219200000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Lo que callamos las mujeres</title>
+    <desc lang="es">Un programa donde las televidentes pueden enviar sus historias y estas son llevadas en forma de un programa donde tratan de resolverles el problema. El programa trata sobre todo a esos casos de Silencio ya que de ahí se origina el nombre de la serie, y trata estos casos que en mayor parte no son aceptados por la sociedad.Entre los problemas que se tratan de resolver están celos, violencia familiar, suicidio, niños de la calle, embarazos no deseados, delincuencia, drogas, pornografía, entre otros.Al final de cada episodio se da un listado para que el televidente pueda pedir ayuda en caso de tener un problema similar al dramatizado por ese capítulo.</desc>
+    <credits>
+      <director>Alberto Cervantes</director>
+      <director>Carlos Guerra</director>
+      <producer>Genoveva Martínez</producer>
+      <producer>María Eva Hernández</producer>
+    </credits>
+    <date>2001</date>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/lo_que_callamos_las_mujeres.png" />
+  </programme>
+  <programme start="20261219200000 -0600" stop="20261219210000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Lo que callamos las mujeres</title>
+    <desc lang="es">Un programa donde las televidentes pueden enviar sus historias y estas son llevadas en forma de un programa donde tratan de resolverles el problema. El programa trata sobre todo a esos casos de Silencio ya que de ahí se origina el nombre de la serie, y trata estos casos que en mayor parte no son aceptados por la sociedad.Entre los problemas que se tratan de resolver están celos, violencia familiar, suicidio, niños de la calle, embarazos no deseados, delincuencia, drogas, pornografía, entre otros.Al final de cada episodio se da un listado para que el televidente pueda pedir ayuda en caso de tener un problema similar al dramatizado por ese capítulo.</desc>
+    <credits>
+      <director>Alberto Cervantes</director>
+      <director>Carlos Guerra</director>
+      <producer>Genoveva Martínez</producer>
+      <producer>María Eva Hernández</producer>
+    </credits>
+    <date>2001</date>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/lo_que_callamos_las_mujeres.png" />
+  </programme>
+  <programme start="20261219210000 -0600" stop="20261219230000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Acércate a Rocío - Al límite</title>
+  </programme>
+  <programme start="20261219230000 -0600" stop="20261220000000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos 365</title>
+  </programme>
+  <programme start="20261220000000 -0600" stop="20261220010000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Rutas de la Vida</title>
+  </programme>
+  <programme start="20261220010000 -0600" stop="20261220020000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Lo que la gente cuenta</title>
+  </programme>
+  <programme start="20261220020000 -0600" stop="20261220030000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Lo que la gente cuenta</title>
+  </programme>
+  <programme start="20261220030000 -0600" stop="20261220050000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Acércate a Rocío - Al límite</title>
+  </programme>
+  <programme start="20261220050000 -0600" stop="20261220053000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">El otro México</title>
+  </programme>
+  <programme start="20261220053000 -0600" stop="20261220060000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">AQC</title>
+  </programme>
+  <programme start="20261220060000 -0600" stop="20261220080000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Platillos voladores</title>
+  </programme>
+  <programme start="20261220080000 -0600" stop="20261220090000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos Domingo</title>
+  </programme>
+  <programme start="20261220090000 -0600" stop="20261220110000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261220110000 -0600" stop="20261220130000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261220130000 -0600" stop="20261220150000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Domingo Al Extremo</title>
+  </programme>
+  <programme start="20261220150000 -0600" stop="20261220160000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Rutas de la Vida</title>
+  </programme>
+  <programme start="20261220160000 -0600" stop="20261220170000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Rutas de la Vida</title>
+  </programme>
+  <programme start="20261220170000 -0600" stop="20261220180000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mujeres rompiendo el silencio</title>
   </programme>
   <programme start="20261218003000 -0600" stop="20261218010000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">AQC</title>
@@ -2900,240 +3054,100 @@
   <programme start="20261219170000 -0600" stop="20261219180000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
   </programme>
-  <programme start="20261217003000 -0600" stop="20261217010000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">AQC</title>
+  <programme start="20261219180000 -0600" stop="20261219190000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Lo que callamos las mujeres</title>
+    <desc lang="es">Un programa donde las televidentes pueden enviar sus historias y estas son llevadas en forma de un programa donde tratan de resolverles el problema. El programa trata sobre todo a esos casos de Silencio ya que de ahí se origina el nombre de la serie, y trata estos casos que en mayor parte no son aceptados por la sociedad.Entre los problemas que se tratan de resolver están celos, violencia familiar, suicidio, niños de la calle, embarazos no deseados, delincuencia, drogas, pornografía, entre otros.Al final de cada episodio se da un listado para que el televidente pueda pedir ayuda en caso de tener un problema similar al dramatizado por ese capítulo.</desc>
+    <credits>
+      <director>Alberto Cervantes</director>
+      <director>Carlos Guerra</director>
+      <producer>Genoveva Martínez</producer>
+      <producer>María Eva Hernández</producer>
+    </credits>
+    <date>2001</date>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/lo_que_callamos_las_mujeres.png" />
   </programme>
-  <programme start="20261217010000 -0600" stop="20261217020000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Ventaneando</title>
-    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
-    <date>1996</date>
-    <category lang="es">Programa</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
+  <programme start="20261219190000 -0600" stop="20261219200000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Lo que callamos las mujeres</title>
+    <desc lang="es">Un programa donde las televidentes pueden enviar sus historias y estas son llevadas en forma de un programa donde tratan de resolverles el problema. El programa trata sobre todo a esos casos de Silencio ya que de ahí se origina el nombre de la serie, y trata estos casos que en mayor parte no son aceptados por la sociedad.Entre los problemas que se tratan de resolver están celos, violencia familiar, suicidio, niños de la calle, embarazos no deseados, delincuencia, drogas, pornografía, entre otros.Al final de cada episodio se da un listado para que el televidente pueda pedir ayuda en caso de tener un problema similar al dramatizado por ese capítulo.</desc>
+    <credits>
+      <director>Alberto Cervantes</director>
+      <director>Carlos Guerra</director>
+      <producer>Genoveva Martínez</producer>
+      <producer>María Eva Hernández</producer>
+    </credits>
+    <date>2001</date>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/lo_que_callamos_las_mujeres.png" />
   </programme>
-  <programme start="20261217020000 -0600" stop="20261217030000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Mujeres rompiendo el silencio</title>
-    <sub-title lang="es">11 al 15</sub-title>
+  <programme start="20261219200000 -0600" stop="20261219210000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Lo que callamos las mujeres</title>
+    <desc lang="es">Un programa donde las televidentes pueden enviar sus historias y estas son llevadas en forma de un programa donde tratan de resolverles el problema. El programa trata sobre todo a esos casos de Silencio ya que de ahí se origina el nombre de la serie, y trata estos casos que en mayor parte no son aceptados por la sociedad.Entre los problemas que se tratan de resolver están celos, violencia familiar, suicidio, niños de la calle, embarazos no deseados, delincuencia, drogas, pornografía, entre otros.Al final de cada episodio se da un listado para que el televidente pueda pedir ayuda en caso de tener un problema similar al dramatizado por ese capítulo.</desc>
+    <credits>
+      <director>Alberto Cervantes</director>
+      <director>Carlos Guerra</director>
+      <producer>Genoveva Martínez</producer>
+      <producer>María Eva Hernández</producer>
+    </credits>
+    <date>2001</date>
+    <category lang="es">Drama</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/lo_que_callamos_las_mujeres.png" />
   </programme>
-  <programme start="20261217030000 -0600" stop="20261217040000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261219210000 -0600" stop="20261219230000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Acércate a Rocío - Al límite</title>
+  </programme>
+  <programme start="20261219230000 -0600" stop="20261220000000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos 365</title>
+  </programme>
+  <programme start="20261220000000 -0600" stop="20261220010000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Rutas de la Vida</title>
-    <sub-title lang="es">61 al 65</sub-title>
   </programme>
-  <programme start="20261217040000 -0600" stop="20261217050000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261220010000 -0600" stop="20261220020000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Lo que la gente cuenta</title>
-    <sub-title lang="es">21 al 25</sub-title>
   </programme>
-  <programme start="20261217050000 -0600" stop="20261217053000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">El otro México</title>
-    <sub-title lang="es">61 al 65</sub-title>
-  </programme>
-  <programme start="20261217053000 -0600" stop="20261217060000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">AQC</title>
-  </programme>
-  <programme start="20261217060000 -0600" stop="20261217070000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos Contigo</title>
-  </programme>
-  <programme start="20261217070000 -0600" stop="20261217090000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos A.M</title>
-  </programme>
-  <programme start="20261217090000 -0600" stop="20261217110000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría</title>
-    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
-    <date>2006</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
-  </programme>
-  <programme start="20261217110000 -0600" stop="20261217130000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría</title>
-    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
-    <date>2006</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
-  </programme>
-  <programme start="20261217130000 -0600" stop="20261217140000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Ventaneando</title>
-    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
-    <date>1996</date>
-    <category lang="es">Programa</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
-  </programme>
-  <programme start="20261217140000 -0600" stop="20261217150000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos meridiano</title>
-  </programme>
-  <programme start="20261217150000 -0600" stop="20261217163000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Al extremo</title>
-  </programme>
-  <programme start="20261217163000 -0600" stop="20261217183000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Acércate a Rocío</title>
-  </programme>
-  <programme start="20261217183000 -0600" stop="20261217193000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Ventaneando</title>
-    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
-    <date>1996</date>
-    <category lang="es">Programa</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
-  </programme>
-  <programme start="20261217193000 -0600" stop="20261217203000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Rutas de la Vida</title>
-    <sub-title lang="es">61 al 65</sub-title>
-  </programme>
-  <programme start="20261217203000 -0600" stop="20261217213000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Mujeres rompiendo el silencio</title>
-    <sub-title lang="es">11 al 15</sub-title>
-  </programme>
-  <programme start="20261217213000 -0600" stop="20261217223000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261220020000 -0600" stop="20261220030000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Lo que la gente cuenta</title>
-    <sub-title lang="es">21 al 25</sub-title>
   </programme>
-  <programme start="20261217223000 -0600" stop="20261217233000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos noche</title>
+  <programme start="20261220030000 -0600" stop="20261220050000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Acércate a Rocío - Al límite</title>
   </programme>
-  <programme start="20261217233000 -0600" stop="20261218003000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">El otro México</title>
-    <sub-title lang="es">31 y 32</sub-title>
-  </programme>
-  <programme start="20261218003000 -0600" stop="20261218010000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">AQC</title>
-  </programme>
-  <programme start="20261218010000 -0600" stop="20261218020000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Ventaneando</title>
-    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
-    <date>1996</date>
-    <category lang="es">Programa</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
-  </programme>
-  <programme start="20261218020000 -0600" stop="20261218030000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Mujeres rompiendo el silencio</title>
-    <sub-title lang="es">11 al 15</sub-title>
-  </programme>
-  <programme start="20261218030000 -0600" stop="20261218040000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Rutas de la Vida</title>
-    <sub-title lang="es">61 al 65</sub-title>
-  </programme>
-  <programme start="20261218040000 -0600" stop="20261218050000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Lo que la gente cuenta</title>
-    <sub-title lang="es">21 al 25</sub-title>
-  </programme>
-  <programme start="20261218050000 -0600" stop="20261218053000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">El otro México</title>
-    <sub-title lang="es">61 al 65</sub-title>
-  </programme>
-  <programme start="20261218053000 -0600" stop="20261218060000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">AQC</title>
-  </programme>
-  <programme start="20261218060000 -0600" stop="20261218070000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos Contigo</title>
-  </programme>
-  <programme start="20261218070000 -0600" stop="20261218090000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos A.M</title>
-  </programme>
-  <programme start="20261218090000 -0600" stop="20261218110000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría</title>
-    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
-    <date>2006</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
-  </programme>
-  <programme start="20261218110000 -0600" stop="20261218130000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría</title>
-    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
-    <date>2006</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
-  </programme>
-  <programme start="20261218130000 -0600" stop="20261218140000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Ventaneando</title>
-    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
-    <date>1996</date>
-    <category lang="es">Programa</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
-  </programme>
-  <programme start="20261218140000 -0600" stop="20261218150000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos meridiano</title>
-  </programme>
-  <programme start="20261218150000 -0600" stop="20261218163000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Al extremo</title>
-  </programme>
-  <programme start="20261218163000 -0600" stop="20261218183000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Acércate a Rocío</title>
-  </programme>
-  <programme start="20261218183000 -0600" stop="20261218193000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Ventaneando</title>
-    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
-    <date>1996</date>
-    <category lang="es">Programa</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
-  </programme>
-  <programme start="20261218193000 -0600" stop="20261218203000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Rutas de la Vida</title>
-    <sub-title lang="es">61 al 65</sub-title>
-  </programme>
-  <programme start="20261218203000 -0600" stop="20261218213000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Mujeres rompiendo el silencio</title>
-    <sub-title lang="es">11 al 15</sub-title>
-  </programme>
-  <programme start="20261218213000 -0600" stop="20261218223000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Lo que la gente cuenta</title>
-    <sub-title lang="es">21 al 25</sub-title>
-  </programme>
-  <programme start="20261218223000 -0600" stop="20261218233000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos noche</title>
-  </programme>
-  <programme start="20261218233000 -0600" stop="20261219003000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">El otro México</title>
-    <sub-title lang="es">33 y 34</sub-title>
-  </programme>
-  <programme start="20261219003000 -0600" stop="20261219010000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">AQC</title>
-  </programme>
-  <programme start="20261219010000 -0600" stop="20261219020000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Ventaneando</title>
-    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
-    <date>1996</date>
-    <category lang="es">Programa</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
-  </programme>
-  <programme start="20261219020000 -0600" stop="20261219030000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Mujeres rompiendo el silencio</title>
-    <sub-title lang="es">11 al 15</sub-title>
-  </programme>
-  <programme start="20261219030000 -0600" stop="20261219040000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Rutas de la Vida</title>
-    <sub-title lang="es">61 al 65</sub-title>
-  </programme>
-  <programme start="20261219040000 -0600" stop="20261219050000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Lo que la gente cuenta</title>
-    <sub-title lang="es">21 al 25</sub-title>
-  </programme>
-  <programme start="20261219050000 -0600" stop="20261219053000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261220050000 -0600" stop="20261220053000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">El otro México</title>
   </programme>
-  <programme start="20261219053000 -0600" stop="20261219060000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261220053000 -0600" stop="20261220060000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">AQC</title>
   </programme>
-  <programme start="20261219060000 -0600" stop="20261219080000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Simbad el mareado</title>
+  <programme start="20261220060000 -0600" stop="20261220080000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Platillos voladores</title>
   </programme>
-  <programme start="20261219080000 -0600" stop="20261219090000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos Sábado</title>
+  <programme start="20261220080000 -0600" stop="20261220090000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos Domingo</title>
   </programme>
-  <programme start="20261219090000 -0600" stop="20261219110000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261220090000 -0600" stop="20261220110000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Venga la alegría</title>
     <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
     <date>2006</date>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
   </programme>
-  <programme start="20261219110000 -0600" stop="20261219130000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261220110000 -0600" stop="20261220130000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Venga la alegría</title>
     <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
     <date>2006</date>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
   </programme>
-  <programme start="20261219130000 -0600" stop="20261219150000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Sábado al extremo</title>
+  <programme start="20261220130000 -0600" stop="20261220150000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Domingo Al Extremo</title>
   </programme>
-  <programme start="20261219150000 -0600" stop="20261219160000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Mujeres rompiendo el silencio</title>
+  <programme start="20261220150000 -0600" stop="20261220160000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Rutas de la Vida</title>
   </programme>
-  <programme start="20261219160000 -0600" stop="20261219170000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Mujeres rompiendo el silencio</title>
+  <programme start="20261220160000 -0600" stop="20261220170000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Rutas de la Vida</title>
   </programme>
-  <programme start="20261219170000 -0600" stop="20261219180000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261220170000 -0600" stop="20261220180000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
   </programme>
   <programme start="20261217002500 +0100" stop="20261217010000 +0100" channel="Eleven Sports 1 Polonia">
