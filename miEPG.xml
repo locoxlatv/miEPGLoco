@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="miEPG 28/12/2026 21:38" generator-info-url="https://github.com/davidmuma/miEPG">
+<tv generator-info-name="miEPG 29/12/2026 18:59" generator-info-url="https://github.com/davidmuma/miEPG">
   <channel id="La 1 Super UHD 4k">
     <display-name>La 1 Super UHD 4k</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Nuevo_Logo_de_TVE_UHD_en_2022_%2B_2023_%2B_2024.png" />
@@ -2606,71 +2606,219 @@
     <title>Documental</title>
     <desc>· Programa por determinar...</desc>
 	</programme>
-  <programme start="20261227010000 -0600" stop="20261227020000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261228010000 -0600" stop="20261228020000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Rutas de la Vida</title>
+  </programme>
+  <programme start="20261228020000 -0600" stop="20261228030000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mujeres rompiendo el silencio</title>
+  </programme>
+  <programme start="20261228030000 -0600" stop="20261228040000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mujeres rompiendo el silencio</title>
+  </programme>
+  <programme start="20261228040000 -0600" stop="20261228050000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Lo que la gente cuenta</title>
   </programme>
-  <programme start="20261227020000 -0600" stop="20261227030000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Lo que la gente cuenta</title>
-  </programme>
-  <programme start="20261227030000 -0600" stop="20261227050000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Acércate a Rocío al límite</title>
-  </programme>
-  <programme start="20261227050000 -0600" stop="20261227053000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261228050000 -0600" stop="20261228053000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">El otro México</title>
   </programme>
-  <programme start="20261227053000 -0600" stop="20261227060000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">A quien corresponda</title>
+  <programme start="20261228053000 -0600" stop="20261228060000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">AQC</title>
   </programme>
-  <programme start="20261227060000 -0600" stop="20261227080000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Fiesta en el corazón</title>
+  <programme start="20261228060000 -0600" stop="20261228070000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos Contigo</title>
   </programme>
-  <programme start="20261227080000 -0600" stop="20261227090000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos Domingo</title>
+  <programme start="20261228070000 -0600" stop="20261228090000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos A.M</title>
   </programme>
-  <programme start="20261227090000 -0600" stop="20261227110000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría domingo</title>
+  <programme start="20261228090000 -0600" stop="20261228110000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
   </programme>
-  <programme start="20261227110000 -0600" stop="20261227130000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría domingo</title>
+  <programme start="20261228110000 -0600" stop="20261228130000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
   </programme>
-  <programme start="20261227130000 -0600" stop="20261227150000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Domingo Al Extremo</title>
+  <programme start="20261228130000 -0600" stop="20261228140000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Ventaneando</title>
+    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
+    <date>1996</date>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
   </programme>
-  <programme start="20261227150000 -0600" stop="20261227160000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261228140000 -0600" stop="20261228150000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos meridiano</title>
+  </programme>
+  <programme start="20261228150000 -0600" stop="20261228163000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Al extremo</title>
+  </programme>
+  <programme start="20261228163000 -0600" stop="20261228183000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Acércate a Rocío</title>
+  </programme>
+  <programme start="20261228183000 -0600" stop="20261228193000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Ventaneando</title>
+    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
+    <date>1996</date>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
+  </programme>
+  <programme start="20261228193000 -0600" stop="20261228203000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Rutas de la Vida</title>
   </programme>
-  <programme start="20261227160000 -0600" stop="20261227170000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Rutas de la Vida</title>
-  </programme>
-  <programme start="20261227170000 -0600" stop="20261227180000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261228203000 -0600" stop="20261228213000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
   </programme>
-  <programme start="20261227180000 -0600" stop="20261227190000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261228213000 -0600" stop="20261228223000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Lo que la gente cuenta</title>
+  </programme>
+  <programme start="20261228223000 -0600" stop="20261228233000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos noche</title>
+  </programme>
+  <programme start="20261228233000 -0600" stop="20261229003000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">El otro México</title>
+  </programme>
+  <programme start="20261229003000 -0600" stop="20261229010000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">AQC</title>
+  </programme>
+  <programme start="20261229010000 -0600" stop="20261229020000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Ventaneando</title>
+    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
+    <date>1996</date>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
+  </programme>
+  <programme start="20261229020000 -0600" stop="20261229030000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
   </programme>
-  <programme start="20261227190000 -0600" stop="20261227200000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Nada Personal</title>
-    <desc lang="es">Nada Personal es una serie que trae Discovery Channel para Latinoamérica donde asesinos a sueldo son contratados para matar sin piedad.La serie tipo documental Nada Personal es presentada por Steve Schirippa, conocido por la serie de mafiosos “Los Soprano”. En este programa se verán historias verídicas de asesinatos hechos por contrato.En cada capítulo de la serie, se narra la historia de un trabajo profesional que trata de cómo se contacta, las instrucciones dadas al asesino para llevar a cabo las peticiones del cliente.</desc>
-    <date>2011</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/nada_personal.jpg" />
-  </programme>
-  <programme start="20261227200000 -0600" stop="20261227210000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Nada Personal</title>
-    <desc lang="es">Nada Personal es una serie que trae Discovery Channel para Latinoamérica donde asesinos a sueldo son contratados para matar sin piedad.La serie tipo documental Nada Personal es presentada por Steve Schirippa, conocido por la serie de mafiosos “Los Soprano”. En este programa se verán historias verídicas de asesinatos hechos por contrato.En cada capítulo de la serie, se narra la historia de un trabajo profesional que trata de cómo se contacta, las instrucciones dadas al asesino para llevar a cabo las peticiones del cliente.</desc>
-    <date>2011</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/nada_personal.jpg" />
-  </programme>
-  <programme start="20261227210000 -0600" stop="20261227220000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Lo que la gente cuenta</title>
-  </programme>
-  <programme start="20261227220000 -0600" stop="20261227230000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Lo que la gente cuenta</title>
-  </programme>
-  <programme start="20261227230000 -0600" stop="20261228000000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">La resolana</title>
-  </programme>
-  <programme start="20261228000000 -0600" stop="20261228010000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261229030000 -0600" stop="20261229040000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Rutas de la Vida</title>
+  </programme>
+  <programme start="20261229040000 -0600" stop="20261229050000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Lo que la gente cuenta</title>
+  </programme>
+  <programme start="20261229050000 -0600" stop="20261229053000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">El otro México</title>
+  </programme>
+  <programme start="20261229053000 -0600" stop="20261229060000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">AQC</title>
+  </programme>
+  <programme start="20261229060000 -0600" stop="20261229070000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos Contigo</title>
+  </programme>
+  <programme start="20261229070000 -0600" stop="20261229090000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos A.M</title>
+  </programme>
+  <programme start="20261229090000 -0600" stop="20261229110000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261229110000 -0600" stop="20261229130000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261229130000 -0600" stop="20261229140000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Ventaneando</title>
+    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
+    <date>1996</date>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
+  </programme>
+  <programme start="20261229140000 -0600" stop="20261229150000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos meridiano</title>
+  </programme>
+  <programme start="20261229150000 -0600" stop="20261229163000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Al extremo</title>
+  </programme>
+  <programme start="20261229163000 -0600" stop="20261229183000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Acércate a Rocío</title>
+  </programme>
+  <programme start="20261229183000 -0600" stop="20261229193000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Ventaneando</title>
+    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
+    <date>1996</date>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
+  </programme>
+  <programme start="20261229193000 -0600" stop="20261229203000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Rutas de la Vida</title>
+  </programme>
+  <programme start="20261229203000 -0600" stop="20261229213000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mujeres rompiendo el silencio</title>
+  </programme>
+  <programme start="20261229213000 -0600" stop="20261229223000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Lo que la gente cuenta</title>
+  </programme>
+  <programme start="20261229223000 -0600" stop="20261229233000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos noche</title>
+  </programme>
+  <programme start="20261229233000 -0600" stop="20261230003000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">El otro México</title>
+  </programme>
+  <programme start="20261230003000 -0600" stop="20261230010000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">AQC</title>
+  </programme>
+  <programme start="20261230010000 -0600" stop="20261230020000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Ventaneando</title>
+    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
+    <date>1996</date>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
+  </programme>
+  <programme start="20261230020000 -0600" stop="20261230030000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Mujeres rompiendo el silencio</title>
+  </programme>
+  <programme start="20261230030000 -0600" stop="20261230040000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Rutas de la Vida</title>
+  </programme>
+  <programme start="20261230040000 -0600" stop="20261230050000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Lo que la gente cuenta</title>
+  </programme>
+  <programme start="20261230050000 -0600" stop="20261230053000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">El otro México</title>
+  </programme>
+  <programme start="20261230053000 -0600" stop="20261230060000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">AQC</title>
+  </programme>
+  <programme start="20261230060000 -0600" stop="20261230070000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos Contigo</title>
+  </programme>
+  <programme start="20261230070000 -0600" stop="20261230090000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos A.M</title>
+  </programme>
+  <programme start="20261230090000 -0600" stop="20261230110000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261230110000 -0600" stop="20261230130000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Venga la alegría</title>
+    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
+    <date>2006</date>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
+  </programme>
+  <programme start="20261230130000 -0600" stop="20261230140000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Ventaneando</title>
+    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
+    <date>1996</date>
+    <category lang="es">Programa</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
+  </programme>
+  <programme start="20261230140000 -0600" stop="20261230150000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Hechos meridiano</title>
+  </programme>
+  <programme start="20261230150000 -0600" stop="20261230163000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Al extremo</title>
+  </programme>
+  <programme start="20261230163000 -0600" stop="20261230183000 -0600" channel="MX | Canal TV Azteca">
+    <title lang="es">Acércate a Rocío</title>
   </programme>
   <programme start="20261228010000 -0600" stop="20261228020000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Rutas de la Vida</title>
@@ -2805,356 +2953,86 @@
   <programme start="20261229163000 -0600" stop="20261229183000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Acércate a Rocío</title>
   </programme>
-  <programme start="20261227010000 -0600" stop="20261227020000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Lo que la gente cuenta</title>
-  </programme>
-  <programme start="20261227020000 -0600" stop="20261227030000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Lo que la gente cuenta</title>
-  </programme>
-  <programme start="20261227030000 -0600" stop="20261227050000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Acércate a Rocío al límite</title>
-  </programme>
-  <programme start="20261227050000 -0600" stop="20261227053000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">El otro México</title>
-  </programme>
-  <programme start="20261227053000 -0600" stop="20261227060000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">A quien corresponda</title>
-  </programme>
-  <programme start="20261227060000 -0600" stop="20261227080000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Fiesta en el corazón</title>
-  </programme>
-  <programme start="20261227080000 -0600" stop="20261227090000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos Domingo</title>
-  </programme>
-  <programme start="20261227090000 -0600" stop="20261227110000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría domingo</title>
-  </programme>
-  <programme start="20261227110000 -0600" stop="20261227130000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría domingo</title>
-  </programme>
-  <programme start="20261227130000 -0600" stop="20261227150000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Domingo Al Extremo</title>
-  </programme>
-  <programme start="20261227150000 -0600" stop="20261227160000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Rutas de la Vida</title>
-  </programme>
-  <programme start="20261227160000 -0600" stop="20261227170000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Rutas de la Vida</title>
-  </programme>
-  <programme start="20261227170000 -0600" stop="20261227180000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Mujeres rompiendo el silencio</title>
-  </programme>
-  <programme start="20261227180000 -0600" stop="20261227190000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Mujeres rompiendo el silencio</title>
-  </programme>
-  <programme start="20261227190000 -0600" stop="20261227200000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Nada Personal</title>
-    <desc lang="es">Nada Personal es una serie que trae Discovery Channel para Latinoamérica donde asesinos a sueldo son contratados para matar sin piedad.La serie tipo documental Nada Personal es presentada por Steve Schirippa, conocido por la serie de mafiosos “Los Soprano”. En este programa se verán historias verídicas de asesinatos hechos por contrato.En cada capítulo de la serie, se narra la historia de un trabajo profesional que trata de cómo se contacta, las instrucciones dadas al asesino para llevar a cabo las peticiones del cliente.</desc>
-    <date>2011</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/nada_personal.jpg" />
-  </programme>
-  <programme start="20261227200000 -0600" stop="20261227210000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Nada Personal</title>
-    <desc lang="es">Nada Personal es una serie que trae Discovery Channel para Latinoamérica donde asesinos a sueldo son contratados para matar sin piedad.La serie tipo documental Nada Personal es presentada por Steve Schirippa, conocido por la serie de mafiosos “Los Soprano”. En este programa se verán historias verídicas de asesinatos hechos por contrato.En cada capítulo de la serie, se narra la historia de un trabajo profesional que trata de cómo se contacta, las instrucciones dadas al asesino para llevar a cabo las peticiones del cliente.</desc>
-    <date>2011</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/nada_personal.jpg" />
-  </programme>
-  <programme start="20261227210000 -0600" stop="20261227220000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Lo que la gente cuenta</title>
-  </programme>
-  <programme start="20261227220000 -0600" stop="20261227230000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Lo que la gente cuenta</title>
-  </programme>
-  <programme start="20261227230000 -0600" stop="20261228000000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">La resolana</title>
-  </programme>
-  <programme start="20261228000000 -0600" stop="20261228010000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Rutas de la Vida</title>
-  </programme>
-  <programme start="20261228010000 -0600" stop="20261228020000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Rutas de la Vida</title>
-  </programme>
-  <programme start="20261228020000 -0600" stop="20261228030000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Mujeres rompiendo el silencio</title>
-  </programme>
-  <programme start="20261228030000 -0600" stop="20261228040000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Mujeres rompiendo el silencio</title>
-  </programme>
-  <programme start="20261228040000 -0600" stop="20261228050000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Lo que la gente cuenta</title>
-  </programme>
-  <programme start="20261228050000 -0600" stop="20261228053000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">El otro México</title>
-  </programme>
-  <programme start="20261228053000 -0600" stop="20261228060000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">AQC</title>
-  </programme>
-  <programme start="20261228060000 -0600" stop="20261228070000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos Contigo</title>
-  </programme>
-  <programme start="20261228070000 -0600" stop="20261228090000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos A.M</title>
-  </programme>
-  <programme start="20261228090000 -0600" stop="20261228110000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría</title>
-    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
-    <date>2006</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
-  </programme>
-  <programme start="20261228110000 -0600" stop="20261228130000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Venga la alegría</title>
-    <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
-    <date>2006</date>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
-  </programme>
-  <programme start="20261228130000 -0600" stop="20261228140000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261229183000 -0600" stop="20261229193000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Ventaneando</title>
     <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
     <date>1996</date>
     <category lang="es">Programa</category>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
   </programme>
-  <programme start="20261228140000 -0600" stop="20261228150000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Hechos meridiano</title>
-  </programme>
-  <programme start="20261228150000 -0600" stop="20261228163000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Al extremo</title>
-  </programme>
-  <programme start="20261228163000 -0600" stop="20261228183000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Acércate a Rocío</title>
-  </programme>
-  <programme start="20261228183000 -0600" stop="20261228193000 -0600" channel="MX | Canal TV Azteca">
-    <title lang="es">Ventaneando</title>
-    <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
-    <date>1996</date>
-    <category lang="es">Programa</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
-  </programme>
-  <programme start="20261228193000 -0600" stop="20261228203000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261229193000 -0600" stop="20261229203000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Rutas de la Vida</title>
   </programme>
-  <programme start="20261228203000 -0600" stop="20261228213000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261229203000 -0600" stop="20261229213000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
   </programme>
-  <programme start="20261228213000 -0600" stop="20261228223000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261229213000 -0600" stop="20261229223000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Lo que la gente cuenta</title>
   </programme>
-  <programme start="20261228223000 -0600" stop="20261228233000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261229223000 -0600" stop="20261229233000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Hechos noche</title>
   </programme>
-  <programme start="20261228233000 -0600" stop="20261229003000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261229233000 -0600" stop="20261230003000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">El otro México</title>
   </programme>
-  <programme start="20261229003000 -0600" stop="20261229010000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261230003000 -0600" stop="20261230010000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">AQC</title>
   </programme>
-  <programme start="20261229010000 -0600" stop="20261229020000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261230010000 -0600" stop="20261230020000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Ventaneando</title>
     <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
     <date>1996</date>
     <category lang="es">Programa</category>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
   </programme>
-  <programme start="20261229020000 -0600" stop="20261229030000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261230020000 -0600" stop="20261230030000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Mujeres rompiendo el silencio</title>
   </programme>
-  <programme start="20261229030000 -0600" stop="20261229040000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261230030000 -0600" stop="20261230040000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Rutas de la Vida</title>
   </programme>
-  <programme start="20261229040000 -0600" stop="20261229050000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261230040000 -0600" stop="20261230050000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Lo que la gente cuenta</title>
   </programme>
-  <programme start="20261229050000 -0600" stop="20261229053000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261230050000 -0600" stop="20261230053000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">El otro México</title>
   </programme>
-  <programme start="20261229053000 -0600" stop="20261229060000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261230053000 -0600" stop="20261230060000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">AQC</title>
   </programme>
-  <programme start="20261229060000 -0600" stop="20261229070000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261230060000 -0600" stop="20261230070000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Hechos Contigo</title>
   </programme>
-  <programme start="20261229070000 -0600" stop="20261229090000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261230070000 -0600" stop="20261230090000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Hechos A.M</title>
   </programme>
-  <programme start="20261229090000 -0600" stop="20261229110000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261230090000 -0600" stop="20261230110000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Venga la alegría</title>
     <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
     <date>2006</date>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
   </programme>
-  <programme start="20261229110000 -0600" stop="20261229130000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261230110000 -0600" stop="20261230130000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Venga la alegría</title>
     <desc lang="es">Un programa de entretenimiento matutino que te alegran las mañanas, con la conducción estelar de la pareja Fernando del Solar e Ingrid Coronado, el programa cuenta con secciones tales cómo:- Ingrid habla con los peques- Cocina de Yolo- Baila con Alegría- Los especialistas- Noli y sus tips- El autobús de Danilo- Las rapiditas de Venga la Alegría- La LiliparodiaEl programa empieza con un tema bailable donde los presentadores y sus chicas bailarinas te ayudan a que te animes y llegue la alegría.Durante todo el programa se dan pistas sobre una palabra o frase que el televidente puede concursar para ganarse un premio.</desc>
     <date>2006</date>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/venga_la_alegria.png" />
   </programme>
-  <programme start="20261229130000 -0600" stop="20261229140000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261230130000 -0600" stop="20261230140000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Ventaneando</title>
     <desc lang="es">Ventaneando es el programa estelar de TV Azteca donde se hace un análisis crítico del medio del espectáculo y la farándula mexicana e internacional conducido por Paty Chapoy.</desc>
     <date>1996</date>
     <category lang="es">Programa</category>
     <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/ventaneando.png" />
   </programme>
-  <programme start="20261229140000 -0600" stop="20261229150000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261230140000 -0600" stop="20261230150000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Hechos meridiano</title>
   </programme>
-  <programme start="20261229150000 -0600" stop="20261229163000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261230150000 -0600" stop="20261230163000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Al extremo</title>
   </programme>
-  <programme start="20261229163000 -0600" stop="20261229183000 -0600" channel="MX | Canal TV Azteca">
+  <programme start="20261230163000 -0600" stop="20261230183000 -0600" channel="MX | Canal TV Azteca">
     <title lang="es">Acércate a Rocío</title>
-  </programme>
-  <programme start="20261227003000 +0100" stop="20261227010000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Podróż do świata Calcio</title>
-    <sub-title lang="pl">Karty Panini</sub-title>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
-  </programme>
-  <programme start="20261227010000 +0100" stop="20261227013000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Podróż do świata Calcio</title>
-    <sub-title lang="pl">Stadion na wyspie</sub-title>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
-  </programme>
-  <programme start="20261227013000 +0100" stop="20261227020000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Bundesliga Special Show</title>
-    <sub-title lang="pl">Roots - Kane, Maza &amp; Rômulo</sub-title>
-    <desc lang="pl">Podsumowanie najważniejszych informacji dotyczących jednej z najlepszych lig piłkarskich na świecie - niemieckiej Bundesligi.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
-    <episode-num system="onscreen">E8</episode-num>
-  </programme>
-  <programme start="20261227020000 +0100" stop="20261227040000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga włoska - mecz: US Lecce - Inter Mediolan</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6570307.jpg" />
-  </programme>
-  <programme start="20261227040000 +0100" stop="20261227044500 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Najlepsi pomocnicy Bundesligi lat 90</title>
-    <desc lang="pl">W latach 90. po boiskach niemieckiej Bundesligi biegało wielu świetnych pomocników. Piłkarze grający na tej pozycji przyczynili się do sukcesów reprezentacji Niemiec w ostatniej dekadzie XX wieku.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
-  </programme>
-  <programme start="20261227044500 +0100" stop="20261227052500 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Najlepsi bramkarze Bundesligi lat 90</title>
-    <desc lang="pl">Biografie najlepszych bramkarzy lat 90., którzy zapisali się w historii niemieckiej ekstraklasy. Widzowie poznają życiorysy Olivera Kahna, Gabora Kiraly'a, Jensa Lehmanna czy Dirka Heynena.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6737167.jpg" />
-  </programme>
-  <programme start="20261227052500 +0100" stop="20261227054000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Najlepsze gole Schalke 04</title>
-    <desc lang="pl">Barwy klubu FC Schalke 04 Gelsenkirchhen reprezentowało wielu snajperów, m.in. Klaus Fischer, Ebbe Sand, Kevin Kuranyi. W programie widzowie zobaczą najlepsze gole w historii drużyny z Gelsenkirchen.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
-  </programme>
-  <programme start="20261227054000 +0100" stop="20261227060000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Najlepsze gole Borussii Dortmund</title>
-    <desc lang="pl">Michael Zorc i Robert Lewandowski to niektórzy spośród piłkarzy Borussii Dortmund, którzy potrafili zdobywać bramki w zadziwiający sposób. Widzowie zobaczą najładniejsze gole zawodników BVB.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796010.jpg" />
-  </programme>
-  <programme start="20261227060000 +0100" stop="20261227064000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Legendy Bundesligi</title>
-    <desc lang="pl">Biografie postaci, które trwale zapisały się w historii niemieckiej Bundesligi. W programie m.in. wywiady z zasłużonymi piłkarzami oraz klubowymi działaczami, a także wypowiedzi ekspertów piłkarskich.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4176220.jpg" />
-  </programme>
-  <programme start="20261227064000 +0100" stop="20261227070000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Najlepsi dryblerzy Bundesligi</title>
-    <desc lang="pl">Napastnicy mijający obrońców niczym slalomowe tyczki to nie tylko domena ligi hiszpańskiej. W historii Bundesligi także nie brakowało snajperów, którzy zasługiwali na miano czarodziejów dryblingu.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
-  </programme>
-  <programme start="20261227070000 +0100" stop="20261227090000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga niemiecka - mecz: FC Bayern Monachium - Werder Brema</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6555875.jpg" />
-  </programme>
-  <programme start="20261227090000 +0100" stop="20261227110000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga włoska - mecz: US Lecce - Inter Mediolan</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6570307.jpg" />
-  </programme>
-  <programme start="20261227110000 +0100" stop="20261227112000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Bundesliga Clubs</title>
-    <sub-title lang="pl">RB Lipsk</sub-title>
-    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
-  </programme>
-  <programme start="20261227112000 +0100" stop="20261227114000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Bundesliga Clubs</title>
-    <sub-title lang="pl">VfB Stuttgart</sub-title>
-    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
-  </programme>
-  <programme start="20261227114000 +0100" stop="20261227120000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Bundesliga Clubs</title>
-    <sub-title lang="pl">TSG Hoffenheim</sub-title>
-    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
-  </programme>
-  <programme start="20261227120000 +0100" stop="20261227140000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga portugalska - mecz: Rio Ave FC - SL Benfica</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6950914.jpg" />
-  </programme>
-  <programme start="20261227140000 +0100" stop="20261227144000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Formuła 1: Grand Prix Miami</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
-  </programme>
-  <programme start="20261227144000 +0100" stop="20261227160000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">#ELEVENF1</title>
-    <sub-title lang="pl">Wydanie świąteczne</sub-title>
-    <desc lang="pl">Program poświęcony wyścigom Formuły 1 oraz wszystkiemu, co związane z tymi najbardziej prestiżowymi zawodami w świecie motoryzacji. W studiu występują eksperci m.in. Mikołaj Sokół i Filip Kapica.</desc>
-    <category lang="pl">magazyn Formuły 1</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6729440.jpg" />
-  </programme>
-  <programme start="20261227160000 +0100" stop="20261227180000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga włoska - mecz: Atalanta BC - SSC Napoli</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6579178.jpg" />
-  </programme>
-  <programme start="20261227180000 +0100" stop="20261227200000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Liga niemiecka - mecz: SC Freiburg - VfB Stuttgart</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6588827.jpg" />
-  </programme>
-  <programme start="20261227200000 +0100" stop="20261227204000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Quiz Eleven F1</title>
-    <desc lang="pl">Dziennikarze i eksperci związani ze stacją Eleven Sports staną w ogniu pytań sprawdzających wiedzę na temat królowej sportów motorowych. Na widzów czekają zaskakujące ciekawostki i anegdoty z padoku.</desc>
-    <date>2026</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984440.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E4</episode-num>
-  </programme>
-  <programme start="20261227204000 +0100" stop="20261227215500 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">#ELEVENF1</title>
-    <sub-title lang="pl">Wydanie świąteczne</sub-title>
-    <desc lang="pl">Program poświęcony wyścigom Formuły 1 oraz wszystkiemu, co związane z tymi najbardziej prestiżowymi zawodami w świecie motoryzacji. W studiu występują eksperci m.in. Mikołaj Sokół i Filip Kapica.</desc>
-    <category lang="pl">magazyn Formuły 1</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6729440.jpg" />
-  </programme>
-  <programme start="20261227215500 +0100" stop="20261227223500 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Formuła 1: Grand Prix Monako</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6719369.jpg" />
-  </programme>
-  <programme start="20261227223500 +0100" stop="20261227230500 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Wywiad Eleven</title>
-    <desc lang="pl">Dziennikarze przeprowadzają wywiady między innymi z popularnymi sportowcami.</desc>
-    <category lang="pl">serial dokumentalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984459.jpg" />
-  </programme>
-  <programme start="20261227230500 +0100" stop="20261227234000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Bundesliga Special Show</title>
-    <sub-title lang="pl">Midseason Review</sub-title>
-    <desc lang="pl">Podsumowanie najważniejszych informacji dotyczących jednej z najlepszych lig piłkarskich na świecie - niemieckiej Bundesligi.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
-    <episode-num system="onscreen">E10</episode-num>
-  </programme>
-  <programme start="20261227234000 +0100" stop="20261228000000 +0100" channel="Eleven Sports 1 Polonia">
-    <title lang="pl">Wywiad Eleven</title>
-    <desc lang="pl">Dziennikarze przeprowadzają wywiady między innymi z popularnymi sportowcami.</desc>
-    <category lang="pl">serial dokumentalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984457.jpg" />
   </programme>
   <programme start="20261228000000 +0100" stop="20261228003000 +0100" channel="Eleven Sports 1 Polonia">
     <title lang="pl">AJ Auxerre - Małe miasto, wielki klub</title>
@@ -3811,117 +3689,100 @@
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6618231.jpg" />
     <episode-num system="onscreen">E15</episode-num>
   </programme>
-  <programme start="20261227000000 +0100" stop="20261227020000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga francuska - mecz: OGC Nice - RC Lens</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5901286.jpg" />
-  </programme>
-  <programme start="20261227020000 +0100" stop="20261227025500 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">HHH - Hamburger SV</title>
-    <desc lang="pl">Historia jednego z najważniejszych zespołów niemieckiej piłki. Hamburger SV sześć razy zdobywał tytuł mistrza Niemiec. Aktualnie drużyna stara się wrócić do elity niemieckiej piłki klubowej.</desc>
+  <programme start="20270102002000 +0100" stop="20270102010500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Olympique Lyon - Między legendą a teraźniejszością</title>
+    <desc lang="pl">Olympique to jeden z najsłynniejszych klubów we Francji. Jego złota era przypadła na pierwszą dekadę XXI w., kiedy to siedmiokrotnie sięgnął po mistrzostwo Ligue 1. Twórcy przypominają tamte sukcesy.</desc>
     <category lang="pl">film dokumentalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984456.jpg" />
   </programme>
-  <programme start="20261227025500 +0100" stop="20261227034500 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Potrójna korona Bayernu Monachium</title>
-    <desc lang="pl">Twórcy dokumentu przypominają historyczny sezon Bayernu Monachium, w którym bawarski zespół wygrał Bundesligę, Puchar Niemiec oraz prestiżową Ligę Mistrzów.</desc>
-    <category lang="pl">film dokumentalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6555519.jpg" />
-  </programme>
-  <programme start="20261227034500 +0100" stop="20261227040000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Ousmane Dembélé - Pierwsze kroki</title>
-    <category lang="pl">film dokumentalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6789153.jpg" />
-  </programme>
-  <programme start="20261227040000 +0100" stop="20261227060000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga włoska - mecz: US Lecce - Inter Mediolan</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6570307.jpg" />
-  </programme>
-  <programme start="20261227060000 +0100" stop="20261227080000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga niemiecka - mecz: SC Freiburg - VfB Stuttgart</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6588827.jpg" />
-  </programme>
-  <programme start="20261227080000 +0100" stop="20261227082000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Bundesliga Clubs</title>
-    <sub-title lang="pl">1. FSV Mainz</sub-title>
-    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
-  </programme>
-  <programme start="20261227082000 +0100" stop="20261227084000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Bundesliga Clubs</title>
-    <sub-title lang="pl">1. FC Union Berlin</sub-title>
-    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
-  </programme>
-  <programme start="20261227084000 +0100" stop="20261227090000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Bundesliga Clubs</title>
-    <sub-title lang="pl">Borussia Mönchengladbach</sub-title>
-    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
-  </programme>
-  <programme start="20261227090000 +0100" stop="20261227094500 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Legendy ligi niemieckiej</title>
-    <sub-title lang="pl">Andreas Herzog</sub-title>
-    <desc lang="pl">Biografie postaci, które trwale zapisały się w historii niemieckiej Bundesligi. W programie m.in. wywiady z zasłużonymi piłkarzami oraz klubowymi działaczami, a także wypowiedzi ekspertów piłkarskich.</desc>
-    <category lang="pl">magazyn piłkarski</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4176220.jpg" />
-  </programme>
-  <programme start="20261227094500 +0100" stop="20261227100000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Najszybsze gole Bundesligi</title>
-    <desc lang="pl">W tym programie zobaczymy bramki, które padły zaraz po pierwszym gwizdku sędziego. Okazuje się, że w historii Bundesligi gole strzelone w pierwszych sekundach spotkań wcale nie należały do rzadkości.</desc>
+  <programme start="20270102010500 +0100" stop="20270102014500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Najlepsi napastnicy Bundesligi lat 90</title>
+    <desc lang="pl">Stefan Kuntz, Mario Basler, Fredi Bobic, Ulf Kirsten, Toni Polster i wielu innych zachwycało umiejętnościami w latach 90. W programie przyjrzymy się sylwetkom łowców bramek i najpiękniejszym golom.</desc>
     <category lang="pl">magazyn piłkarski</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796022.jpg" />
   </programme>
-  <programme start="20261227100000 +0100" stop="20261227120000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga francuska - mecz: Paris Saint-Germain - Paris FC</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6765242.jpg" />
+  <programme start="20270102014500 +0100" stop="20270102023000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">#GemDobry</title>
+    <category lang="pl">teleturniej</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984440.jpg" />
   </programme>
-  <programme start="20261227120000 +0100" stop="20261227140000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga niemiecka - mecz: RB Lipsk - Borussia Dortmund</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa7047342.jpg" />
+  <programme start="20270102023000 +0100" stop="20270102030000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Tenis: United Cup - studio</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796089.jpg" />
   </programme>
-  <programme start="20261227140000 +0100" stop="20261227160000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga włoska - mecz: AS Roma - Juventus FC</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa7047483.jpg" />
+  <programme start="20270102030000 +0100" stop="20270102050000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Tenis: United Cup: Włochy - Dania - mecz gry pojedynczej: Elisabetta Cocciaretto - Clara Tauson</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796089.jpg" />
   </programme>
-  <programme start="20261227160000 +0100" stop="20261227180000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga niemiecka - mecz: FC Bayern Monachium - Werder Brema</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6555875.jpg" />
+  <programme start="20270102050000 +0100" stop="20270102070000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Tenis: United Cup: Włochy - Dania - mecz gry pojedynczej: Flavio Cobolli - Holger Rune</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796089.jpg" />
   </programme>
-  <programme start="20261227180000 +0100" stop="20261227184000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Formuła 1: Grand Prix Miami</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
+  <programme start="20270102070000 +0100" stop="20270102090000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Tenis: United Cup: Włochy - Dania - mecz gry mieszanej</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796089.jpg" />
   </programme>
-  <programme start="20261227184000 +0100" stop="20261227192000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Formuła 1: Grand Prix Kanady</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
+  <programme start="20270102090000 +0100" stop="20270102093000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Tenis: United Cup - studio</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796089.jpg" />
   </programme>
-  <programme start="20261227192000 +0100" stop="20261227200000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Formuła 1: Grand Prix Monako</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796110.jpg" />
+  <programme start="20270102093000 +0100" stop="20270102100000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Tenis: United Cup - studio</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796089.jpg" />
   </programme>
-  <programme start="20261227200000 +0100" stop="20261227220000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Liga włoska - mecz: AC Milan - Como 1907</title>
+  <programme start="20270102100000 +0100" stop="20270102120000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Tenis: United Cup: USA - Kazachstan - mecz gry pojedynczej: Coco Gauff - Julija Putincewa</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796089.jpg" />
+  </programme>
+  <programme start="20270102120000 +0100" stop="20270102140000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Tenis: United Cup: USA - Kazachstan - mecz gry pojedynczej: Ben Shelton - Aleksandr Szewczenko</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796089.jpg" />
+  </programme>
+  <programme start="20270102140000 +0100" stop="20270102160000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Tenis: United Cup: USA - Kazachstan - mecz gry mieszanej</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796089.jpg" />
+  </programme>
+  <programme start="20270102160000 +0100" stop="20270102162500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Tenis: United Cup - studio</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796089.jpg" />
+  </programme>
+  <programme start="20270102162500 +0100" stop="20270102170500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">#GemDobry</title>
+    <category lang="pl">teleturniej</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984477.jpg" />
+  </programme>
+  <programme start="20270102170500 +0100" stop="20270102173000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Inside Serie A</title>
+    <desc lang="pl">Program dla fanów włoskiej ekstraklasy piłkarskiej, którzy znajdą w nim m.in. relacje zza kulis meczów, wywiady z gwiazdami Serie A, ciekawostki zarówno z minionych sezonów, jak i trwającej kampanii.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6579178.jpg" />
+    <episode-num system="onscreen">E17</episode-num>
+  </programme>
+  <programme start="20270102173000 +0100" stop="20270102175500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - studio</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5901290.jpg" />
+  </programme>
+  <programme start="20270102175500 +0100" stop="20270102200000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - mecz: AS Roma - Frosinone Calcio</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6591456.jpg" />
+  </programme>
+  <programme start="20270102200000 +0100" stop="20270102201500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - studio</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5901290.jpg" />
+  </programme>
+  <programme start="20270102201500 +0100" stop="20270102204000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - studio</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5901290.jpg" />
+  </programme>
+  <programme start="20270102204000 +0100" stop="20270102224000 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - mecz: AC Monza - AC Milan</title>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6862522.jpg" />
   </programme>
-  <programme start="20261227220000 +0100" stop="20261227224500 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">GP Confidential</title>
-    <desc lang="pl">W programie informacje o gwiazdach najbardziej prestiżowej serii wyścigów samochodowych. Ponadto wypowiedzi kierowców i ludzi związanych z Formułą 1. Twórcy zaglądają z kamerą za kulisy cyklu.</desc>
-    <category lang="pl">magazyn Formuły 1</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6729440.jpg" />
+  <programme start="20270102224000 +0100" stop="20270102231500 +0100" channel="Eleven Sports 1 Polonia">
+    <title lang="pl">Liga włoska - studio</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5901290.jpg" />
   </programme>
-  <programme start="20261227224500 +0100" stop="20261227232000 +0100" channel="Eleven Sports 2 Polonia">
-    <title lang="pl">Quiz Eleven F1</title>
-    <desc lang="pl">Dziennikarze i eksperci związani ze stacją Eleven Sports staną w ogniu pytań sprawdzających wiedzę na temat królowej sportów motorowych. Na widzów czekają zaskakujące ciekawostki i anegdoty z padoku.</desc>
-    <date>2026</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419712.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E4</episode-num>
-  </programme>
-  <programme start="20261227232000 +0100" stop="20261228000000 +0100" channel="Eleven Sports 2 Polonia">
+  <programme start="20270102231500 +0100" stop="20270103000000 +0100" channel="Eleven Sports 1 Polonia">
     <title lang="pl">Podróż do świata Calcio</title>
     <sub-title lang="pl">Dzień z Giacomo Caló</sub-title>
     <category lang="pl">magazyn piłkarski</category>
@@ -4510,5 +4371,103 @@
     <desc lang="pl">Dziennikarze przeprowadzają wywiady między innymi z popularnymi sportowcami.</desc>
     <category lang="pl">serial dokumentalny</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984459.jpg" />
+  </programme>
+  <programme start="20270102003000 +0100" stop="20270102023000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Tenis: United Cup: Francja - Wielka Brytania - mecz gry pojedynczej: Diane Parry - Emma Raducanu</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796089.jpg" />
+  </programme>
+  <programme start="20270102023000 +0100" stop="20270102043000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Tenis: United Cup: Francja - Wielka Brytania - mecz gry pojedynczej: Arthur Fils - Arthur Fery</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796089.jpg" />
+  </programme>
+  <programme start="20270102043000 +0100" stop="20270102064500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Tenis: United Cup: Francja - Wielka Brytania - mecz gry mieszanej</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796089.jpg" />
+  </programme>
+  <programme start="20270102064500 +0100" stop="20270102070000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Bundesliga Clubs</title>
+    <sub-title lang="pl">RB Lipsk</sub-title>
+    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
+  </programme>
+  <programme start="20270102070000 +0100" stop="20270102073000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Bundesliga Clubs</title>
+    <sub-title lang="pl">VfB Stuttgart</sub-title>
+    <desc lang="pl">Twórcy serii odsłaniają kulisy funkcjonowania klubów grających na szczeblu niemieckiej Bundesligi.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
+  </programme>
+  <programme start="20270102073000 +0100" stop="20270102093000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Tenis: United Cup: Czechy - Grecja - mecz gry pojedynczej: Linda Noskova - Maria Sakkari</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796089.jpg" />
+  </programme>
+  <programme start="20270102093000 +0100" stop="20270102113000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Tenis: United Cup: Czechy - Grecja - mecz gry pojedynczej: Jiri Lehecka - Stefanos Tsitsipas</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796089.jpg" />
+  </programme>
+  <programme start="20270102113000 +0100" stop="20270102134000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Tenis: United Cup: Czechy - Grecja - mecz gry mieszanej</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796089.jpg" />
+  </programme>
+  <programme start="20270102134000 +0100" stop="20270102141000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Najszybsze gole Bundesligi</title>
+    <desc lang="pl">W tym programie zobaczymy bramki, które padły zaraz po pierwszym gwizdku sędziego. Okazuje się, że w historii Bundesligi gole strzelone w pierwszych sekundach spotkań wcale nie należały do rzadkości.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
+  </programme>
+  <programme start="20270102141000 +0100" stop="20270102145500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Quiz Eleven F1</title>
+    <desc lang="pl">Dziennikarze i eksperci związani ze stacją Eleven Sports staną w ogniu pytań sprawdzających wiedzę na temat królowej sportów motorowych. Na widzów czekają zaskakujące ciekawostki i anegdoty z padoku.</desc>
+    <date>2026</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984477.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E7</episode-num>
+  </programme>
+  <programme start="20270102145500 +0100" stop="20270102165500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga włoska - mecz: ACF Fiorentina - SS Lazio</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6855666.jpg" />
+  </programme>
+  <programme start="20270102165500 +0100" stop="20270102191500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga francuska - mecz: Stade Brestois 29 - Olympique Marsylia</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5901286.jpg" />
+  </programme>
+  <programme start="20270102191500 +0100" stop="20270102195000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Ligue 1 Show</title>
+    <desc lang="pl">Magazyn poświęcony rozgrywkom ligi francuskiej. Prezentowane są w nim wywiady z zawodnikami, ligowe ciekawostki oraz zapowiedzi meczów z nadchodzącej kolejki.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa2762186.jpg" />
+    <episode-num system="onscreen">E15</episode-num>
+  </programme>
+  <programme start="20270102195000 +0100" stop="20270102202500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Bundesliga Special Show</title>
+    <sub-title lang="pl">Midseason Review</sub-title>
+    <desc lang="pl">Podsumowanie najważniejszych informacji dotyczących jednej z najlepszych lig piłkarskich na świecie - niemieckiej Bundesligi.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3403975.jpg" />
+    <episode-num system="onscreen">E10</episode-num>
+  </programme>
+  <programme start="20270102202500 +0100" stop="20270102205500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Historie Serie A</title>
+    <sub-title lang="pl">Senad Lulić</sub-title>
+    <category lang="pl">magazyn sportowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419724.jpg" />
+  </programme>
+  <programme start="20270102205500 +0100" stop="20270102225500 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Liga francuska - mecz: AS Monaco - OGC Nice</title>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5901286.jpg" />
+  </programme>
+  <programme start="20270102225500 +0100" stop="20270102233000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Podróż do świata Calcio</title>
+    <sub-title lang="pl">Karty Panini</sub-title>
+    <category lang="pl">magazyn piłkarski</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4795914.jpg" />
+  </programme>
+  <programme start="20270102233000 +0100" stop="20270103000000 +0100" channel="Eleven Sports 2 Polonia">
+    <title lang="pl">Wywiad Eleven</title>
+    <desc lang="pl">Dziennikarze przeprowadzają wywiady między innymi z popularnymi sportowcami.</desc>
+    <category lang="pl">serial dokumentalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984456.jpg" />
   </programme>
 </tv>
